@@ -204,11 +204,41 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-11-29</span><span class="pn-cnt">10건</span><span class="pn-peek">기타 10</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-11-29</span><span class="pn-cnt">13건</span><span class="pn-peek">명령어 2 · 기타 11</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">10건</span><span class="pn-peek">Fate Card · 잊혀진 마을 사냥터 · 29 Female Death Knight · 2차 전직 외 2</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">2건</span><span class="pn-peek">-sk</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">명령어</span>
+            <span class="pn-sk">-sk</span>
+            <span class="pn-fn">ZzMrgNote · ZzMrgTick · patch_sk_mana_regen.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">버프가 올린 마나 재생</span><span class="pn-b">어느 스킬 줄에도 안 잡힘(메디 Remorse 등)</span><span class="pn-ar">&rarr;</span><span class="pn-a">그 버프를 건 스킬 줄의 마나 회복(MP)으로 집계</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">명령어</span>
+            <span class="pn-sk">-sk</span>
+            <span class="pn-fn">ZzSkMana · patch_sk_mana_ctx.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">마나 회복 분류</span><span class="pn-b">다른 마나 회복이 마지막으로 확인된 버프(예: 메디 Natural Prey) 줄에 잘못 잡힘</span><span class="pn-ar">&rarr;</span><span class="pn-a">마나 회복은 실제로 그 회복을 일으킨 스킬 문맥으로만 분류</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">11건</span><span class="pn-peek">25 Ignisolith · Fate Card · 잊혀진 마을 사냥터 · 29 Female Death Knight 외 3</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">25 Ignisolith</span>
+            <span class="pn-fn">ZzS3VxBreak · patch_s3_vxbreak.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">VX 실패 순간</span><span class="pn-b">알림 없이 조용히 실패</span><span class="pn-ar">&rarr;</span><span class="pn-a">「광석의 빛이 꺼졌다… 남은 돌이 모두 부서진다.」 알림과 함께 바닥에 남은 메테오 조각·광석이 전부 부서짐</span></div>
+          <p class="pn-x">보스를 메테오 조각이 생기기 전에 잡아도 VX 는 실패하지 않는다.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
