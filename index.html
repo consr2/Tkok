@@ -204,11 +204,85 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-11-29</span><span class="pn-cnt">1건</span><span class="pn-peek">시스템 플레이어 색</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-11-29</span><span class="pn-cnt">10건</span><span class="pn-peek">기타 10</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">플레이어 색</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">10건</span><span class="pn-peek">Fate Card · 잊혀진 마을 사냥터 · 29 Female Death Knight · 2차 전직 외 2</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">Fate Card</span>
+            <span class="pn-fn">ZzJob2Hp · ZzElHpBase · patch_fate_hp_ledger.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">The Emperor(최대 체력) 카드</span><span class="pn-b">골라도 1초 안에 최대 체력 보너스가 사라짐(전 직업)</span><span class="pn-ar">&rarr;</span><span class="pn-a">보너스가 그대로 유지</span></div>
+          <p class="pn-x">2차 전직 체력 보너스가 같은 기록 칸을 써서 지우고 있었다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">UnitBalance · patch_fv_impsd_hp.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Imp · Satyr Shadowdancer 체력</span><span class="pn-b">600,000</span><span class="pn-ar">&rarr;</span><span class="pn-a">1,800,000 (노멀 1인 기준)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">IWP · TIP · patch_fv_fixed16.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">몹 수 · 구성</span><span class="pn-b">15마리 · 생성·리스폰마다 무작위(체력 높은 헬콜러가 쌓임)</span><span class="pn-ar">&rarr;</span><span class="pn-a">16마리 고정 — Satyr · Trickster · Burning Archer · Imp · Shadowdancer 각 3 · Hellcaller 1, 죽으면 같은 종류로 리스폰</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">ZzFvImpAi · ZzFvSdAi · ZzGooTick · patch_fv_impsatyr.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 몹 Imp · Satyr Shadowdancer</span><span class="pn-b">Satyr · Trickster · Burning Archer · Hellcaller</span><span class="pn-ar">&rarr;</span><span class="pn-a">Imp(끈끈이 지대: 이동속도 -300) · Satyr Shadowdancer(주변 몹 체력 30% 치유) 추가</span></div>
+          <p class="pn-x">노란 캐스팅 바는 기절·침묵 등으로 끊을 수 있다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29 Female Death Knight</span>
+            <span class="pn-fn">JV[29] · Z3N · Z6N · patch_d2930_meter.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">보스 기록</span><span class="pn-b">-ls · -sk 기록 · 처치 성적표 없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">전투 시작부터 -ls · -sk 기록, 처치하면 성적표 출력</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29 Female Death Knight</span>
+            <span class="pn-fn">K9H · LDO~LMO · PQN · patch_d2930_bossflag.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">보스 판정</span><span class="pn-b">보스로 판정되지 않아 일부 즉사·CC·넉백이 들어감</span><span class="pn-ar">&rarr;</span><span class="pn-a">다른 보스와 같이 CC·넉백·즉사 면역</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">ZzFvHuntSetup · ZzFvDkTick · ZzFvDkHome · patch_dkob_summon.py · patch_fv_dk_leash.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">몹 생성 · Female Death Knight</span><span class="pn-b">큰 몹이 (24592,-13192) 생성 칸에서 길막에 끼임 · 데스나이트 (25741,-14603), 끌고 나가도 따라옴</span><span class="pn-ar">&rarr;</span><span class="pn-a">그 생성 칸 제거 · 데스나이트 (25157,-14997), 반경 1500 밖으로 나가면 어그로 초기화 · 무적 · 체력 회복하며 중앙 복귀</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">2차 전직</span>
+            <span class="pn-fn">ZzJob2CritCap · V4N · V6N · V8N · patch_job2_crit75.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">치명타 확률 상한</span><span class="pn-b">공격 · 주문 · 하이브리드 치명타 확률 70%</span><span class="pn-ar">&rarr;</span><span class="pn-a">탱커(워리어·카오틱 나이트·어스퀘이커)를 뺀 2차 전직 75%</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion</span>
+            <span class="pn-fn">ZzD28DiffPct · ZzD28TowerPower · patch_d28_diffatk.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">평타 난이도 공격력</span><span class="pn-b">모든 난이도 40,000 (+스택 5%)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Legendary +9% · Hardcore +15% (챔피언 모드 +23%) 추가 — 25·26·27번과 같은 비율</span></div>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
