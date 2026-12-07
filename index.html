@@ -207,6 +207,40 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-07</span><span class="pn-cnt">3건</span><span class="pn-peek">보스 26 Frostmaw · 보스 28 Voltrion · 보스 27 Chaos Cube</span></summary>
+        <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">3건</span><span class="pn-peek">26 Frostmaw · 28 Voltrion · 27 Chaos Cube</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzS2CoalClear · ZzWarmBurst · ZzFzTick · patch_s26_coal_track.py · patch_s26_fz_hit120.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">석탄 정리 · 얼음땡 불꽃 유도탄 판정</span><span class="pn-b">전멸 뒤 석탄이 남는 경우가 있었다 · 유도탄이 영웅에 닿는 판정 반경 90</span><span class="pn-ar">&rarr;</span><span class="pn-a">클리어 · 전멸 · 리셋 때 맵 전체의 석탄을 지운다 (바닥 · 영웅 · 가방 · 그 밖에 들고 있는 곳까지) · 유도탄 판정 반경 120 (유도탄끼리 충돌 120 은 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion</span>
+            <span class="pn-fn">nZDT cool1 · WVN · WWN · ZzD28TowerHit · patch_d28_cool05.py · patch_d28_atkspd_lock.py · patch_d28_atkspd_noengine.py · patch_d28_heat_prefight.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">공격 속도 · 전투 전 길 과부하 피해</span><span class="pn-b">2초에 1회 · 플레이어 스킬의 공격 속도 감소 디버프로 느려졌다 · 보스 전투 전 길 과부하 피해가 회색 숫자로 막혔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">1초에 2회 · 스킬 디버프로는 느려지지 않는다 — Smoke Screen 같은 아이템 감속은 그대로 적용 · 길 과부하는 전투 전에도 정상 피해(보스 평타는 전투 전 계속 막힘)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzS4SpPick · D0DE · patch_s4_find_once.py · patch_s4_gridlight_off.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">바닥 조명 · 찾기 기믹 · 문턱 기믹 실패 디버프 · 붐 · 전기 · 외곽 큐브</span><span class="pn-b">바닥 노란 격자선마다 조명이 켜져 있었다 · 붐 5,000 · 전기 4,000 · 외곽 큐브를 때리면 체력바가 가득 찼다가 다시 줄어드는 출렁임 · 외곽 큐브 평타 치명이 큐브 쪽·본체 쪽 두 번 굴러 숫자가 들쭉날쭉했다 · 외곽 큐브 방어력이 스킬 디버프로 −50 아래까지 깎였다 · 찾기가 45% 아래 무작위 특수기믹에도 섞여 다시 나왔다 · 70% 찾기·45% 빙고 실패 시 디버프 3개</span><span class="pn-ar">&rarr;</span><span class="pn-a">바닥 노란 격자선 조명 제거(선은 그대로) · 붐 6,000 · 전기 5,000 · 외곽 큐브 체력바는 보스 체력과 같이 부드럽게 줄어든다 · 외곽 큐브 방어력 −10 고정 · 외곽 큐브가 받은 최종 피해(치명 포함)의 33% 를 본체에 그대로 — 본체 쪽에서 치명·피해 증가를 다시 계산하지 않는다 (본체 숫자는 평타·스킬 원래 글씨 그대로) · 찾기는 70% 1회 전용(45% 아래 순환은 색깔·회전·균형·색칠·기억) · 찾기·빙고 실패 디버프 Normal 4개 · Legendary·Hardcore 5개</span></div>
+        </div>
+          </div>
+        </details>
+        </div>
+      </details>
+      <details class="pn-day">
         <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-06</span><span class="pn-cnt">5건</span><span class="pn-peek">Hydromancer 1 · Venomancer 1 · 기타 3</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
