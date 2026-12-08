@@ -207,52 +207,204 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-08</span><span class="pn-cnt">1건</span><span class="pn-peek">보스 26 Frostmaw</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-08</span><span class="pn-cnt">4건</span><span class="pn-peek">기타 4</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">26 Frostmaw</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">4건</span><span class="pn-peek">26 Frostmaw</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
             <span class="pn-sk">26 Frostmaw</span>
-            <span class="pn-fn">ZzMisCall · ZzS2MisPick · patch_s26_mis_chainlast.py · patch_s26_mis_one.py · patch_s26_mis_p30two.py</span>
+            <span class="pn-fn">ZzMisCall · ZzS2MisPick · patch_s26_mis_chainlast.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">서리 화살 대상 · 서리 화살·화로 개수</span><span class="pn-b">어글자를 뺀 무작위 — 사슬에 묶인 사람도 똑같이 뽑혔다 · 5인 이상(또는 30% 이하 4번째 호명)이면 서리 화살 2발 · 화로 2개</span><span class="pn-ar">&rarr;</span><span class="pn-a">사슬에 묶인 두 사람은 후순위 — 묶이지 않은 사람(어글자 제외)이 있으면 그중에서만 뽑는다 · 인원과 상관없이 서리 화살 1발 · 화로 1개(30% 이하 4번째 호명마다 2발 · 화로 2개는 그대로)</span></div>
+          <div class="pn-row"><span class="pn-f">서리 화살 대상</span><span class="pn-b">어글자를 뺀 무작위 — 사슬에 묶인 사람도 똑같이 뽑혔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">사슬에 묶인 두 사람은 후순위 — 묶이지 않은 사람(어글자 제외)이 있으면 그중에서만 뽑는다</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzMisCall · patch_s26_mis_one.py · patch_s26_mis_p30two.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">서리 화살 · 화로 개수</span><span class="pn-b">생존 5인 이상이거나 체력 30% 이하 4번째 호명이면 서리 화살 2발 · 화로 2개</span><span class="pn-ar">&rarr;</span><span class="pn-a">인원과 상관없이 서리 화살 1발 · 화로 1개 — 체력 30% 이하 4번째 호명마다(3인 이상) 2발 · 화로 2개는 그대로</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzAddDie · patch_s26_add_slowonly_chainfast.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">쫄 사망</span><span class="pn-b">쫄(2종)이 죽으면 반경 300 안 피해 3,000 + 둔화 6초</span><span class="pn-ar">&rarr;</span><span class="pn-a">둔화 6초만 — 피해 없음</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzChainTick · patch_s26_add_slowonly_chainfast.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">사슬에 닿은 쫄</span><span class="pn-b">0.2초마다 최대 체력 18% — 약 1초에 처치</span><span class="pn-ar">&rarr;</span><span class="pn-a">0.1초마다 최대 체력 20% — 0.5초에 처치</span></div>
         </div>
           </div>
         </details>
         </div>
       </details>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-07</span><span class="pn-cnt">3건</span><span class="pn-peek">보스 26 Frostmaw · 보스 28 Voltrion · 보스 27 Chaos Cube</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-07</span><span class="pn-cnt">19건</span><span class="pn-peek">기타 19</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">3건</span><span class="pn-peek">26 Frostmaw · 28 Voltrion · 27 Chaos Cube</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">19건</span><span class="pn-peek">26 Frostmaw · 28 Voltrion · 27 Chaos Cube</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
             <span class="pn-sk">26 Frostmaw</span>
-            <span class="pn-fn">ZzS2CoalClear · ZzWarmBurst · ZzFzTick · ZzWarmBoom · ZzS2OrbTint · patch_s26_coal_track.py · patch_s26_fz_hit120.py · patch_s26_warmboom_add_warn.py</span>
+            <span class="pn-fn">ZzS2CoalClear · ZzWarmBurst · patch_s26_coal_track.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">석탄 정리 · 얼음땡 불꽃 유도탄 판정 · 화로 폭발 · 쫄 생성 예고</span><span class="pn-b">전멸 뒤 석탄이 남는 경우가 있었다 · 유도탄이 영웅에 닿는 판정 반경 90 · 화로 연료가 다 떨어져 터지면 반경 400 안 5,000 피해 · 쫄 생성 예고 없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">클리어 · 전멸 · 리셋 때 맵 전체의 석탄을 지운다 (바닥 · 영웅 · 가방 · 그 밖에 들고 있는 곳까지) · 유도탄 판정 반경 120 (유도탄끼리 충돌 120 은 그대로) · 화로가 터져도 피해 없음(연출만) · 쫄이 나오기 2초 전에 외곽을 도는 구체가 빨갛게 변하고, 나오면 원래 색</span></div>
+          <div class="pn-row"><span class="pn-f">석탄 정리 (버그 수정)</span><span class="pn-b">전멸 뒤 석탄이 남는 경우가 있었다</span><span class="pn-ar">&rarr;</span><span class="pn-a">클리어 · 전멸 · 리셋 때 맵 전체의 석탄을 지운다 (바닥 · 영웅 · 가방 · 그 밖에 들고 있는 곳까지)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzFzTick · patch_s26_fz_hit120.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">얼음땡 불꽃 유도탄 판정</span><span class="pn-b">영웅에 닿는 판정 반경 90</span><span class="pn-ar">&rarr;</span><span class="pn-a">반경 120 (유도탄끼리 충돌 120 은 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzWarmBoom · patch_s26_warmboom_add_warn.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">화로 폭발</span><span class="pn-b">화로 연료가 다 떨어져 터지면 반경 400 안 5,000 피해</span><span class="pn-ar">&rarr;</span><span class="pn-a">터져도 피해 없음 (연출만)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzS2OrbTint · ZzTempTick · patch_s26_warmboom_add_warn.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">쫄 생성 예고</span><span class="pn-b">예고 없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">쫄이 나오기 2초 전에 외곽을 도는 구체가 빨갛게 변하고, 나오면 원래 색</span></div>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
             <span class="pn-sk">28 Voltrion</span>
-            <span class="pn-fn">nZDT cool1 · WVN · WWN · ZzD28TowerHit · ZzD28ZdTick · ZzD28HeatNavInit · ZzD28ZapInit · patch_d28_cool05.py · patch_d28_atkspd_lock.py · patch_d28_atkspd_noengine.py · patch_d28_heat_prefight.py · patch_d28_heatmerge2.py · patch_d28_cool1.py · patch_d28_zapdot.py · patch_d28_heatterrain.py · patch_d28_heatsplit.py · patch_d28_heatfloor.py · patch_d28_heatramp.py</span>
+            <span class="pn-fn">nZDT cool1 · patch_d28_cool05.py · patch_d28_cool1.py · patch_d28_zapdot.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">공격 속도 · 평타 감전 · 전투 전 길 과부하 피해 · 길 과부하 구역 · 색칠 판</span><span class="pn-b">2초에 1회 · 평타 추가 효과 없음 · 플레이어 스킬의 공격 속도 감소 디버프로 느려졌다 · 보스 전투 전 길 과부하 피해가 회색 숫자로 막혔다 · 길 과부하 구역 51개(자투리 조각 포함) · 경사진 길에서 색칠 판이 바닥에서 뜨거나 묻혔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">1.5초에 1회 · 평타를 맞으면 0.1초 간격으로 전기 마법 피해 300 × 5(난이도 배율 적용, 지지직 이펙트) · 스킬 디버프로는 느려지지 않는다 — Smoke Screen 같은 아이템 감속은 그대로 적용 · 길 과부하는 전투 전에도 정상 피해(보스 평타는 전투 전 계속 막힘) · 작은 조각을 이웃과 합쳐 48개 · 색칠 판과 바닥 전기가 경사로까지 바닥에 맞게 붙는다</span></div>
+          <div class="pn-row"><span class="pn-f">공격 속도</span><span class="pn-b">2초에 1회</span><span class="pn-ar">&rarr;</span><span class="pn-a">1.5초에 1회</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion</span>
+            <span class="pn-fn">ZzD28TowerHit · ZzD28ZdTick · patch_d28_zapdot.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">평타 감전</span><span class="pn-b">평타 추가 효과 없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">평타를 맞으면 0.1초 간격으로 전기 마법 피해 300 × 5 (난이도 배율 적용, 지지직 이펙트)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion</span>
+            <span class="pn-fn">WVN · WWN · patch_d28_atkspd_lock.py · patch_d28_atkspd_noengine.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">공격 속도 감소 디버프</span><span class="pn-b">플레이어 스킬의 공격 속도 감소 디버프로 느려졌다</span><span class="pn-ar">&rarr;</span><span class="pn-a">스킬 디버프로는 느려지지 않는다 — Smoke Screen 같은 아이템 감속은 그대로 적용</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion</span>
+            <span class="pn-fn">ZzD28TowerHit · ZzD28HeatTick · patch_d28_heat_prefight.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">전투 전 길 과부하 피해 (버그 수정)</span><span class="pn-b">보스 전투 전 길 과부하 피해가 회색 숫자로 막혔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">전투 전에도 정상 피해 (보스 평타는 전투 전 계속 막힘)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion</span>
+            <span class="pn-fn">ZzD28HeatNavInit · patch_d28_heatmerge2.py · patch_d28_heatsplit.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">길 과부하 구역</span><span class="pn-b">51개 (자투리 조각 포함)</span><span class="pn-ar">&rarr;</span><span class="pn-a">작은 조각을 이웃과 합쳐 48개</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion</span>
+            <span class="pn-fn">ZzD28HeatNavInit · ZzD28ZapInit · patch_d28_heatterrain.py · patch_d28_heatfloor.py · patch_d28_heatramp.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">색칠 판 (버그 수정)</span><span class="pn-b">경사진 길에서 색칠 판이 바닥에서 뜨거나 묻혔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">색칠 판과 바닥 전기가 경사로까지 바닥에 맞게 붙는다</span></div>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
             <span class="pn-sk">27 Chaos Cube</span>
-            <span class="pn-fn">ZzS4SpPick · ZzS4DebK · D0DE · patch_s4_find_once.py · patch_s4_gridlight_off.py · patch_s4_curse_regen.py</span>
+            <span class="pn-fn">D0DE · patch_s4_gridlight_off.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">바닥 조명 · 찾기 기믹 · 문턱 기믹 실패 디버프 · 붐 · 전기 · 외곽 큐브</span><span class="pn-b">바닥 노란 격자선마다 조명이 켜져 있었다 · 붐 5,000 · 전기 4,000 · 외곽 큐브를 때리면 체력바가 가득 찼다가 다시 줄어드는 출렁임 · 외곽 큐브 평타 치명이 큐브 쪽·본체 쪽 두 번 굴러 숫자가 들쭉날쭉했다 · 외곽 큐브 방어력이 스킬 디버프로 −50 아래까지 깎였다 · 찾기가 45% 아래 무작위 특수기믹에도 섞여 다시 나왔다 · 70% 찾기·45% 빙고 실패 시 디버프 3개 · 디버프 체력 재생 −100/−200/−300(Normal/Legendary/Hardcore)</span><span class="pn-ar">&rarr;</span><span class="pn-a">바닥 노란 격자선 조명 제거(선은 그대로) · 붐 6,000 · 전기 5,000 · 외곽 큐브 체력바는 보스 체력과 같이 부드럽게 줄어든다 · 외곽 큐브 방어력 −10 고정 · 외곽 큐브가 받은 최종 피해(치명 포함)의 33% 를 본체에 그대로 — 본체 쪽에서 치명·피해 증가를 다시 계산하지 않는다 (본체 숫자는 평타·스킬 원래 글씨 그대로) · 찾기는 70% 1회 전용(45% 아래 순환은 색깔·회전·균형·색칠·기억) · 찾기·빙고 실패 디버프 Normal 4개 · Legendary·Hardcore 5개 · 디버프 체력 재생 −250/−350/−450</span></div>
+          <div class="pn-row"><span class="pn-f">바닥 조명</span><span class="pn-b">바닥 노란 격자선마다 조명이 켜져 있었다</span><span class="pn-ar">&rarr;</span><span class="pn-a">격자선 조명 제거 (선은 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzBbFire · ZzGkDmg · patch_s4_dmg_dcsmooth.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">붐 피해</span><span class="pn-b">5,000</span><span class="pn-ar">&rarr;</span><span class="pn-a">6,000</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzElTick · ZzGkDmg · patch_s4_dmg_dcsmooth.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">전기 피해</span><span class="pn-b">4,000</span><span class="pn-ar">&rarr;</span><span class="pn-a">5,000</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzS4DcTick · patch_s4_dmg_dcsmooth.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">외곽 큐브 체력바 (버그 수정)</span><span class="pn-b">외곽 큐브를 때리면 체력바가 가득 찼다가 다시 줄어드는 출렁임</span><span class="pn-ar">&rarr;</span><span class="pn-a">보스 체력과 같이 부드럽게 줄어든다</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzS4DcTick · patch_s4_dcarmor50.py · patch_s4_dcarmor10.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">외곽 큐브 방어력</span><span class="pn-b">스킬 디버프로 −50 아래까지 깎였다</span><span class="pn-ar">&rarr;</span><span class="pn-a">−10 고정</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzS4DcHit · patch_s4_dc_critflag.py · patch_s4_dc_critonce.py · patch_s4_dc_accreset.py · patch_s4_dc_final33.py · patch_s4_dc_textkind.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">외곽 큐브 → 본체 피해 (버그 수정)</span><span class="pn-b">외곽 큐브 평타 치명이 큐브 쪽·본체 쪽 두 번 굴러 숫자가 들쭉날쭉했다</span><span class="pn-ar">&rarr;</span><span class="pn-a">외곽 큐브가 받은 최종 피해(치명 포함)의 33% 를 본체에 그대로 — 본체 쪽에서 치명·피해 증가를 다시 계산하지 않는다 (본체 숫자는 평타·스킬 원래 글씨 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzS4SpPick · patch_s4_find_once.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">찾기 기믹</span><span class="pn-b">45% 아래 무작위 특수기믹에도 섞여 다시 나왔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">70% 1회 전용 (45% 아래 순환은 색깔 · 회전 · 균형 · 색칠 · 기억)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzS4Deb · patch_s4_deb_threshold.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">문턱 기믹 실패 디버프 개수</span><span class="pn-b">70% 찾기 · 45% 빙고 실패 시 디버프 3개</span><span class="pn-ar">&rarr;</span><span class="pn-a">Normal 4개 · Legendary · Hardcore 5개</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 Chaos Cube</span>
+            <span class="pn-fn">ZzS4DebK · patch_s4_curse_regen.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">디버프 체력 재생</span><span class="pn-b">−100 / −200 / −300 (Normal / Legendary / Hardcore)</span><span class="pn-ar">&rarr;</span><span class="pn-a">−250 / −350 / −450</span></div>
         </div>
           </div>
         </details>
