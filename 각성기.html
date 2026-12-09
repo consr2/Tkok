@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>각성기 이식 현황</title>
+<title>각성기 정리</title>
 <style>
 :root{
   --bg:#f6f5f2; --panel:#ffffff; --ink:#1d1f23; --muted:#5d6470; --line:#dcd9d2;
@@ -58,274 +58,270 @@ th{background:var(--chip);font-weight:600;white-space:nowrap}
 tr:last-child td{border-bottom:none}
 code{font-family:ui-monospace,Consolas,monospace;font-size:13px;background:var(--chip);padding:1px 5px;border-radius:4px}
 @media (max-width:600px){dl{grid-template-columns:1fr}dt{padding-top:6px}}
+:root{--new:#6b4bb8;--new-bg:#ece6fa}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--new:#b49cf0;--new-bg:#2b2440}}
+.t-warn{background:var(--warn-bg);color:var(--warn)}
+.t-new{background:var(--new-bg);color:var(--new)}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding-bottom:10px;border-bottom:2px solid var(--line)}
+.tab{font:inherit;font-size:13px;padding:5px 11px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);cursor:pointer}
+.tab:hover{border-color:var(--accent)}
+.tab[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+.tab:focus-visible,.panel:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.panel h3{margin:18px 0 6px;font-size:15px}
+.panel>p{margin:0}
+td.lv{white-space:nowrap;color:var(--muted)}
+.mut{color:var(--muted)}
+.small{font-size:13px}
+.panel .grid{margin-top:0}
+
 </style>
 </head>
 <body>
 <main>
-<h1>각성기 이식 현황</h1>
-<p class="sub">CN 3.8.21 의 55레벨 각성기(<code>tt_*55G</code>)를 우리 맵으로 옮긴 결과와 빠진 것 · 기준 <span class="ver">v3.6.0bet</span> · 2026-11-14 · 전부 인게임 미검증(수룡술만 시전 확인)</p>
-
+<h1>각성기 정리</h1>
+<p class="sub">직업별 현재 각성기와 앞으로 넣을 수 있는 강화 후보 · 기준 <span class="ver">v3.6.0bkb</span> · 2026-12-09</p>
+<div class="tabs" role="tablist" aria-label="직업"><button class="tab" role="tab" id="t-all" aria-controls="p-all" aria-selected="true">공통</button><button class="tab" role="tab" id="t-war" aria-controls="p-war" aria-selected="false" tabindex="-1">Warrior</button><button class="tab" role="tab" id="t-bar" aria-controls="p-bar" aria-selected="false" tabindex="-1">Barbarian</button><button class="tab" role="tab" id="t-dru" aria-controls="p-dru" aria-selected="false" tabindex="-1">Druid</button><button class="tab" role="tab" id="t-ps" aria-controls="p-ps" aria-selected="false" tabindex="-1">Phantom Stalker</button><button class="tab" role="tab" id="t-ra" aria-controls="p-ra" aria-selected="false" tabindex="-1">Ranger</button><button class="tab" role="tab" id="t-py" aria-controls="p-py" aria-selected="false" tabindex="-1">Pyromancer</button><button class="tab" role="tab" id="t-ar" aria-controls="p-ar" aria-selected="false" tabindex="-1">Arcanist</button><button class="tab" role="tab" id="t-ck" aria-controls="p-ck" aria-selected="false" tabindex="-1">Chaotic Knight</button><button class="tab" role="tab" id="t-sb" aria-controls="p-sb" aria-selected="false" tabindex="-1">Shadowblade</button><button class="tab" role="tab" id="t-cl" aria-controls="p-cl" aria-selected="false" tabindex="-1">Cleric</button><button class="tab" role="tab" id="t-hy" aria-controls="p-hy" aria-selected="false" tabindex="-1">Hydromancer</button><button class="tab" role="tab" id="t-pa" aria-controls="p-pa" aria-selected="false" tabindex="-1">Paladin</button><button class="tab" role="tab" id="t-me" aria-controls="p-me" aria-selected="false" tabindex="-1">Medicaster</button><button class="tab" role="tab" id="t-ve" aria-controls="p-ve" aria-selected="false" tabindex="-1">Venomancer</button><button class="tab" role="tab" id="t-ch" aria-controls="p-ch" aria-selected="false" tabindex="-1">Chronowarper</button><button class="tab" role="tab" id="t-ae" aria-controls="p-ae" aria-selected="false" tabindex="-1">Aeromancer</button><button class="tab" role="tab" id="t-eq" aria-controls="p-eq" aria-selected="false" tabindex="-1">Earthquaker</button><button class="tab" role="tab" id="t-ss" aria-controls="p-ss" aria-selected="false" tabindex="-1">Shadow Shaman</button><button class="tab" role="tab" id="t-ne" aria-controls="p-ne" aria-selected="false" tabindex="-1">Necromancer</button><button class="tab" role="tab" id="t-fi" aria-controls="p-fi" aria-selected="false" tabindex="-1">Fighter</button></div>
+<section class="panel" id="p-all" role="tabpanel" aria-labelledby="t-all" tabindex="0">
 <div class="grid">
-  <div class="stat"><b>20 / 20</b><span>이식 완료 직업</span></div>
-  <div class="stat"><b>8</b><span>CN 구현 그대로 옮김 (팬텀 · 레인저 · 팔라딘 · 크로노 · 아케인 · 파이로 · 섀블 · 클레릭)</span></div>
-  <div class="stat"><b>5</b><span>CN 이 빈 함수라 수치를 새로 정함</span></div>
-  <div class="stat"><b>0</b><span>옮긴 CN 강화 탤런트 (56·58·60레벨)</span></div>
+  <div class="stat"><b>20 / 20</b><span>각성기가 들어간 직업</span></div>
+  <div class="stat"><b>32</b><span>강화 후보 — CN 에 열려 있는 탤런트</span></div>
+  <div class="stat"><b>16</b><span>강화 후보 — CN [미개방](이름·수치만, CN 도 동작 없음)</span></div>
+  <div class="stat"><b>32</b><span>강화 후보 — CN 에 없어 새로 지음</span></div>
 </div>
+<h3>모든 각성기 공통</h3>
+<div class="note"><ul>
+  <li><b>습득</b> — <b>60레벨 + 2차 전직</b>(2차 시험 성공 = <code>EQA=2</code>, v3.6.0bbs 부터) · 탤런트 36번 칸 1점(파이터 39번).</li>
+  <li><b>공통 장치</b> — G 버튼 · 기본 Channel 연출 비움 · 한/영 설명(<code>-skill eng</code>) · <code>-ㅋ</code> 쿨 초기화 · <code>-sk</code> 「각성기」 줄 · 영웅 Patrol 버튼 숨김.</li>
+  <li><b>피해 흡수형</b>(파이로 빙의 · 어스퀘 무적참 · 섀샤 화신) — 한 번에 <b>20만</b> 이상 피해는 흡수하지 않는다(즉사 판정, v3.6.0avg).</li>
+  <li><b>물리 피해</b>(섀블 지옥의 손 · 어스퀘 무적참 · 드루이드 곰) — 몬스터 방어력 적용(v3.6.0avs).</li>
+  <li>전부 <b>인게임 미검증</b>(수룡술만 시전 확인).</li>
+</ul></div>
+<h3>강화 후보를 고른 규칙</h3>
+<div class="note"><ul>
+  <li><b>직업마다 4개 · 각 3점 · 56레벨 둘 + 58레벨 둘</b>(CN 과 같은 틀). CN 60레벨(5점)이 쓸 만하면 3점으로 줄여 넣었다.</li>
+  <li><b>CN 이 열어 둔 것</b>을 먼저 — 우리 맵에 없는 체계(레인저 인장 · 슈퍼 악마 변신 · 오라 여러 개)에 묶인 것은 뺐다.</li>
+  <li><b>CN [미개방]</b> 은 이름·수치가 CN 에 적혀 있지만 CN 도 동작이 없다 — 수치는 CN 그대로 두고 우리 각성기 동작에 맞춰 붙였다.</li>
+  <li><b>새로 지은 것</b>은 CN 의 4칸 틀을 따른다 — ① 피해 +15/30/45% ② 직업 정체성 기믹 ③ 지속 + 또는 재사용 대기 − ④ 자기 강화(다른 직업은 「자신 피해 +8/16/24% 30초」). 면역·무쿨처럼 이미 센 각성기는 지속을 1초씩만 늘린다.</li>
+  <li><b>탤런트 칸</b> — 세 번째 덩어리에 37·39·40·42·43번이 남아 있다(맨 오른쪽 열 32·35·38·41·44 는 비우는 규칙). 파이터는 칸 배치가 다르다.</li>
+  <li>이 페이지의 후보는 <b>계획</b>이다 — 맵에 넣은 것은 「현재 각성기」뿐.</li>
+</ul></div>
+<h3>한눈에</h3>
+<div class="scroll"><table><thead><tr><th>직업</th><th>각성기</th><th>강화 후보 4</th><th>CN / 미개방 / 새로</th></tr></thead><tbody><tr><td><a href="#p-war" data-go="war">Warrior</a></td><td>Blade Split<br><span class="mut small">검광 분화</span></td><td>강화 검광 분화<br>파격 심화<br>상급 검광 분화<br>소르의 칼날</td><td>0 / 4 / 0</td></tr><tr><td><a href="#p-bar" data-go="bar">Barbarian</a></td><td>Primal Roar<br><span class="mut small">원시 포효</span></td><td>강화 원시 포효<br>격세유전<br>상급 원시 포효<br>원초 투사</td><td>0 / 4 / 0</td></tr><tr><td><a href="#p-dru" data-go="dru">Druid</a></td><td>Elemental Aggregate<br><span class="mut small">원소 집합체</span></td><td>강화 원소 집합체<br>전파<br>상급 원소 집합체<br>드루이드 종사</td><td>0 / 4 / 0</td></tr><tr><td><a href="#p-ps" data-go="ps">Phantom Stalker</a></td><td>Origin Assassination<br><span class="mut small">근원 암살</span></td><td>천정령<br>도봉무영<br>강화 근원 암살<br>상급 근원 암살</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-ra" data-go="ra">Ranger</a></td><td>Star Shooting<br><span class="mut small">천성 화살</span></td><td>심력 집중<br>심력 지속<br>은하<br>별의 부활</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-py" data-go="py">Pyromancer</a></td><td>Phoenix Possession<br><span class="mut small">불사조 빙의</span></td><td>꺼지지 않는 불꽃<br>열반 지속<br>광역 화염<br>자동 유성</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-ar" data-go="ar">Arcanist</a></td><td>Rainbow Light<br><span class="mut small">무지개빛</span></td><td>강화 무지개빛<br>홍광 위압<br>홍광 유도탄<br>홍광 인령</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-ck" data-go="ck">Chaotic Knight</a></td><td>Chaos Sovereign<br><span class="mut small">혼돈 주인</span></td><td>혼돈 심화<br>혼돈 방패<br>혼돈 도발<br>혼돈 역류</td><td>0 / 0 / 4</td></tr><tr><td><a href="#p-sb" data-go="sb">Shadowblade</a></td><td>Abyss Falls<br><span class="mut small">심연 강림</span></td><td>강화 심연 강림<br>마귀 순격<br>상급 심연의 고사<br>촉수 난무</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-cl" data-go="cl">Cleric</a></td><td>Manifold Divinity<br><span class="mut small">다중 신격</span></td><td>드브로이 신문<br>힐베르트 신문<br>폰 노이만 신문<br>뉘른베르크 신문</td><td>0 / 4 / 0</td></tr><tr><td><a href="#p-hy" data-go="hy">Hydromancer</a></td><td>Water Dragon<br><span class="mut small">수룡술</span></td><td>용의 근원<br>용의 춤<br>용의 벽<br>용의 분노</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-pa" data-go="pa">Paladin</a></td><td>War Hammer<br><span class="mut small">전투 망치</span></td><td>강화 전투 망치<br>상급 전투 망치<br>전투 망치 징벌<br>전투 망치 신벌</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-me" data-go="me">Medicaster</a></td><td>Rest Note<br><span class="mut small">쉼표</span></td><td>늘임표<br>여린박<br>도돌이표<br>피날레</td><td>0 / 0 / 4</td></tr><tr><td><a href="#p-ve" data-go="ve">Venomancer</a></td><td>Dream Field<br><span class="mut small">몽경</span></td><td>강화 몽경<br>독몽<br>깊은 잠<br>몽중몽</td><td>0 / 0 / 4</td></tr><tr><td><a href="#p-ch" data-go="ch">Chronowarper</a></td><td>String Theory<br><span class="mut small">초끈</span></td><td>대칭성<br>통일성<br>반 데시타<br>홀로그램</td><td>4 / 0 / 0</td></tr><tr><td><a href="#p-ae" data-go="ae">Aeromancer</a></td><td>Lightning Spirit<br><span class="mut small">번개 정령</span></td><td>강화 번개 정령<br>연쇄 정령<br>상급 번개 정령<br>뇌격 붕괴</td><td>0 / 0 / 4</td></tr><tr><td><a href="#p-eq" data-go="eq">Earthquaker</a></td><td>Invincible Slash<br><span class="mut small">무적참</span></td><td>강화 무적참<br>지진참<br>끝없는 참격<br>대지의 갑주</td><td>0 / 0 / 4</td></tr><tr><td><a href="#p-ss" data-go="ss">Shadow Shaman</a></td><td>Shadow Avatar<br><span class="mut small">암영 화신</span></td><td>긴 그림자<br>그림자 토템<br>어둠의 귀환<br>그림자 전이</td><td>0 / 0 / 4</td></tr><tr><td><a href="#p-ne" data-go="ne">Necromancer</a></td><td>Death Aura<br><span class="mut small">명계의 고리</span></td><td>강화 명계의 고리<br>넓어지는 고리<br>망자의 부름<br>명계 수확</td><td>0 / 0 / 4</td></tr><tr><td><a href="#p-fi" data-go="fi">Fighter</a></td><td>Boundless Rebirth<br><span class="mut small">무상 전생</span></td><td>무상 지속<br>전생 연격<br>윤회<br>해탈</td><td>0 / 0 / 4</td></tr></tbody></table></div>
+</section>
+<section class="panel" id="p-war" role="tabpanel" aria-labelledby="t-war" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Warrior</span><span class="sk">Blade Split · 검광 분화</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atn · atq</span></div>
+<h3>현재 각성기</h3>
+<p>쓰면 <b>10초</b> 동안 영웅 평타마다 대상 주변 400 의 적 최대 3명에게 검광 물리 <b>50 + 1.5×AP</b> · 맞은 적에 「파격」 — 받는 물리 피해(평타·물리 스킬) <b>+4%/중첩</b> · 최대 5 · 5초 · 쿨 30 · 마나 150</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 이름·설명만 있고 동작이 비어 있었다 — 수치는 새로 정함</li><li>CN [미개방] 파격(중첩당 물리 취약 5% + 주는 피해 10% 감소, 최대 3)을 본체에 4% × 5중첩으로 넣음(피해 감소 없음)</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 검광 분화</b></td><td>검광 피해 +15 / 30 / 45%</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 561 그대로</td></tr><tr><td class="lv">56</td><td><b>파격 심화</b></td><td>파격 걸린 적이 주는 피해 중첩당 −1 / 2 / 3% (5중첩이면 최대 −15%)</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 562 「파격」의 피해 감소 부분 — 취약은 이미 본체에 있다</td></tr><tr><td class="lv">58</td><td><b>상급 검광 분화</b></td><td>검광이 3초 동안 검광 피해의 10 / 20 / 30% 출혈(물리)</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">58</td><td><b>소르의 칼날</b></td><td>검광 명중 시 5 / 10 / 15% 확률로 태양이 떨어져 반경 250 적에게 물리 검광 피해 × 2</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 601(5점 5~25%)을 3점으로 줄임</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 582 「육신 성화」(기절·침묵 면역 — 각성기와 무관한 생존기)</p>
+</section><section class="panel" id="p-bar" role="tabpanel" aria-labelledby="t-bar" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Barbarian</span><span class="sk">Primal Roar · 원시 포효</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atg~atq</span></div>
+<h3>현재 각성기</h3>
+<p>적 대상(사거리 200) · 물리 <b>200 + 8×AP</b> · 기절 2초 · 대상이 일직선으로 600 미끄러짐 · 부딪힌 적 <b>100 + 4×AP</b> · 바깥으로 150 튕김 · 이동속도 −40% 3초 · 쿨 30 · 마나 150</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 동작이 비어 있었다 — 피해·기절·밀침 거리·둔화 전부 새로 정함</li><li>밀리지 않는 대상(보스 등)이면 일직선 위 적이 그 자리에서 같은 효과</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 원시 포효</b></td><td>피해 +15 / 30 / 45%</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 561 그대로</td></tr><tr><td class="lv">56</td><td><b>격세유전</b></td><td>포효 후 자신에게 5 / 10 / 15초 버프 — 평타가 20% 확률로 한 번 더 친다(평타 100%, 이중 참격과 같은 즉시 타격)</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 562 「중참」을 우리 맵의 추가 타격(<code>ZzXtra</code> 계열)으로</td></tr><tr><td class="lv">58</td><td><b>상급 원시 포효</b></td><td>재사용 대기 −3 / 6 / 9초 · 기절 +0.5 / 1 / 1.5초</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 581 은 기절·둔화 +1/2/3초 — 보스 기절이 너무 길어 기절만 절반</td></tr><tr><td class="lv">58</td><td><b>원초 투사</b></td><td>격세유전 중 어택파워 +5 / 10 / 15% · 3점이면 피격 시 10초마다 한 번 둘레 300 에 작은 포효(100 + 4×AP · 둔화)</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 601(5점)을 3점으로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 582 「불굴의 용맹」(중참 확률 +5/10/15%) — 격세유전에 확률이 겹쳐 하나로 줄임</p>
+</section><section class="panel" id="p-dru" role="tabpanel" aria-labelledby="t-dru" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Druid</span><span class="sk">Elemental Aggregate · 원소 집합체</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">ava</span></div>
+<h3>현재 각성기</h3>
+<p><b>20초</b> 동안 원소 집합체가 곁을 따라다니며 1초마다 지금 형태에 따라 — 본체: 둘레 400 적 주문 <b>30 + 0.8×SP</b> · 곰: 둘레 400 적 물리 <b>30 + 0.8×AP</b>(방어력 적용) · 늑대: 둘레 600 아군 영웅 공속 <b>+20%</b>(2초) · 트리언트: 둘레 600 아군 영웅 회복 <b>20 + 0.5×SP</b> · 쿨 60 · 마나 300</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 설명(「형태에 따라 기술이 바뀜」)만 있었다 — 형태별 효과는 새로 정함</li><li>CN 은 적 대상 → 우리는 무대상(자기 곁)</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 원소 집합체</b></td><td>형태별 효과(피해·공속·회복) +10 / 20 / 30%</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 561 그대로</td></tr><tr><td class="lv">56</td><td><b>전파</b></td><td>효과 범위 +150 / 300 / 450</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 562 그대로</td></tr><tr><td class="lv">58</td><td><b>상급 원소 집합체</b></td><td>지속 +5 / 10 / 15초</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">58</td><td><b>드루이드 종사</b></td><td>발동 간격 1초 → 0.8 / 0.6 / 0.4초</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 601(5점, 최대 −1초)을 3점으로 — 0초가 되지 않게 0.4 에서 멈춤</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 582 「권능 부여」(오라 여러 개 동시) — 우리 집합체에 오라가 없다</p>
+</section><section class="panel" id="p-ps" role="tabpanel" aria-labelledby="t-ps" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Phantom Stalker</span><span class="sk">Origin Assassination · 근원 암살</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">atp</span></div>
+<h3>현재 각성기</h3>
+<p>적 대상(800) · 0.2초 뒤 등 뒤 150 으로 순간이동 · 기절 1초 · 물리 <b>(235 + 10×AP) × (1 + 0.1×50·55레벨 탤런트 포인트)</b> · 쿨 30 · 마나 200</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 구현 그대로</li><li>CN 능력 2~4레벨(쿨 25/20/15)은 없다 — 1레벨(쿨 30) 고정</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>천정령</b></td><td>D키로 빠르게 돌격 — 거리 200 / 350 / 500</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 561 — 거리는 CN 에 숫자가 없어 정함</td></tr><tr><td class="lv">58</td><td><b>도봉무영</b></td><td>돌격이 지나간 적에게 물리 50 + 2 / 3 / 4×AP</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 581 — 피해 숫자는 정함</td></tr><tr><td class="lv">56</td><td><b>강화 근원 암살</b></td><td>피해 +20 / 40 / 60%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 562 그대로</td></tr><tr><td class="lv">58</td><td><b>상급 근원 암살</b></td><td>재사용 대기 −5 / 10 / 15초</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 582 그대로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 601 「계도라후검」 — CN 도 [미개방]</p>
+</section><section class="panel" id="p-ra" role="tabpanel" aria-labelledby="t-ra" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Ranger</span><span class="sk">Star Shooting · 천성 화살</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">atr · ats</span></div>
+<h3>현재 각성기</h3>
+<p>지점(1200) 방향으로 별 화살(속도 1600 · 거리 2000 · 폭 400) — 지나간 적 전원 물리 <b>47 + 5.5×AP</b>(적마다 1회) · 쿨 30 · 마나 150</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 구현 그대로 — 레인저 인장 흡수만 뺌(우리 맵에 인장이 없다)</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>심력 집중</b></td><td>피해 +15 / 30 / 45%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 561 그대로</td></tr><tr><td class="lv">58</td><td><b>심력 지속</b></td><td>맞은 적에게 3초 동안 피해의 5 / 10 / 15% 지속 피해</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">58</td><td><b>은하</b></td><td>사용 후 30초 동안 자신이 주는 피해 +8 / 16 / 24%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 582 그대로</td></tr><tr><td class="lv">58</td><td><b>별의 부활</b></td><td>피해 +8 / 16 / 24% · 폭 +50 / 100 / 150 · 3점이면 2회 쓴 뒤 재사용 대기</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 601(5점)을 3점으로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 562 「별의 빛」(인장 2/4/6중첩) — 인장 체계가 없다</p>
+</section><section class="panel" id="p-py" role="tabpanel" aria-labelledby="t-py" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Pyromancer</span><span class="sk">Phoenix Possession · 불사조 빙의</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">aud</span></div>
+<h3>현재 각성기</h3>
+<p>아군 영웅 하나(500, 파이로맨서 제외)에게 <b>10초</b> 빙의 — 대상 AP·SP + 시전자 SP <b>25%</b> · 대상 자리에 불사조 · 자신은 투명하게 대상 위에 붙어 받는 피해를 전부 흡수(한 번에 <b>20만</b> 이상은 제외) · 시전 가능 · 대상이 죽으면 자신도 사망 · 쿨 30 · 마나 150</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>못 쓰는 대상이면 CN 은 마나·쿨만 날림 → 환급 + 쿨 초기화 + 문구</li><li>CN 은 1.1초 버프를 1초마다 다시 검 → 10초 버프 한 번(걸 때 SP)</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>꺼지지 않는 불꽃</b></td><td>빙의 강화 효과 25% → 30 / 35 / 40%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 561 그대로(+5/10/15%p)</td></tr><tr><td class="lv">58</td><td><b>열반 지속</b></td><td>지속 +2 / 4 / 6초</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">56</td><td><b>광역 화염</b></td><td>빙의 중 화염 형태 화상 범위 +100 / 200 / 300 · 피해 +15 / 30 / 45%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 562 그대로</td></tr><tr><td class="lv">58</td><td><b>자동 유성</b></td><td>빙의 중 7 / 5 / 3초마다 작은 유성이 대상 근처 적을 강타</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 582 그대로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 601 「레이저」 — CN 도 [미개방]</p>
+</section><section class="panel" id="p-ar" role="tabpanel" aria-labelledby="t-ar" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Arcanist</span><span class="sk">Rainbow Light · 무지개빛</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">auc</span></div>
+<h3>현재 각성기</h3>
+<p>지점 대상 2000 — 그 지점이 비전 화신(Arcane Phantom) 400 안이거나 Arcanic Duet 분신 1000 안이고 길이 막히지 않았으면 순간이동 · 반경 300 적에게 주문 <b>50 + 1.5×SP</b> · 쿨 0.5 · 마나 50</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>이동 못 하는 지점이면 CN 은 마나만 날림 → 마나 50 환급 + 안내 문구</li><li>화신·분신이 없으면 쓸 곳이 없다</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 무지개빛</b></td><td>피해 +15 / 30 / 45%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 561 그대로</td></tr><tr><td class="lv">58</td><td><b>홍광 위압</b></td><td>범위 +50 / 100 / 150 · 맞은 적 이동속도 −5 / 10 / 15% · 공격속도 −10 / 20 / 30%(3초)</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">56</td><td><b>홍광 유도탄</b></td><td>쓴 뒤 비전 유도탄 1 / 2 / 3발</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 562 그대로</td></tr><tr><td class="lv">58</td><td><b>홍광 인령</b></td><td>쓴 뒤 즉시 영혼 흡수 1 / 2 / 3회 · 3점이면 영혼 흡수 지속 −50%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 582 그대로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 601 「별빛 작렬」 — CN 도 [미개방]</p>
+</section><section class="panel" id="p-ck" role="tabpanel" aria-labelledby="t-ck" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Chaotic Knight</span><span class="sk">Chaos Sovereign · 혼돈 주인</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">avf · avi</span></div>
+<h3>현재 각성기</h3>
+<p>적 하나(200)에게 혼돈 주인 1중첩(마지막으로 건 뒤 12초) · 중첩마다 그 적이 주는 모든 피해 <b>−5%</b>(최대 3) · 3중첩이 되면 자신에게 최대 체력 <b>15%</b> 보호막(10초) · 중첩 3 유지 · 쿨 10 · 마나 50</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 설명(「적 하나에 혼돈 주인 부여 · 중첩 가능」)만 있었다 — 탱커형 효과는 새로 정함</li><li>사거리 600 → 200</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>혼돈 심화</b></td><td>중첩당 피해 감소 −5% → −6 / 7 / 8% (3중첩 최대 −24%)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음 — 탱커 핵심 수치</td></tr><tr><td class="lv">56</td><td><b>혼돈 방패</b></td><td>3중첩 보호막 최대 체력 15% → 20 / 25 / 30%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">섀도 샤먼·어스퀘 완전 면역(8초·2초)보다 약하게</td></tr><tr><td class="lv">58</td><td><b>혼돈 도발</b></td><td>중첩을 걸 때마다 그 적이 1 / 2 / 3초 동안 자신을 공격(보스는 제외)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">탱커 어그로 수단 — 보스는 원작 어그로 규칙을 깨지 않게 뺌</td></tr><tr><td class="lv">58</td><td><b>혼돈 역류</b></td><td>보호막이 흡수한 피해의 10 / 20 / 30% 를 혼돈 주인 대상에게 주문 피해로 되돌림</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">다른 직업의 「자신 피해 +8/16/24%」 자리</td></tr></tbody></table></div>
 
-<h2>모든 각성기에 공통으로 다른 점</h2>
-<div class="note">
-<ul>
-  <li><b>습득 조건</b> — CN: 55레벨 + 2차 고사(中等职业考核) 통과. 우리: <b>60레벨 + 2차 전직(Hero Trial of Sylph 2nd, <code>EQA≥2</code>)</b>, 탤런트 36번 칸 1점(파이터만 39번 칸 예정).</li>
-  <li><span class="tag t-miss">빠짐</span> <b>일반 플레이로 2차 전직을 마칠 방법이 없다.</b> Sylph 2차 시험 메뉴는 있지만 원작 시험 완료가 전부 1단계만 기록한다 — 지금은 <code>-테스트</code> 영웅(2차 전직 완료로 생성)만 각성기를 찍을 수 있다.</li>
-  <li><span class="tag t-miss">빠짐</span> <b>CN 강화 탤런트(56·58·60레벨)는 한 개도 옮기지 않았다.</b> 각성기 칸 하나만 넣었다. 탤런트 창 세 번째 덩어리에는 37·39·40·42·43번 칸이 남아 있어 자리는 있다(맨 오른쪽 열 32·35·38·41·44 는 비우는 규칙).</li>
-  <li><b>공통 장치</b> — G 버튼 (3,1) · 기본 Channel 연출 비움 · 한/영 설명(<code>-skill eng</code>) · <code>-ㅋ</code> 쿨 초기화 · <code>-sk</code> 「각성기」 줄(문맥 <code>p*10+9</code>) · Patrol 버튼은 명령 카드에서 뺐다(G 자리).</li>
-</ul>
-</div>
+</section><section class="panel" id="p-sb" role="tabpanel" aria-labelledby="t-sb" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Shadowblade</span><span class="sk">Abyss Falls · 심연 강림</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">auk~auo</span></div>
+<h3>현재 각성기</h3>
+<p>자신 둘레 반경 576 에 <b>30초</b> 심연(가장자리를 영혼 3개가 6초에 한 바퀴씩 돈다) — 0.2초마다 무작위 자리에 어둠의 타격(주문)·지옥의 손(물리, 방어력 적용)이 떨어져 반경 100 적에게 각 <b>16 + 1.1×혼합 위력</b> · Abyssal Will 5포인트면 심연 안 AP·SP <b>+30%×min(AP, SP)</b> · 자신이 죽으면 닫힘 · 쿨 60 · 마나 300</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>이미 열려 있으면 CN 은 마나·쿨만 날림 → 환급 + 쿨 초기화 + 문구</li><li>CN 은 땅을 황폐 타일로 바꿈 → 땅은 그대로, 영혼 3개로 범위 표시</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 심연 강림</b></td><td>타격·손 개수 +1 / 2 / 3 (0.2초마다)</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN SBG1 — 개수는 CN 에 숫자가 없어 정함</td></tr><tr><td class="lv">56</td><td><b>마귀 순격</b></td><td>심연 안에서 흑마귀(Black Demon) 공격이 순격 — 순격 피해의 10 / 20 / 30%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN SBG2 그대로</td></tr><tr><td class="lv">58</td><td><b>상급 심연의 고사</b></td><td>피해 +15 / 30 / 45%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN SBG3 그대로</td></tr><tr><td class="lv">58</td><td><b>촉수 난무</b></td><td>심연 안에서 사악한 손길 피해 상한 +25 / 50 / 75%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN SBG4 그대로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN SBG5 「심연 전환」(피해 +10~50% · 슈퍼 악마 변신) — 변신 모델·스킬이 우리 맵에 없다</p>
+</section><section class="panel" id="p-cl" role="tabpanel" aria-labelledby="t-cl" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Cleric</span><span class="sk">Manifold Divinity · 다중 신격</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">ave · avh</span></div>
+<h3>현재 각성기</h3>
+<p>Conjurator 를 배운 클레릭이 G 로 영매 형태(어둠 스킬) ↔ 신성 형태(빛 스킬) 전환 · 처음은 영매 · 형태마다 쿨 60초 따로 · 마나 300</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>쿨 중이거나 Conjurator 가 없으면 CN 은 마나만 날림 → 마나 환급</li><li>클레릭 스킬이 Conjurator 를 보던 판정 12곳을 「현재 형태」로 바꿈</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>드브로이 신문</b></td><td>전환하는 순간 반경 600 — 신성으로 바뀌면 아군 회복, 영매로 바뀌면 적 주문 피해 (30 + 1×SP) × 1 / 2 / 3</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">CN 은 이름만(「아직 개발되지 않은 특성」) — 효과는 새로 지음</td></tr><tr><td class="lv">56</td><td><b>힐베르트 신문</b></td><td>형태별 재사용 대기 60 → 50 / 40 / 30초</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">이름만 CN</td></tr><tr><td class="lv">58</td><td><b>폰 노이만 신문</b></td><td>전환 후 8초 동안 그 형태 스킬의 피해·치유 +5 / 10 / 15%</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">이름만 CN — 다른 직업 「피해 +8/16/24% 30초」보다 짧고 약하게(전환이 잦다)</td></tr><tr><td class="lv">58</td><td><b>뉘른베르크 신문</b></td><td>전환할 때 Q~R 중 남은 재사용 대기가 가장 긴 스킬 1 / 2 / 3개 초기화</td><td><span class="tag t-warn">CN 미개방</span></td><td class="mut">이름만 CN</td></tr></tbody></table></div>
 
-<h2>이식한 각성기 (20)</h2>
+</section><section class="panel" id="p-hy" role="tabpanel" aria-labelledby="t-hy" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Hydromancer</span><span class="sk">Water Dragon · 수룡술</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">asz</span></div>
+<h3>현재 각성기</h3>
+<p>지정 방향 최대 1000 돌진 · 반경 200 적 1회 주문 <b>66 + 4×SP</b> · 지나간 아군 1회 치유 <b>21 + 0.25×SP</b> · Purity of Water 점당 +5% · Boiling Water +35%(치유 없음) · 쿨 10 · 마나 50</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 기본형은 치유가 없다 — 56 「용의 근원」을 찍어야 치유. 우리는 이식 때 치유를 기본에 넣었다</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>용의 근원</b></td><td>이동 거리 +333 / 666 / 1000 · 치유 +10 / 20 / 30%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 561 — 치유는 이미 기본이라 거리 + 치유량으로</td></tr><tr><td class="lv">58</td><td><b>용의 춤</b></td><td>피해·치유 +15 / 30 / 45%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">56</td><td><b>용의 벽</b></td><td>지나간 아군 최대 1 / 2 / 3명에게 빙기옥골</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 562 그대로 — 빙기옥골이 우리 맵의 어느 버프인지 이식 때 확인</td></tr><tr><td class="lv">58</td><td><b>용의 분노</b></td><td>사용 후 30초 동안 자신이 주는 피해 +8 / 16 / 24%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 582 그대로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 601 「어수룡」 — CN 도 [미개방]</p>
+</section><section class="panel" id="p-pa" role="tabpanel" aria-labelledby="t-pa" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Paladin</span><span class="sk">War Hammer · 전투 망치</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">att</span></div>
+<h3>현재 각성기</h3>
+<p>적 대상(225) · 주문 <b>50 + 5×SP</b> · 대상 주변 450 아군 치유 <b>20 + 2×SP</b> · 10초 동안 1초마다 주문 10% + 주변 300 아군 치유 33% · 쿨 10 · 마나 50</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 구현 그대로</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 전투 망치</b></td><td>치유 반경 +50 / 100 / 150 · 치유량 +10 / 20 / 30%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 561 그대로</td></tr><tr><td class="lv">58</td><td><b>상급 전투 망치</b></td><td>피해 +15 / 30 / 45%</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">56</td><td><b>전투 망치 징벌</b></td><td>Mark of Replenishment(징벌 인장) 피해 +20 / 40 / 60% · 3점이면 전투 망치가 그 쿨 초기화</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 562 그대로</td></tr><tr><td class="lv">58</td><td><b>전투 망치 신벌</b></td><td>Divine Wrath(신벌) 피해 +15 / 30 / 45% · 3점이면 전투 망치가 그 쿨 초기화</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 582 그대로</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 601 「진리」 — CN 도 [미개방]</p>
+</section><section class="panel" id="p-me" role="tabpanel" aria-labelledby="t-me" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Medicaster</span><span class="sk">Rest Note · 쉼표</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atb</span></div>
+<h3>현재 각성기</h3>
+<p>쓰면 <b>5초</b> 동안 Q W E R T Y(Ancient Shield · Tender Cure · Payback · Remorse · Natural Prey · Last Chance) 재사용 대기 없음 · 마나는 그대로 · 쿨 60 · 마나 300</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 데이터에 지속시간이 없다(0) — 5초는 새로 정함</li><li>CN 정의는 최대 5점이지만 점수에 따른 효과가 없다 — 우리는 1점</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>늘임표</b></td><td>지속 +1 / 2 / 3초</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음 — 다른 직업 「지속 +」 자리</td></tr><tr><td class="lv">56</td><td><b>여린박</b></td><td>쉼표 중 스킬 마나 소모 −15 / 30 / 45%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">쿨이 없어져도 마나가 먼저 바닥나는 문제를 푼다</td></tr><tr><td class="lv">58</td><td><b>도돌이표</b></td><td>재사용 대기 −10 / 20 / 30초</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">쿨 60 → 30</td></tr><tr><td class="lv">58</td><td><b>피날레</b></td><td>쉼표가 끝날 때 쉼표 동안 준 치유량의 10 / 20 / 30% 를 둘레 900 아군 영웅에게 나눠 회복</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">다른 직업 「피해 +8/16/24%」의 힐러판</td></tr></tbody></table></div>
 
-<div class="card">
-  <div class="card-hd"><span class="cls">Hydromancer</span><span class="sk">Water Dragon · 수룡술</span><span class="tag t-impl">CN 구현 이식 (9월)</span><span class="ver">asz</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>지정 방향 최대 1000 돌진 · 반경 200 적 1회 주문 (66 + 4×SP) · 지나친 아군 1회 치유 (21 + 0.25×SP) · Purity of Water 점당 +5% · Boiling Water +35%(치유 없음) · 쿨 10 · 마나 50</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 기본형은 치유가 없고, 56 「용의 근원」을 찍어야 아군 치유 + 이동 거리 +333/666/1000. 우리는 9월 이식 때 치유를 기본에 넣었다.</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd><ul class="miss-list">
-      <li>56 용의 근원 — 아군 치유 · 이동 거리 +333/666/1000</li>
-      <li>58 용의 춤 — 피해·치유 +15/30/45%</li>
-      <li>56 용의 벽 — 아군 최대 1/2/3명에게 빙기옥골</li>
-      <li>58 용의 분노 — 사용 후 자신 피해 +8/16/24% 30초</li>
-      <li class="lock">60 어수룡 — CN 도 [미개방]</li></ul></dd>
-  </dl>
-</div>
+</section><section class="panel" id="p-ve" role="tabpanel" aria-labelledby="t-ve" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Venomancer</span><span class="sk">Dream Field · 몽경</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atu~aub</span></div>
+<h3>현재 각성기</h3>
+<p>지점(500)에 반경 400 결계 <b>10초</b> · 0.25초마다 결계 안 무작위 적 1명에게 주문 <b>20 + 0.6×SP</b>(40발) · 쿨 60 · 마나 300 · 결계 이펙트 Green and Mana Vortex Aura(제작 UgoUgo · 크레딧)</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 탤런트 정의가 능력을 만다라로 잘못 가리킨다 — 실제 몽경 능력은 빈 함수, 수치는 새로 정함</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 몽경</b></td><td>탄 피해 +15 / 30 / 45%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음 — 다른 직업 「피해 +15/30/45%」 자리</td></tr><tr><td class="lv">56</td><td><b>독몽</b></td><td>탄에 맞은 적이 3초 동안 탄 피해의 10 / 20 / 30% 독 피해(중첩 안 함)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">베노 정체성(지속 피해) — 레인저 「심력 지속」과 같은 크기</td></tr><tr><td class="lv">58</td><td><b>깊은 잠</b></td><td>결계 지속 +2 / 4 / 6초(탄 +8 / 16 / 24발)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">지속 +</td></tr><tr><td class="lv">58</td><td><b>몽중몽</b></td><td>결계 안 적 이동속도 −10 / 20 / 30% · 공격속도 −10 / 15 / 20%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">아케인 「홍광 위압」과 같은 둔화 크기</td></tr></tbody></table></div>
 
-<div class="card">
-  <div class="card-hd"><span class="cls">Medicaster</span><span class="sk">Rest Note · 쉼표</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atb</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>쓰면 <b>5초</b> 동안 Q W E R T Y(Ancient Shield · Tender Cure · Payback · Remorse · Natural Prey · Last Chance) 재사용 대기 없음 · 마나는 그대로 · 쿨 60 · 마나 300(CN 값)</dd>
-    <dt>정한 값</dt><dd>지속 5초 — CN 데이터에 지속시간이 없다(0).</dd>
-    <dt>빠진 CN 강화</dt><dd class="lock">CN 에도 강화 탤런트가 없다. (CN 정의는 최대 5점으로 되어 있으나 점수에 따른 효과가 없다 — 우리는 1점)</dd>
-  </dl>
-</div>
+</section><section class="panel" id="p-ch" role="tabpanel" aria-labelledby="t-ch" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Chronowarper</span><span class="sk">String Theory · 초끈</span><span class="tag t-impl">CN 구현 이식</span><span class="ver">atv</span></div>
+<h3>현재 각성기</h3>
+<p>주변 600 아군 영웅 <b>15초</b> — 주는 피해 <b>+10%</b> · 받는 치유 <b>+10%</b> · 최대 체력·마나 + 시전자 최대값 10% · 시전자는 4초마다 E Transcendimension 자동 시전(E 를 배웠을 때) · 쿨 30 · 마나 300</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 최대 마나 증가도 시전자 최대 체력으로 계산 — 버그로 보고 최대 마나로 고침</li><li>CN 은 모든 아군 유닛(소환수 포함) → 우리는 아군 영웅만</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>대칭성</b></td><td>지속 +5 / 10 / 15초</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 561 그대로</td></tr><tr><td class="lv">58</td><td><b>통일성</b></td><td>효과 +2.5 / 5 / 7.5%p (피해·치유 10% → 최대 17.5%)</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 581 그대로</td></tr><tr><td class="lv">56</td><td><b>반 데시타</b></td><td>초끈 중 자동 시전 간격 4초 → 3 / 2 / 1초</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 562(「군단 소환 간격 단축」)을 우리 자동 시전으로</td></tr><tr><td class="lv">58</td><td><b>홀로그램</b></td><td>초끈이 걸린 아군이 매초 20 / 40 / 60% 확률로 기광참</td><td><span class="tag t-ok">CN</span></td><td class="mut">CN 582 그대로 — 기광참 피해는 크로노 본인 기준</td></tr></tbody></table></div>
+<p class="mut small">빼는 것: CN 601 「좌망」 — CN 도 [미개방]</p>
+</section><section class="panel" id="p-ae" role="tabpanel" aria-labelledby="t-ae" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Aeromancer</span><span class="sk">Lightning Spirit · 번개 정령</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">auw</span></div>
+<h3>현재 각성기</h3>
+<p>지정한 자리(600)에 <b>15초</b> 번개 정령(이펙트 — 맞지도 집히지도 않음) · 1초마다 둘레 600 적 최대 3명에게 번개 주문 <b>20 + 0.6×SP</b> · 플레이어당 하나 · 쿨 20 · 마나 100</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 설명(「번개 원소 정령 소환 · 다양한 효과」)만 있었다 — 지속·피해·대상 수는 새로 정함</li><li>CN 은 적 대상 → 우리는 지점 대상</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 번개 정령</b></td><td>피해 +15 / 30 / 45%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음</td></tr><tr><td class="lv">56</td><td><b>연쇄 정령</b></td><td>대상 수 3 → 4 / 5 / 6명</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">광역형 — 피해 +45% 와 비슷한 총량</td></tr><tr><td class="lv">58</td><td><b>상급 번개 정령</b></td><td>지속 +5 / 10 / 15초</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">드루이드 「상급 원소 집합체」와 같은 크기</td></tr><tr><td class="lv">58</td><td><b>뇌격 붕괴</b></td><td>정령이 사라질 때 둘레 600 적에게 그 정령이 준 피해 합의 10 / 20 / 30% 번개 폭발</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">다른 직업 「자신 피해 +8/16/24%」 자리</td></tr></tbody></table></div>
 
-<div class="card">
-  <div class="card-hd"><span class="cls">Necromancer</span><span class="sk">Death Aura · 명계의 고리</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">ate</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>지니고 있는 동안 반경 900 오라 — 아군 영웅 AP·SP·최대 체력 +10%, 네크로 소환수 공격력·최대 체력 +10% · G: 반경 600 주문 150 + 5×SP · 쿨 30 · 마나 150(CN 값)</dd>
-    <dt>정한 값</dt><dd>오라 900 · +10% · 폭발 피해 (사용자 선택 「보통」). CN 설명은 「공격력」만 — 캐스터도 쓰도록 AP·SP 둘 다 올림.</dd>
-    <dt>빠진 CN 강화</dt><dd class="lock">CN 에 강화 탤런트 없음.</dd>
-  </dl>
-</div>
+</section><section class="panel" id="p-eq" role="tabpanel" aria-labelledby="t-eq" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Earthquaker</span><span class="sk">Invincible Slash · 무적참</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">aup · avs</span></div>
+<h3>현재 각성기</h3>
+<p>적 하나(600)에게 0.2초 돌진 → <b>2초</b> 동안 0.2초마다 둘레 300 적에게 물리 <b>40 + 1.2×AP</b>(10회, 방어력 적용) · 돌진부터 끝까지 받는 피해 전부 막음(한 번에 <b>20만</b> 이상은 제외) · 쿨 30 · 마나 150</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 설명(「주위 적을 빠르게 벰 · 자신 피해 100% 면역」)만 있었다 — 돌진·횟수·피해는 새로 정함</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 무적참</b></td><td>피해 +15 / 30 / 45%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음</td></tr><tr><td class="lv">56</td><td><b>지진참</b></td><td>마지막 타격이 둘레 400 적을 0.5 / 1 / 1.5초 기절</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">어스퀘 정체성(대지·기절)</td></tr><tr><td class="lv">58</td><td><b>끝없는 참격</b></td><td>지속 +0.4 / 0.8 / 1.2초(타격 +2 / 4 / 6회) — 면역 시간도 같이</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">면역이 같이 늘어 다른 「지속 +」보다 작게</td></tr><tr><td class="lv">58</td><td><b>대지의 갑주</b></td><td>끝난 뒤 5초 동안 받는 피해 −8 / 16 / 24%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">다른 직업 「자신 피해 +8/16/24% 30초」의 탱커판(짧게)</td></tr></tbody></table></div>
 
-<div class="card">
-  <div class="card-hd"><span class="cls">Barbarian</span><span class="sk">Primal Roar · 원시 포효</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atg~atq</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>적 대상(사거리 200) · 물리 200 + 8×AP · 기절 2초 · 대상이 일직선으로 600 미끄러짐 · 부딪힌 적 100 + 4×AP · 바깥으로 150 튕김 · 이동속도 -40% 3초 · 쿨 30 · 마나 150</dd>
-    <dt>정한 값</dt><dd>피해·기절·밀침 거리·둔화 전부(「보통」 + 이후 요청: 대상 미끄러짐, 사거리 200).</dd>
-    <dt>빠진 CN 강화</dt><dd class="lock">56 강화 원시 포효 · 56 격세유전 · 58 상급 원시 포효 · 58 불굴의 용맹 · 60 원초 투사 — CN 도 전부 [미개방]</dd>
-  </dl>
-</div>
+</section><section class="panel" id="p-ss" role="tabpanel" aria-labelledby="t-ss" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Shadow Shaman</span><span class="sk">Shadow Avatar · 암영 화신</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">aus · aut</span></div>
+<h3>현재 각성기</h3>
+<p><b>8초</b> 그림자 화신(검보라 색 · 발밑 부정 오라) — 받는 피해 전부 막음(한 번에 <b>20만</b> 이상은 제외) · 켜는 순간 Healing · Ancestral Blessing · Shadow · Earthen Totem 재사용 대기 초기화 · Earthen Totem 은 여러 개가 각자 보호막 · 쿨 60 · 마나 300</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 설명(「화신 형태 · 피해 면역 · 토템 즉시 초기화」)만 있었다 — 지속 8초와 연출은 새로 정함</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>긴 그림자</b></td><td>지속 +1 / 2 / 3초</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음 — 면역이라 1초씩만</td></tr><tr><td class="lv">56</td><td><b>그림자 토템</b></td><td>화신 중 세운 토템의 효과(치유·보호막·피해) +10 / 20 / 30%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">토템 초기화와 짝</td></tr><tr><td class="lv">58</td><td><b>어둠의 귀환</b></td><td>재사용 대기 −10 / 20 / 30초</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">쿨 60 → 30</td></tr><tr><td class="lv">58</td><td><b>그림자 전이</b></td><td>화신이 끝날 때 화신 동안 막은 피해의 5 / 10 / 15% 를 둘레 600 아군 영웅에게 보호막(5초)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">자기 면역을 파티 보호로 나눔</td></tr></tbody></table></div>
 
-<div class="card">
-  <div class="card-hd"><span class="cls">Warrior</span><span class="sk">Blade Split · 검광 분화</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atn · atq</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>G: 10초 활성 · 영웅 평타마다 대상 주변(400) 적 최대 3명에게 검광 물리 50 + 1.5×AP · 맞은 적에 「파격」 — 받는 물리 피해(평타·물리 스킬) +4%/중첩 · 최대 5 · 5초 · 쿨 30 · 마나 150</dd>
-    <dt>CN 과 다른 점</dt><dd>CN [미개방] 「파격」은 중첩당 물리 취약 5% + 피해 10% 감소, 최대 3중첩 — 우리는 각성기 본체에 4% · 5중첩만(피해 감소 없음).</dd>
-    <dt>빠진 CN 강화</dt><dd class="lock">56 강화 검광 분화 · 56 파격 · 58 상급 검광 분화(출혈) · 58 육신 성화 · 60 소르의 칼날 — CN 도 전부 [미개방]</dd>
-  </dl>
-</div>
+</section><section class="panel" id="p-ne" role="tabpanel" aria-labelledby="t-ne" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Necromancer</span><span class="sk">Death Aura · 명계의 고리</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">ate</span></div>
+<h3>현재 각성기</h3>
+<p>지니고 있는 동안 반경 900 오라 — 아군 영웅 AP·SP·최대 체력 <b>+10%</b> · 네크로 소환수 공격력·최대 체력 <b>+10%</b> · G: 반경 600 적 주문 <b>150 + 5×SP</b> · 쿨 30 · 마나 150</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 동작이 비어 있었다 — 오라 900 · +10% · 폭발 피해는 새로 정함</li><li>CN 설명은 「공격력」만 — 캐스터도 쓰도록 AP·SP 둘 다 올림</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>강화 명계의 고리</b></td><td>폭발 피해 +15 / 30 / 45%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음</td></tr><tr><td class="lv">56</td><td><b>넓어지는 고리</b></td><td>오라 효과 +2 / 4 / 6%p (10% → 최대 16%)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">크로노 「통일성」(+7.5%p)보다 조금 작게 — 오라는 상시라서</td></tr><tr><td class="lv">58</td><td><b>망자의 부름</b></td><td>폭발에 맞은 적이 6초 안에 죽으면 그 자리에 해골 소환수 1기(10초) — 동시에 최대 1 / 2 / 3기</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">네크로 소환 정체성</td></tr><tr><td class="lv">58</td><td><b>명계 수확</b></td><td>폭발이 맞힌 적 1명마다 네크로 소환수 체력 3 / 6 / 9% · 자신 마나 1 / 2 / 3% 회복(각 최대 10명분)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">다른 직업 「자신 강화」 자리</td></tr></tbody></table></div>
 
-<div class="card">
-  <div class="card-hd"><span class="cls">Phantom Stalker</span><span class="sk">Origin Assassination · 근원 암살</span><span class="tag t-impl">CN 구현 그대로</span><span class="ver">atp</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>적 대상(800) · 0.2초 뒤 등 뒤 150 순간이동 · 기절 1초 · 물리 (235 + 10×AP) × (1 + 0.1×50·55레벨 탤런트 포인트) · 쿨 30 · 마나 200</dd>
-    <dt>빠진 것</dt><dd><ul class="miss-list">
-      <li>CN 능력 2~4레벨(쿨 25/20/15 · 마나 250…) — 우리는 1레벨(쿨 30) 고정</li>
-      <li>56 천정령 — D키 돌격(점수만큼 거리)</li>
-      <li>58 도봉무영 — 돌격이 피해</li>
-      <li>56 강화 근원 암살 — 피해 +20/40/60%</li>
-      <li>58 상급 근원 암살 — 쿨 -5/10/15초</li>
-      <li class="lock">60 계도라후검 — CN 도 [미개방]</li></ul></dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Ranger</span><span class="sk">Star Shooting · 천성 화살</span><span class="tag t-impl">CN 구현 · 인장만 뺌</span><span class="ver">atr · ats</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>지점(1200) 방향 <code>EnergySpark.mdx</code> · 속도 1600 · 2000 거리 · 폭 400 적 1회 물리 47 + 5.5×AP · 쿨 30 · 마나 150 · 크기·높이 CN 그대로</dd>
-    <dt><span class="tag t-miss">빠짐</span> 레인저 인장</dt><dd>우리 맵에 인장 체계 자체가 없다. CN 에서는:
-      <ul class="miss-list">
-        <li><b>거는 곳</b> — Multi-Shot: 「화력 집중」(우리 30번 Focused Fire) 5점, 주변 적 1~2명이면 집중 모드(+5발) · 대상 1~2명에 인장 10초 / Arcane Arrow: 「마법 폭발 화살」(우리 34번 Arcane Burst) 5점, 화살마다 인장 10초 / 56 「별의 빛」: 천성 화살이 인장 2/4/6중첩</li>
-        <li><b>효과</b> — 레인저에게 받는 피해 +3%/중첩 · Hail of Arrows +1%/중첩 · 천성 화살이 전부 흡수해 <b>+100%/중첩</b></li>
-      </ul></dd>
-    <dt>빠진 CN 강화</dt><dd><ul class="miss-list">
-      <li>56 심력 집중 — 피해 +15/30/45%</li>
-      <li>56 별의 빛 — 맞은 적에게 인장 2/4/6중첩</li>
-      <li>58 심력 지속 — 3초 지속 피해 5/10/15%</li>
-      <li>58 은하 — 사용 후 자신 피해 +8/16/24% 30초</li>
-      <li>60 별의 부활 — 피해 +8~40% · 범위 증가 · 5점이면 2회 사용 후 쿨</li></ul></dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Paladin</span><span class="sk">War Hammer · 전투 망치</span><span class="tag t-impl">CN 구현 그대로</span><span class="ver">att</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>적 대상(225) · 주문 50 + 5×SP · 대상 주변 450 아군 치유 20 + 2×SP · 10초 동안 1초마다 주문 10% + 주변 300 아군 치유 33% · 쿨 10 · 마나 50</dd>
-    <dt>빠진 CN 강화</dt><dd><ul class="miss-list">
-      <li>56 강화 전투 망치 — 치유 반경 +50/100/150 · 치유량 +10/20/30%</li>
-      <li>58 상급 전투 망치 — 피해 +15/30/45%</li>
-      <li>56 전투 망치 징벌 — 징벌 인장(Mark of Replenishment) 피해 +20/40/60% · 3점: 전투 망치가 그 쿨을 초기화</li>
-      <li>58 전투 망치 신벌 — 신벌(Divine Wrath) 피해 +15/30/45% · 3점: 전투 망치가 그 쿨을 초기화</li>
-      <li class="lock">60 진리 — CN 도 [미개방]</li></ul></dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Venomancer</span><span class="sk">Dream Field · 몽경</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">atu</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>지점(500)에 반경 400 결계 10초 · 0.25초마다 결계 안 무작위 적 1명에게 주문 20 + 0.6×SP(40발) · 쿨 60 · 마나 300</dd>
-    <dt>참고</dt><dd>CN 탤런트 정의가 능력을 기본 스킬 만다라(<code>ABILITY_ID_MANDALA</code>)로 잘못 가리킨다 — 실제 몽경 능력(<code>A0SA</code>)은 빈 함수.</dd>
-    <dt>결계 이펙트</dt><dd>외부 모델 <b>Green and Mana Vortex Aura</b>(제작 UgoUgo · Hive Workshop · <b>크레딧 표기 조건</b>) ×3.5 · 색 170 · 투명도 120(aua) · 모델 중앙 원반 투명도 ×0.4 · 파티클 알파 100(aub, 눈부심 완화) — 처음 쓴 StarfallCaster 가 드루이드와 겹쳐 바꿈.</dd>
-    <dt>빠진 CN 강화</dt><dd class="lock">CN 에 강화 탤런트 없음.</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Chronowarper</span><span class="sk">String Theory · 초끈</span><span class="tag t-impl">CN 구현 · 두 군데 다름</span><span class="ver">atv</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>주변 600 아군 영웅 15초 — 주는 피해 +10% · 받는 치유 +10% · 최대 체력·마나 + 시전자 최대값 10% · 시전자 자신은 4초마다 E Transcendimension 자동 시전(E 를 배웠을 때) · 쿨 30 · 마나 300</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 은 최대 마나 증가도 시전자 <b>최대 체력</b>으로 계산 — 버그로 보고 최대 마나로 고침</li><li>CN 은 모든 아군 유닛(소환수 포함), 우리는 아군 영웅만</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd><ul class="miss-list">
-      <li>56 대칭성 — 지속 +5/10/15초</li>
-      <li>58 통일성 — 효과 +2.5/5/7.5%</li>
-      <li>56 반 데시타 — 초끈 중 군단 소환(자동 시전 간격 4 → 3/2/1초)</li>
-      <li>58 홀로그램 — 초끈 유닛이 매초 20/40/60% 확률로 기광참</li>
-      <li class="lock">60 좌망 — CN 도 [미개방]</li></ul></dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Arcanist</span><span class="sk">Rainbow Light · 무지개빛</span><span class="tag t-impl">CN 구현 그대로</span><span class="ver">auc</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>지점 대상 2000 — 그 지점이 비전 화신(Arcane Phantom) 400 안이거나 Arcanic Duet 분신 1000 안이고 길이 막히지 않았으면 순간이동, 반경 300 적에게 50 + 1.5×SP 주문 피해 · 쿨 0.5 · 마나 50</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>이동 못 하는 지점이면 CN 은 마나만 날림 → 마나 50 환급 + 안내 문구</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd><ul class="miss-list">
-      <li>56 강화 무지개빛 — 피해 +15/30/45%</li>
-      <li>58 홍광 위압 — 범위 +50/100/150 · 이속 -5/10/15% · 공속 -10/20/30%</li>
-      <li>56 홍광 유도탄 — 이후 비전 유도탄 1/2/3발</li>
-      <li>58 홍광 인령 — 이후 즉시 영혼 흡수 1/2/3회</li>
-      <li class="lock">60 별빛 작렬 — CN 도 [미개방]</li></ul></dd>
-    <dt>참고</dt><dd>화신은 55레벨 탤런트 Arcane Phantom(Arcanic Explosion 마다 하나), 분신은 Arcanic Duet. 둘 다 없으면 쓸 곳이 없다.</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Pyromancer</span><span class="sk">Phoenix Possession · 불사조 빙의</span><span class="tag t-impl">CN 구현 그대로</span><span class="ver">aud</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>아군 영웅 하나(500, 파이로맨서 제외)에게 10초 빙의 — 대상 어택파워·스펠파워 + 시전자 SP 25% · 대상 자리에 불사조 · 자신은 투명하게 대상 위에 붙어 다니며 받는 피해 전부 흡수(즉사 제외) · 시전 가능 · 대상이 죽으면 자신도 사망 · 쿨 30 · 마나 150</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>못 쓰는 대상이면 CN 은 마나·쿨만 날림 → 환급 + 쿨 초기화 + 문구</li><li>CN 은 1.1초 버프를 1초마다 다시 검(SP 변화 반영) → 10초 버프 한 번(걸 때 SP)</li><li>CN 비행 높이 60 은 지상 영웅이라 효과가 없어 뺌</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd><ul class="miss-list">
-      <li>56 꺼지지 않는 불꽃 — 효과 +5/10/15%</li>
-      <li>58 열반 지속 — 지속 +2/4/6초</li>
-      <li>56 광역 화염 — 빙의 중 화염 형태 범위 +100/200/300 · 피해 +15/30/45%</li>
-      <li>58 자동 유성 — 빙의 중 소형 유성 자동(간격 7/5/3초)</li>
-      <li class="lock">60 레이저 — CN 도 [미개방]</li></ul></dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Shadowblade</span><span class="sk">Abyss Falls · 심연 강림</span><span class="tag t-impl">CN 구현 그대로</span><span class="ver">auk</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>자신 둘레 반경 576 에 30초 동안 심연을 연다(땅은 그대로, 가장자리를 영혼 3개가 6초에 한 바퀴씩 돈다) — 0.2초마다 무작위 자리에 어둠의 타격(주문)·지옥의 손(물리)이 떨어져 반경 100 적에게 각 16 + 1.1×혼합 위력 · Abyssal Will 5포인트면 심연 안에서 AP·SP +30%×min(AP, SP) · 자신이 죽으면 닫힘 · 쿨 60 · 마나 300</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>이미 열려 있으면 CN 은 마나·쿨만 날림 → 환급 + 쿨 초기화 + 문구</li><li>CN 은 땅을 황폐 타일로 바꿈 → 땅은 그대로 두고 가장자리를 도는 영혼 3개로 범위 표시</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd><ul class="miss-list">
-      <li>56 강화 심연 강림 — 타격·손 개수 증가</li>
-      <li>56 마귀 순격 — 심연 안 흑마귀 공격이 순격(피해 10/20/30%)</li>
-      <li>58 상급 심연의 고사 — 피해 +15/30/45%</li>
-      <li>58 촉수 난무 — 심연 안 사악한 손길 피해 상한 +25/50/75%</li>
-      <li>60 심연 전환 — 피해 +10~50% · 완전 습득 시 슈퍼 악마 변신</li></ul></dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Earthquaker</span><span class="sk">Invincible Slash · 무적참</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">aup</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>적 하나(600)에게 0.2초 돌진 → 2초 동안 0.2초마다 둘레 300 적에게 물리 40 + 1.2×AP(10회) · 돌진부터 끝까지 받는 피해 전부 막음(즉사 제외) · 쿨 30 · 마나 150(CN 값)</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 은 설명(「주위 적을 빠르게 벰 · 자신 피해 100% 면역」)만 있고 동작이 비어 있음 — 돌진·횟수·피해는 새로 정함</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd>없음</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Shadow Shaman</span><span class="sk">Shadow Avatar · 암영 화신</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">aus</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>8초 그림자 화신(검보라 색 · 발밑 부정 오라) — 받는 피해 전부 막음(즉사 제외) · 켜는 순간 Healing · Ancestral Blessing · Shadow · Earthen Totem 쿨 초기화 · Earthen Totem 은 여러 개가 각자 보호막(원작은 한 개만 — 겹치면 버그) · 쿨 60 · 마나 300(CN 값)</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 은 설명(「화신 형태 · 피해 면역 · 토템 즉시 초기화」)만 있고 동작이 비어 있음 — 지속 8초와 연출은 새로 정함</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd>없음</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Fighter</span><span class="sk">Boundless Rebirth · 무상 전생</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">auu</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>슬롯 39 · 6초 동안 초식 재사용 대기시간 없음(켤 때 남은 쿨도 초기화, 마나는 그대로) · 받는 피해 70% 감소 · 쿨 30 · 마나 150(CN 값)</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 은 설명(「짧은 시간 무제한 초식 + 큰 피해 경감」)만 있고 동작이 비어 있음 — 6초 · 70% 는 새로 정함</li><li>CN 명령 shockwave 는 섀도 샤먼 토템과 겹쳐 berserk</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd>없음</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Aeromancer</span><span class="sk">Lightning Spirit · 번개 정령</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">auw</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>지정한 자리(600)에 15초 번개 정령(이펙트 — 맞지도 집히지도 않음) · 1초마다 둘레 600 적 최대 3명에게 번개 주문 20 + 0.6×SP · 플레이어당 하나 · 쿨 20 · 마나 100(CN 값)</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 은 설명(「번개 원소 정령 소환 · 다양한 효과」)만 있고 동작이 비어 있음 — 지속·피해·대상 수는 새로 정함</li><li>CN 은 적 대상 → 우리는 지점 대상 · CN 명령 controlmagic 은 다른 능력과 겹쳐 townbellon</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd>없음</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Druid</span><span class="sk">Elemental Aggregate · 원소 집합체</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">ava</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>20초 동안 원소 집합체(이펙트)가 곁을 따라다니며 1초마다 지금 형태에 따라 — 본체: 둘레 400 적 주문 30 + 0.8×SP · 곰: 둘레 400 적 물리 30 + 0.8×AP · 늑대: 둘레 600 아군 영웅 공속 +20%(2초) · 트리언트: 둘레 600 아군 영웅 회복 20 + 0.5×SP · 쿨 60 · 마나 300(CN 값)</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 은 설명(「집합체 소환 · 형태에 따라 기술이 바뀜」)만 있고 동작이 비어 있음 — 형태별 효과·수치는 새로 정함</li><li>CN 은 적 대상 → 우리는 무대상(자기 곁에 소환)</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd>56·58·60 5종 — CN 도 전부 [미개방]</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Cleric</span><span class="sk">Manifold Divinity · 다중 신격</span><span class="tag t-impl">CN 구현 그대로</span><span class="ver">ave</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>Conjurator 를 배운 클레릭이 G 로 영매 형태(어둠 스킬) ↔ 신성 형태(빛 스킬) 전환 · 처음은 영매 · 형태마다 60초 따로 · 마나 300(CN 값)</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>쿨 중이거나 Conjurator 가 없으면 CN 은 마나만 날림 → 마나 환급</li><li>CN 명령 autoharvestlumber 는 다른 능력과 겹쳐 unavengerform</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd>신문 4종 — CN 도 「아직 개발되지 않은 특성」</dd>
-  </dl>
-</div>
-
-<div class="card">
-  <div class="card-hd"><span class="cls">Chaotic Knight</span><span class="sk">Chaos Sovereign · 혼돈 주인</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">avf</span></div>
-  <dl>
-    <dt>우리 동작</dt><dd>적 하나(200)에게 혼돈 주인 1중첩(마지막으로 건 뒤 12초) · 중첩마다 그 적이 주는 모든 피해 −5%(최대 3) · 3중첩이 되면 자신에게 최대 체력 15% 보호막(10초) · 중첩 3 유지 · 쿨 10 · 마나 50</dd>
-    <dt>CN 과 다른 점</dt><dd><ul class="miss-list"><li>CN 은 설명(「적 하나에 혼돈 주인 부여 · 중첩 가능」)만 있고 동작이 비어 있음 — 탱커형 효과는 새로 정함</li><li>사거리 600 → 200 · CN 명령 autodispel 은 다른 능력과 겹쳐 unholyfrenzy</li></ul></dd>
-    <dt>빠진 CN 강화</dt><dd>없음</dd>
-  </dl>
-</div>
-
-<h2>아직 안 한 각성기 (0)</h2>
-<div class="scroll">
-<table>
-  <thead><tr><th>직업</th><th>각성기</th><th>CN</th><th>CN 설명</th><th>CN 강화 탤런트</th></tr></thead>
-  <tbody>
-  </tbody>
-</table>
-</div>
-
-<h2>남은 큰 과제</h2>
-<div class="note">
-<ul>
-  <li><b>2차 전직 획득 경로</b> — 지금은 일반 플레이로 각성기를 못 찍는다. Sylph 2차 시험 완료 시 <code>EQA=2</code> 를 기록하는 길을 만들지 결정 필요.</li>
-  <li><b>레인저 인장 체계</b> — Focused Fire·Arcane Burst 5점 효과와 천성 화살 흡수가 같이 묶여 있다.</li>
-  <li><b>CN 강화 탤런트(56·58)</b> — 열려 있는 것만 옮길 경우: 하이드로 4 · 팬텀 4 · 레인저 5 · 팔라딘 4 · 크로노 4 · 아케 4 · 파이로 4 · 섀블 5. 각 직업 37·39·40·42·43번 칸에 들어갈 수 있다.</li>
-</ul>
-</div>
+</section><section class="panel" id="p-fi" role="tabpanel" aria-labelledby="t-fi" tabindex="0" hidden>
+<div class="card-hd"><span class="cls">Fighter</span><span class="sk">Boundless Rebirth · 무상 전생</span><span class="tag t-empty">CN 빈 함수 → 새로 만듦</span><span class="ver">auu</span></div>
+<h3>현재 각성기</h3>
+<p>슬롯 39 · <b>6초</b> 동안 초식 재사용 대기 없음(켤 때 남은 쿨도 초기화, 마나는 그대로) · 받는 피해 <b>70%</b> 감소 · 쿨 30 · 마나 150</p>
+<h3>CN 과 다른 점</h3>
+<ul class="miss-list"><li>CN 은 설명(「짧은 시간 무제한 초식 + 큰 피해 경감」)만 있었다 — 6초 · 70% 는 새로 정함</li><li>CN 명령 shockwave 는 섀도 샤먼 토템과 겹쳐 berserk</li></ul>
+<h3>강화 후보 4</h3>
+<div class="scroll"><table><thead><tr><th>레벨</th><th>이름</th><th>효과 (1 / 2 / 3점)</th><th>출처</th><th>근거 · 밸런스</th></tr></thead><tbody><tr><td class="lv">56</td><td><b>무상 지속</b></td><td>지속 +1 / 2 / 3초</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">CN 강화 없음 — 메디 「늘임표」와 같은 크기</td></tr><tr><td class="lv">56</td><td><b>전생 연격</b></td><td>무상 중 초식 피해 +10 / 20 / 30%</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">쿨이 없어 이미 강해서 「+15/30/45%」보다 작게</td></tr><tr><td class="lv">58</td><td><b>윤회</b></td><td>무상이 끝날 때 쓴 초식 1회마다 최대 체력 1 / 2 / 3% 회복(최대 30%)</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">자기 회복</td></tr><tr><td class="lv">58</td><td><b>해탈</b></td><td>재사용 대기 −3 / 6 / 9초</td><td><span class="tag t-new">새로 지음</span></td><td class="mut">쿨 30 → 21</td></tr></tbody></table></div>
+<p class="mut small">탤런트 칸: 파이터는 36·37 을 이미 써서 각성기가 39 — 강화 칸도 다른 직업과 자리가 다르다</p>
+</section>
 </main>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function show(id,focus){
+    tabs.forEach(function(t){
+      var on=t.id==='t-'+id;
+      t.setAttribute('aria-selected',on?'true':'false');
+      t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+      if(on&&focus)t.focus();
+    });
+    if(history.replaceState)history.replaceState(null,'','#'+id);
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.id.slice(2));});
+    t.addEventListener('keydown',function(e){
+      var j=null;
+      if(e.key==='ArrowRight')j=(i+1)%tabs.length;
+      else if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;
+      else if(e.key==='Home')j=0;
+      else if(e.key==='End')j=tabs.length-1;
+      if(j!==null){e.preventDefault();show(tabs[j].id.slice(2),true);}
+    });
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-go]');
+    if(a){e.preventDefault();show(a.getAttribute('data-go'));window.scrollTo(0,0);}
+  });
+  var h=location.hash.replace('#','').replace(/^p-/,'');
+  if(h&&document.getElementById('t-'+h))show(h);
+})();
+</script>
 </body>
 </html>
