@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-12</span><span class="pn-cnt">2건</span><span class="pn-peek">Chronowarper Astral Body · Earthquaker Fissure</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-12</span><span class="pn-cnt">4건</span><span class="pn-peek">Chronowarper 1 · Earthquaker 1 · 기타 2</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Chronowarper</span><span class="pn-cnt">1건</span><span class="pn-peek">Astral Body</span></summary>
@@ -232,6 +232,27 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">RHQ · ZzEqPinSave · ZzEqPinBack · patch_eq_fissure_pin.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">바위가 생길 때 밀어내기 (버그 수정)</span><span class="pn-b">바위 자리의 유닛을 모두 밀어냈다 — 아군·소환수와 26번 보스 캠프파이어(회복 범위째)도 밀렸다</span><span class="pn-ar">&rarr;</span><span class="pn-a">일반 적 쫄만 밀리고 그 밖(아군·시전자·소환수·보스·정예·캠프파이어)은 제자리 · Cross Fissure 도 같음</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">2건</span><span class="pn-peek">잊혀진 마을 사냥터</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">ZzFvMobAtk · K8N · patch_fv_mob_atkpct.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">난이도별 공격력</span><span class="pn-b">난이도마다 고정 +105~225 (사실상 차이 없음)</span><span class="pn-ar">&rarr;</span><span class="pn-a">평타의 Legendary +9% · Heartcore +15% (Empowered 23%) · Nightmare +23% — 보스와 같은 비율</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">UnitBalance · J9A[1035] LAH · ZzCbarStart · ZzCbarBreak · patch_fv_impsd_hp2.py · patch_fv_hell_unique2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Imp · Shadowdancer 체력 · Hellcaller 유니크</span><span class="pn-b">Imp · Shadowdancer 노멀 1인 134만 · Hellcaller 일반 몹(노란 바, 기절로 끊김)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Imp 55만 · Shadowdancer 48만 (노멀 1인) · Hellcaller 유니크 — 끌어당김·기절 등 군중 제어에 안 걸린다 · 바람 검기 캐스팅 바가 빨강(끊을 수 없음)</span></div>
         </div>
           </div>
         </details>
@@ -1325,7 +1346,7 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-sk">잊혀진 마을 사냥터</span>
             <span class="pn-fn">UnitBalance · patch_fv_impsd_hp.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">Imp · Satyr Shadowdancer 체력</span><span class="pn-b">600,000</span><span class="pn-ar">&rarr;</span><span class="pn-a">1,800,000 (노멀 1인 기준)</span></div>
+          <div class="pn-row"><span class="pn-f">Imp · Satyr Shadowdancer 체력</span><span class="pn-b">Imp · Shadowdancer 60만</span><span class="pn-ar">&rarr;</span><span class="pn-a">180만 기준값(실제 노멀 1인 134만)</span></div>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
