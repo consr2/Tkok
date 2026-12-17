@@ -207,6 +207,47 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-16</span><span class="pn-cnt">3건</span><span class="pn-peek">명령어 -stai — AI 공격 끄기/켜기 · 시스템 신규 튜토리얼 — -ii 가이드 대체 · 명령어 -save preset1~5 이름 / -preset — 프리셋</span></summary>
+        <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">2건</span><span class="pn-peek">-stai — AI 공격 끄기/켜기 · -save preset1~5 이름 / -preset — 프리셋</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">명령어</span>
+            <span class="pn-sk">-stai — AI 공격 끄기/켜기</span>
+            <span class="pn-fn">I0TZ · patch_aicleric_stai.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">설명 추가</span><span class="pn-b">Village Elder 의 AI Cleric 버튼 설명에 없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">AI Cleric 설명 끝에 「-stai 를 입력하면 AI 의 공격을 끄고 켤 수 있다」 한 줄(영어 설명도)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">명령어</span>
+            <span class="pn-sk">-save preset1~5 이름 / -preset — 프리셋</span>
+            <span class="pn-fn">ZzPrsChat · ZzPrsAsk · ZzPrsApply · ZzPrsBusy · ZzPrsX* · patch_preset.py · patch_preset_nocombat.py · patch_preset_threads.py · patch_preset_mb.py · patch_preset_order.py · patch_preset_mem.py · patch_gamecmd3.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 명령 (전원용)</span><span class="pn-b">탤런트·스탯·장비를 바꾸려면 리스펙하고 하나씩 다시 찍고 장비도 하나씩 갈아 끼워야 했다</span><span class="pn-ar">&rarr;</span><span class="pn-a">**`-save preset1 이름`**(1~5) 으로 지금 탤런트·스탯·장착 장비를 저장하고, **`-preset`** 으로 5칸 + 취소 버튼 창을 연다. 고르면 **100,000 골드**를 내고 그 상태로 바뀐다(골드가 모자라면 「골드가 부족합니다」). 빈칸은 empty. 창 열기·적용은 전투 중이 아닐 때, 보스전 중(보스 구역 안)이 아닐 때만. 적용하면 스킬·스탯이 초기화되지 않고 끝나던 문제, 적용 뒤 딜 미터기 대신 탤런트 설명판이 떠 있던 문제 수정. 적용 순서는 스탯 → 탤런트 → 장비, 장비는 가방 아이템과 맞바꿔서 가방에 빈칸이 없어도 바뀐다. 같은 판에서 덮어쓴 프리셋이 창에 옛 이름으로 보이던 문제 수정</span></div>
+          <p class="pn-x">직업마다 5칸, 내 PC 의 저장 폴더(LocalLoad\preset&lt;직업&gt;_&lt;번호&gt;.txt)에 남아 다음 판에도 쓴다 — 다른 PC 로는 안 따라간다. 메뉴의 Game Commands 3 설명에 프리셋 사용법을 넣고 스마트키 설명은 2줄로 줄였다. 장비는 가방에서 같은 아이템(강화 단계가 다르면 같은 종류)을 찾아 끼우고, 없으면 그 칸은 빈칸. 포인트가 모자라면(월드 레벨이 낮아진 경우 등) 찍을 수 있는 만큼만 찍고 남은 점수를 알려 준다. 동물 변신 중에는 쓸 수 없다(리스펙과 같은 조건).</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">신규 튜토리얼 — -ii 가이드 대체</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">신규 튜토리얼 — -ii 가이드 대체</span>
+            <span class="pn-fn">ZzTutStart · ZzTutQuest · ZzTutStage2 · ZzTutArrive · XIP · UGN · DQO · VBQ · patch_tutorial1.py · patch_tutorial2.py · patch_tutorial2b.py · patch_tutorial3.py · patch_tutorial4.py · patch_tutorial4b.py · patch_tutorial5.py · patch_tutorial6.py · patch_tutorial7.py · patch_tutorial8.py · patch_tutorial9.py · patch_tutorial10.py · patch_tutorial11.py · patch_tutorial12.py · patch_tutorial13.py · patch_tutorial14.py · patch_tutorial15.py · patch_tutorial16.py · patch_tutorial17.py · patch_tutorial18.py · patch_tutorial19.py · patch_tutorial20.py · patch_tutorial21.py · patch_tutorial22.py · patch_tutorial22b.py · patch_tutorial23.py · patch_tutorial24.py · patch_tutorial25.py · patch_tutorial25b.py · patch_tutorial26.py · patch_tutorial27.py · patch_tutorial28.py · patch_tutorial29.py · patch_tutorial30.py · patch_tutorial31.py · patch_tutorial32.py · patch_tutorial33.py · patch_tutorial34.py · patch_tutorial35.py · patch_tutorial36.py · patch_tutorial37.py · patch_tutorial38.py · patch_tutorial39.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">처음 마을에 나왔을 때 (기본 켜짐, -ii 로 끄기/켜기) · 마을 퀘스트 · 첫 장비 · 소모품 · 스킬 찍기 · Save My Baby! 우리 · Knock Knock 문 · Vormur 퀘스트 아이템 · 영웅 저장 · 텔레포트 · 보상 받기 · 전투 1 시야 · 전투 2 어그로 · 전투 3 AI 동료 · 다시보기 버튼 · 보스 VX · Vormur Gardens · 웨이포인트 · Flamecorpse 문</span><span class="pn-b">-ii 가이드가 기본 꺼짐이었고, 켜면 긴 안내 문장이 채팅창에 연달아 나왔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">원작 가이드 문장은 더 이상 나오지 않고 튜토리얼이 대신한다(기본 켜짐). 앞의 **Royal Guard** 머리 위에 초록 화살표가 뜨고, 오른쪽에 **액션 메뉴 &gt; Chat &gt; 퀘스트 &gt; Goodbye** 아이콘 패널과 단계별 안내가 나온다. 누군가 퀘스트를 받으면 1단계가 닫히고 「OOO 님이 퀘스트를 받았다 · 퀘스트는 모두 공유 · F9 로 확인」 안내 뒤, **튜토리얼 2** — 바닥의 **빨간 점**이 마을 길을 따라 Village Elder 까지 이어지고 「마을 장로에게 가세요」가 뜬다. 장로에게 도착하면 **튜토리얼 3** — 마을의 노란 ! NPC 마다 빨간 점 길이 생기고 퀘스트를 받으면 그 길은 사라진다. 모두 받으면 **튜토리얼 4** — Equipment Vendor 까지 길과 초록 화살표, 장비 3종(천·가죽·사슬)·직업별 착용·착용 불가 빨간 글씨 안내. 내 직업이 입을 수 있는 장비를 사면 **튜토리얼 5** — 옆의 소모품 상인 2명(물약·엘릭서)에 초록 화살표, 인벤 메뉴 닫기 &gt; 상인에게 구매 안내와 주요 소모품 설명(Teleport Scroll 마을 귀환 · Elixir 10분 버프 · Smoke Screen 명중률·공속 감소 · Campfire 비전투 회복). 소모품을 하나 사면 **튜토리얼 6** — 액션 메뉴 &gt; Character Management &gt; Talent Tree 안내. 스킬을 아무거나 1개 찍으면 **튜토리얼 7** — 마을 서쪽 입구까지 빨간 점 길, 입구에 도착하면(앞 단계를 거치지 않았어도 마을 입구에 처음 들어가면 한 번) **전투 튜토리얼 1** — 시야 명령어 **-cdist 1000~4000**(추천 -cdist 2500) 안내, 한 번 쓰면 통과. 이어서 **전투 튜토리얼 2** — 몹 아래 어그로 줄 그림 2장: 빨간 줄 = 그 몹이 나를 타겟(탱커는 몹마다 빨간 줄이 되게 어그로를 잡는다), 주황 줄 = 나는 타겟이 아니다. 이 단계부터 **다음** 버튼으로 넘긴다 — 다음 쪽은 **전투 튜토리얼 3**: 마을 장로 &gt; AI Cleric(힐러) · AI Ranger(딜러), 장로에게서 AI 동료를 고용할 수 있다는 안내(3인 이하 · 레벨 39 이하 · 일반/전설, -stai). 모든 튜토리얼 패널의 닫기 왼쪽에 **다시보기** 버튼이 있어 누르면 그 단계의 채팅 안내를 다시 띄운다. 따로, Save My Baby! 의 **Watchman Harris** 를 쓰러뜨리면 우리에 초록 화살표와 액션 메뉴 &gt; Interact &gt; 손 능력 안내가 뜨고, 우리를 열면 사라진다. Knock Knock 의 **Crizzy** 를 쓰러뜨리면 Crizzy 가 있던 자리부터 Vormur 사원 바깥문까지 빨간 점과 같은 안내(손 모양 능력으로 문 클릭 → 문이 열린다)가 뜨고, 문을 열면 사라진다. 문 안 Vormur 사원에 들어서면 **Sealed Scroll → Vormur Portal Master**, **Letter to Loric → Loric** 그림과 두 NPC 까지 빨간 점이 뜨고, 두 NPC 머리 위에 초록 화살표가 뜬다(퀘스트 아이템을 누가 들고 있는지는 -qitems 로 확인한다는 안내 포함). 아이템을 건네주면 그쪽이 사라진다. 다 건네면 **Hero Saver**(빨간 열쇠, NPC 둘레에 빨간 점 원)로 영웅 저장 안내, 저장하면 Hero Saver 부터 **Proving Your Worth** 퀘스트 NPC 까지 빨간 점과 Chat &gt; 퀘스트 &gt; Goodbye 안내, 퀘스트를 받으면 **Vormur Portal Master** 의 Teleport: Tol&#x27;Calm 으로 마을 이동 안내가 이어지고 Tol&#x27;Calm 에 도착하면 **Tol&#x27;Calm Portal Master** 에 화살표와 회색 ? &gt; 액션 메뉴 &gt; Chat &gt; Claim Reward &gt; Goodbye 안내(보상은 각자 받아야 한다)가 뜨고, 보상을 받으면 이어서 **Tol&#x27;Calm 동굴 문** 안내 — 포탈부터 동굴 문까지 빨간 점과 노란 열쇠(Key to Tol&#x27;Calm Caves) &gt; Interact &gt; 손 모양, 동굴 거미(Brood Mother) 사냥 안내가 뜨고 문을 열면 끝난다. **Brood Mother** 입구에 가면 보스 VX 안내(VX 로 잡으면 상위 등급 아이템 · 첫 도전은 일반 모드 추천 · Brood Mother VX = 알을 깨지 않고 클리어 · 현재 VX 에픽 드롭 개수 — -dst 와 같은 값)가 뜨고, 공략에 실패하면 한 번 Smoke Screen 팁이 뜬다(둘 다 채팅 없이 패널 설명만). 영웅을 저장해도 다음 단계로 넘어가지 않던 문제 수정. Brood Mother 를 잡으면 Vormur 텔레포트 도착점부터 퀘스트 NPC 까지 빨간 점과 Chat &gt; Claim Reward &gt; 퀘스트 보조장비(직업마다 실제 받는 아이템 그림) 안내가 뜨고, 보상을 받으면 이어서 **Vormur Gardens** 퀘스트 NPC(Vormur Priest)까지 빨간 점(원 없이 선만), 퀘스트를 받으면 걸어서 정원까지 빨간 점과 **Game Progress** 안내(-st 수치가 메인 퀘스트로 오르고, 수치에 따라 텔레포트로 갈 수 있는 마을이 열린다) — 정원에 도착하면 끝난다. 정원 깊은 곳 **힘의 원형**에 팀원 누구든 처음 가면 튜토리얼을 켠 전원에게 — 바닥에 인원수만큼 Teleport Scroll: Vormur Gardens 가 생기고 텔레포트 스크롤 &gt; Waypoint Activator 구매(W) &gt; Portal Master &gt; Last Teleport Scroll(Q) 안내(스크롤로 Vormur Gardens 에 갔다가 Q 로 돌아와 원 위에서 활성기를 쓰면 웨이포인트가 열린다). 누구든 웨이포인트를 열면 **웨이포인트 이용해 보기** — Vormur Gardens 텔레포트 도착점부터 바로 위 힘의 원형까지 빨간 점, 들어가 이동하면 끝난다. **Flamecorpse** 를 잡으면 보스 자리부터 문까지 빨간 점(원 없이 선만)과 액션 메뉴 &gt; Interact &gt; 손 모양 안내가 뜨고, 문을 열면 끝난다. 패널의 닫기로 건너뛸 수 있다</span></div>
+          <p class="pn-x">화살표·패널은 본인에게만 보인다. 패널의 닫기는 창만 숨긴다(다음 단계에서 다시 뜬다). 보고 싶지 않으면 -ii 로 끄고, 다시 -ii 로 켜면 진행하던 단계부터 이어진다.</p>
+        </div>
+          </div>
+        </details>
+        </div>
+      </details>
+      <details class="pn-day">
         <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-12</span><span class="pn-cnt">4건</span><span class="pn-peek">Chronowarper 1 · Earthquaker 1 · 기타 2</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
