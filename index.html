@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-19</span><span class="pn-cnt">13건</span><span class="pn-peek">보스 8 · Chronowarper 1 · Fighter 1 · 기타 3</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-19</span><span class="pn-cnt">14건</span><span class="pn-peek">보스 8 · Fighter 2 · Chronowarper 1 · 기타 3</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">8건</span><span class="pn-peek">28 Voltrion · 27 Chaos Cube</span></summary>
@@ -279,6 +279,27 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">2건</span><span class="pn-peek">전직 고사</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">전직 고사</span>
+            <span class="pn-fn">s__SLLoad_callback · patch_slload_czl.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">인내 20 조건 (로드한 캐릭터)</span><span class="pn-b">저장했다가 불러온 캐릭터는 인내를 찍어 두었어도 「인내에 20 이상 찍어야 한다」로 막힘</span><span class="pn-ar">&rarr;</span><span class="pn-a">불러온 캐릭터도 찍은 인내를 제대로 인정</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">전직 고사</span>
+            <span class="pn-fn">ZzPeTick · ZzPeStart · patch_pe_seq25.py · patch_pe_seq_noadj.py · patch_pe_time27.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">초식 단계 제한 시간 · 순서 안내 표시 시간 · 순서 만들기</span><span class="pn-b">판정 25초(순서 표시 후 23초) · 안내 20초 · 앞 초식의 마지막 키와 다음 초식의 첫 키가 같은 순서도 나옴(같은 스킬 연속이라 쿨타임에 막힘)</span><span class="pn-ar">&rarr;</span><span class="pn-a">판정 27초(순서 표시 후 25초) · 안내 28초 · 이어지는 두 초식이 같은 키로 맞붙지 않게</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Chronowarper</span><span class="pn-cnt">1건</span><span class="pn-peek">Phase Transition</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
@@ -288,19 +309,6 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">V4U · V6U · patch_cw_phase_cd.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">Chrono Break 공격속도 700 (5포인트)</span><span class="pn-b">설명은 700 이지만 게임이 공격속도 증가를 +400%에서 잘라 실제로는 400과 같았음</span><span class="pn-ar">&rarr;</span><span class="pn-a">지속 중 공격 간격을 줄여 실제로 +700% 속도</span></div>
-        </div>
-          </div>
-        </details>
-        <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">1건</span><span class="pn-peek">전직 고사</span></summary>
-          <div class="pn-gbody">
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Fighter</span>
-            <span class="pn-sk">전직 고사</span>
-            <span class="pn-fn">ZzPeTick · ZzPeStart · patch_pe_seq25.py · patch_pe_seq_noadj.py · patch_pe_time27.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">초식 단계 제한 시간 · 순서 안내 표시 시간 · 순서 만들기</span><span class="pn-b">판정 25초(순서 표시 후 23초) · 안내 20초 · 앞 초식의 마지막 키와 다음 초식의 첫 키가 같은 순서도 나옴(같은 스킬 연속이라 쿨타임에 막힘)</span><span class="pn-ar">&rarr;</span><span class="pn-a">판정 27초(순서 표시 후 25초) · 안내 28초 · 이어지는 두 초식이 같은 키로 맞붙지 않게</span></div>
         </div>
           </div>
         </details>
