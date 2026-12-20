@@ -207,8 +207,158 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-20</span><span class="pn-cnt">10건</span><span class="pn-peek">Fighter 4 · Necromancer 4 · 기타 2</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-21</span><span class="pn-cnt">13건</span><span class="pn-peek">보스 11 · Chronowarper 1 · 기타 1</span></summary>
         <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">11건</span><span class="pn-peek">28 Voltrion — 방 · 28 Voltrion — 추적(선물) 쫄 · 28 Voltrion — 랜덤전기 · 28 Voltrion — 전하 외 5</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 방</span>
+            <span class="pn-fn">war3map.doo B0PW · patch_d28_corner_open.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">중앙 모서리 칸</span><span class="pn-b">중앙 육각형 옆 네 모서리 발판이 길막에 막혀 못 들어감</span><span class="pn-ar">&rarr;</span><span class="pn-a">**들어갈 수 있음** (구멍 쪽은 그대로 막힘)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 방</span>
+            <span class="pn-fn">war3map.doo · patch_d28_center_lamp_off.py · patch_d28_center_zap_dim_off.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">중앙 장식</span><span class="pn-b">중앙 육각형 둘레 네 모서리에 별 달린 파란 구슬 + 번개 장식, 육각형 위 연결 번개</span><span class="pn-ar">&rarr;</span><span class="pn-a">모두 **제거** (시야 정리)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 추적(선물) 쫄</span>
+            <span class="pn-fn">ZzD28HeatTick · patch_d28_chase_heat10.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">장판 피해</span><span class="pn-b">불 들어온 장판 위에서 0.25초마다 최대 체력 5% (5초면 죽음)</span><span class="pn-ar">&rarr;</span><span class="pn-a">0.25초마다 **10%** (2.5초면 죽음)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 방</span>
+            <span class="pn-fn">war3map.w3d D0BI · patch_d28_cloud_dark.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">바닥 구름</span><span class="pn-b">발판 아래 하얀 구름이 눈부심</span><span class="pn-ar">&rarr;</span><span class="pn-a">**어두운 남색 번개구름**으로 (밝기 약 30%)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 랜덤전기</span>
+            <span class="pn-fn">ZzD28RoamEnsure · patch_d28_roam_big.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">크기</span><span class="pn-b">전기 덩어리가 작아 잘 안 보임 (1.5배)</span><span class="pn-ar">&rarr;</span><span class="pn-a">**3.5배**로 크게 (맞는 판정 범위는 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 전하</span>
+            <span class="pn-fn">ZzD28CgUpd · patch_d28_cgbox_taunt_ghost.py · patch_d28_cgbox_move.py · patch_d28_chtag_off.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">표시</span><span class="pn-b">전하는 배정될 때 채팅 문구로만 알려 줌</span><span class="pn-ar">&rarr;</span><span class="pn-a">아이템창 바로 위 작은 칸에 내 전하 **+(빨강) / −(파랑)** 이 늘 보임(본인만) · 캐릭터를 따라다니던 +/− 글자는 제거</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 과충전</span>
+            <span class="pn-fn">ZzD28OvBlast · patch_d28_cgbox_taunt_ghost.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">도발로 끊었을 때 배터리</span><span class="pn-b">1개</span><span class="pn-ar">&rarr;</span><span class="pn-a">**인원수 ÷ 2개**(내림, 최소 1)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 추적 쫄(선물)</span>
+            <span class="pn-fn">ZzD28ChaseSpawn · patch_d28_cgbox_taunt_ghost.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">충돌</span><span class="pn-b">영웅·쫄끼리 몸으로 막힘</span><span class="pn-ar">&rarr;</span><span class="pn-a">**유닛 충돌 없음** — 뚫고 지나감</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28 Voltrion — 배터리</span>
+            <span class="pn-fn">ZzD28BatDrop · patch_d28_batslot.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">드롭 버그</span><span class="pn-b">한 판에 배터리가 32개쯤 나온 뒤로는 과충전 도발 차단·발전소 파괴·추적 처치를 해도 배터리가 안 생김</span><span class="pn-ar">&rarr;</span><span class="pn-a">주워 쓴 배터리 자리를 비워 계속 생김(동시에 최대 64개)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 큐브 — 그로기 정화 장판</span>
+            <span class="pn-fn">ZzPfSpawnReal · patch_s4_pf_full.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">유지 시간</span><span class="pn-b">그로기(무력화) 중이어도 7초가 지나면 사라짐</span><span class="pn-ar">&rarr;</span><span class="pn-a">**그로기가 끝날 때까지** 남아 있음</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">27 큐브 — 찾기(야바위)</span>
+            <span class="pn-fn">ZzS4AiTick · patch_s4_sg_remove.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">70% 문턱 특수기믹</span><span class="pn-b">보스 체력 70%가 되면 야바위(섞인 큐브 중 정답 찾기)가 1번 나옴</span><span class="pn-ar">&rarr;</span><span class="pn-a">**야바위 제거** — 70%에는 남은 지뢰만 터지고 특수기믹 없이 다음 구간으로</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Chronowarper</span><span class="pn-cnt">1건</span><span class="pn-peek">Astral Form</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Chronowarper</span>
+            <span class="pn-sk">Astral Form</span>
+            <span class="pn-fn">O9Q · patch_cw_astral_stop.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">이동 중에 쓸 때</span><span class="pn-b">이동하다가 Y 로 변신하면 멈춘 채 가만히 있어 다시 공격 명령을 내려야 했음</span><span class="pn-ar">&rarr;</span><span class="pn-a">변신이 끝나면 바로 주변 적을 자동 공격</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">Alt 드래그 핑</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">Alt 드래그 핑</span>
+            <span class="pn-fn">ZzAltPMouse · ZzAltPShow · patch_altping.py ~ patch_altping_two.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 기능</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Alt + 왼쪽 클릭 후 끌기 — **위 = 빨간 느낌표**(3초) · **아래 = 깃발**(2초) · 미니맵 핑 같이 · 사람마다 종류별로 1개만 남음 · 모두에게 보임</span></div>
+        </div>
+          </div>
+        </details>
+        </div>
+      </details>
+      <details class="pn-day">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-20</span><span class="pn-cnt">12건</span><span class="pn-peek">명령어 1 · 보스 1 · Fighter 4 · Necromancer 4 · 기타 2</span></summary>
+        <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">1건</span><span class="pn-peek">-sk — 스킬별 미터기</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">명령어</span>
+            <span class="pn-sk">-sk — 스킬별 미터기</span>
+            <span class="pn-fn">NUO · patch_inv_cfd_local.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">다른 사람 화면 깜빡임</span><span class="pn-b">누가 인벤을 열고 닫으면 다른 사람의 미터기 표가 열렸다 닫혔다</span><span class="pn-ar">&rarr;</span><span class="pn-a">인벤을 연 사람 화면에서만 처리 — 남의 미터기는 그대로 펼쳐져 있다</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">1건</span><span class="pn-peek">Zanatath — Hessel (처치 보상 NPC)</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">Zanatath — Hessel (처치 보상 NPC)</span>
+            <span class="pn-fn">MQT · patch_hessel_notimer.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">머무는 시간</span><span class="pn-b">5분 뒤 말없이 사라짐</span><span class="pn-ar">&rarr;</span><span class="pn-a">**시간 제한 없음** — 보상을 다 고를 때까지 기다린다 (다 고르면 떠나는 것은 그대로)</span></div>
+        </div>
+          </div>
+        </details>
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">4건</span><span class="pn-peek">Improved Straight · Jab · Swing · Hook · 초식 입력창 · W→Q→R 천추격 (초식) · W→E→R 천파활살 (초식)</span></summary>
           <div class="pn-gbody">
