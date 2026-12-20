@@ -207,11 +207,68 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-20</span><span class="pn-cnt">2건</span><span class="pn-peek">Necromancer Netherworld Summon (데스나이트 · 리치 · 드레드로드) · Necromancer Necrosummon (소환수)</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-20</span><span class="pn-cnt">9건</span><span class="pn-peek">Fighter 4 · Necromancer 4 · 기타 1</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">2건</span><span class="pn-peek">Netherworld Summon (데스나이트 · 리치 · 드레드로드) · Necrosummon (소환수)</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">4건</span><span class="pn-peek">Improved Straight · Jab · Swing · Hook · 초식 입력창 · W→Q→R 천추격 (초식) · W→E→R 천파활살 (초식)</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Improved Straight · Jab · Swing · Hook</span>
+            <span class="pn-fn">w3a A0V7~A0VA · T8O · patch_pg_cdtal2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">최대 포인트 · 재사용 대기시간 감소</span><span class="pn-b">최대 3점 · 0.5 / 1 / 1.5초 감소 (기본 2.5초)</span><span class="pn-ar">&rarr;</span><span class="pn-a">최대 2점 · 기본 0.5초 감소가 들어가 0점 2.0초 → 1점 1.5초 → 2점 1.0초 (예전 3점과 같음)</span></div>
+          <p class="pn-x">예전에 3점을 찍은 세이브는 불러오면 1점이 되돌아온다. 이 탤런트를 다 찍어야 열리는 Senior Heart · Empowered Jab/Swing/Hook 조건도 2점이 된다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">초식 입력창</span>
+            <span class="pn-fn">ZzPgUiMake · ZzPgUiUpd · ZzPgUiClick · patch_pg_combo_ui.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 UI</span><span class="pn-b">없음 (지금까지 누른 키를 알 수 없음)</span><span class="pn-ar">&rarr;</span><span class="pn-a">파이터 본인 화면에 3칸 박스 — Q/W/E/R 누른 순서가 실시간으로 표시 (Q ㅁ ㅁ → Q E ㅁ), 2초 동안 입력이 없거나 초식이 나간 뒤 다음 입력이면 비워짐 · 박스를 클릭하면 마우스를 따라오고 다시 클릭하면 그 자리에 놓임 · 아래 칸에 1번 칸 키로 시작하는 초식(배운 것, 최대 4개)의 남은 쿨타임 표시 (QWE 5초 / 준비, 항상 같은 순서, 안 배운 초식은 미습득)</span></div>
+          <p class="pn-x">위치는 그 판 동안만 유지된다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">W→Q→R 천추격 (초식)</span>
+            <span class="pn-fn">ZzPgFire · patch_pg_wqr_edge.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">착지 위치</span><span class="pn-b">대상 중심으로 뛰어듦</span><span class="pn-ar">&rarr;</span><span class="pn-a">대상 바로 앞(대상 중심에서 내 쪽으로 150 못 미친 곳)에 착지 · 착지 피해 범위 200 은 그대로라 대상은 맞음</span></div>
+          <p class="pn-why">적 무리 한가운데로 너무 깊이 들어감</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">W→E→R 천파활살 (초식)</span>
+            <span class="pn-fn">ZzPgFire · ZzPgJTick · patch_pg_wer_phantom.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">이동</span><span class="pn-b">대상 등 뒤로 순간이동해 치고 1초 뒤 제자리로 돌아옴</span><span class="pn-ar">&rarr;</span><span class="pn-a">본체는 제자리에 있고, 대상 등 뒤에 반투명 분신이 나타나 친다 (피해 2회·공속 감소 그대로)</span></div>
+          <p class="pn-why">순간이동 중 위험 지역에 떨어져 죽는 문제</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">4건</span><span class="pn-peek">Necrosummon (소환수) · Netherworld Summon (데스나이트 · 리치 · 드레드로드)</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Necrosummon (소환수)</span>
+            <span class="pn-fn">ZzNsLeash · patch_necro_leash_tp.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">유지 범위 1100 밖</span><span class="pn-b">네크로맨서에게서 1100 이상 멀어지면 사라짐</span><span class="pn-ar">&rarr;</span><span class="pn-a">사라지지 않고 네크로맨서 곁으로 순간이동 (네크로맨서가 죽으면 사라지는 것은 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Netherworld Summon (데스나이트 · 리치 · 드레드로드)</span>
+            <span class="pn-fn">UnitData.slk prio · patch_necro_t3_prio.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">선택 우선순위</span><span class="pn-b">다른 소환수와 같음 (Tab 순서 불규칙)</span><span class="pn-ar">&rarr;</span><span class="pn-a">네크로맨서와 같이 선택했을 때 Tab 한 번에 최상급 소환수가 먼저 선택됨</span></div>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">Necromancer</span>
@@ -227,6 +284,20 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">ZzNcRaise · ZzNsLeash · patch_necro_sel_speed.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">선택 · 이동속도</span><span class="pn-b">소환해도 따로 선택해야 함 · 소환수 자체 이동속도</span><span class="pn-ar">&rarr;</span><span class="pn-a">네크로맨서가 선택돼 있으면 소환수가 바로 같이 선택됨 (레인저 E 설치물과 같은 방식) · 이동속도가 네크로맨서 이동속도를 계속 따라감</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">타워 마을 문 통과 경험치</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">타워 마을 문 통과 경험치</span>
+            <span class="pn-fn">OZR · patch_towerdoor_xp.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">고정 경험치 (1차 전직 후 첫 통과)</span><span class="pn-b">Normal 533 · Legendary 544 · Heartcore 554 · Nightmare 565</span><span class="pn-ar">&rarr;</span><span class="pn-a">Normal 533 · Legendary 602 · Heartcore 663 · Nightmare 733</span></div>
+          <p class="pn-x">받을 수 있는 레벨(46/47/48/49 이하)은 그대로.</p>
         </div>
           </div>
         </details>
