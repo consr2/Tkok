@@ -207,11 +207,20 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-21</span><span class="pn-cnt">13건</span><span class="pn-peek">보스 11 · Chronowarper 1 · 기타 1</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-21</span><span class="pn-cnt">21건</span><span class="pn-peek">보스 12 · Chronowarper 1 · 기타 8</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">11건</span><span class="pn-peek">28 Voltrion — 방 · 28 Voltrion — 추적(선물) 쫄 · 28 Voltrion — 랜덤전기 · 28 Voltrion — 전하 외 5</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">12건</span><span class="pn-peek">25·26·27번 보스방 · 28 Voltrion — 방 · 28 Voltrion — 추적(선물) 쫄 · 28 Voltrion — 랜덤전기 외 6</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">25·26·27번 보스방</span>
+            <span class="pn-fn">ZzFogMask · patch_fog_mask.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">시작 안개</span><span class="pn-b">게임 시작부터 가 본 곳처럼 보임</span><span class="pn-ar">&rarr;</span><span class="pn-a">볼트리온처럼 **들어가기 전에는 검은 안개**</span></div>
+          <p class="pn-x">잊혀진 마을도 같음</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
@@ -316,8 +325,66 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">Alt 드래그 핑</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">8건</span><span class="pn-peek">저장 NPC · 잊혀진 마을 물약상인 · 잊혀진 마을 · Health Potion: Forgotten 외 4</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">저장 NPC</span>
+            <span class="pn-fn">I0ID·I0PS·I0AD · patch_savenpc_pos.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">버튼 자리</span><span class="pn-b">영웅 저장·업적 저장·저장 후 나가기 버튼 자리가 틀어짐(W·S·E)</span><span class="pn-ar">&rarr;</span><span class="pn-a">**Q** 영웅 저장 · **W** 업적 저장 · **Z** 저장 후 나가기</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">잊혀진 마을 물약상인</span>
+            <span class="pn-fn">ZzShopDataInit17 · patch_fv_potshop_en.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">영어 툴팁</span><span class="pn-b">`-skill eng` 에서도 한국어 툴팁</span><span class="pn-ar">&rarr;</span><span class="pn-a">`-skill eng` 이면 **영어 툴팁** (상점 칸 11개 · 가방의 마을 전용 물약·와드·스크롤)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">잊혀진 마을</span>
+            <span class="pn-fn">ZzFogTick · patch_fv_fog.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">시야</span><span class="pn-b">마을 안도 전장의 안개로 가려짐</span><span class="pn-ar">&rarr;</span><span class="pn-a">누군가 한 번 마을에 들어가면 그 판 내내 **마을 전체(울타리 안) 시야 공개**(파티 전원, 첫 마을과 같음) · 마을 입장 판정도 울타리 범위로</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">Health Potion: Forgotten</span>
+            <span class="pn-fn">A1QH · patch_fv_hppot2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">회복량 · 쿨다운</span><span class="pn-b">HP 4000 회복 · 쿨 50초</span><span class="pn-ar">&rarr;</span><span class="pn-a">HP **5000** 회복 · 쿨 **60초**</span></div>
+          <p class="pn-x">잊혀진 마을 소모품 상인</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">각성기 강화</span>
+            <span class="pn-fn">ZzAwkBkDo · A6U · T8O · patch_awkup_tt.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 탤런트 칸</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">20직업 탤런트 창(-tt) **맨 오른쪽 열 4칸** — 직업별 각성기 강화 4종 · 각 최대 3점 · **탤런트 포인트로는 못 찍고 Awakening Tome(강화서) 1~4단계를 사면 그 칸 +1** · 세이브에 기록 · 리스펙해도 유지 (효과는 준비 중)</span></div>
+          <p class="pn-x">2차 전직 + 60레벨 필요. 못 찍는 경우(3/3 등) 산 골드를 돌려준다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">Awakening Tome I~IV</span>
+            <span class="pn-fn">CJN · n1QC · patch_fv_awkbook.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 판매</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">잊혀진 마을 장비 상인 **상점창(Wares: Weapons) 안**에서 판매(기존 무기 진열은 빠지고 강화서만) — 각성기 강화 **1~4단계** 서적, 사면 바로 그 칸 +1 (가격 임시 100만·200만·300만·400만 골드, `-skill eng` 영어 설명)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">1차 전직 보상</span>
+            <span class="pn-fn">SWO · ZzJ1Sync · patch_job1_lvsync.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">저장·로드</span><span class="pn-b">전직 보상(Con·주스탯 = 레벨 × 배율)이 전직한 순간 레벨로 고정 — 그 뒤 레벨업하고 저장하면 로드 때 **스탯이 초기화**되거나 포인트가 어긋남</span><span class="pn-ar">&rarr;</span><span class="pn-a">보상이 **레벨업할 때마다 같이 오름** · 저장·로드해도 그대로</span></div>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
