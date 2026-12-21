@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-21</span><span class="pn-cnt">22건</span><span class="pn-peek">보스 13 · Chronowarper 1 · 기타 8</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-21</span><span class="pn-cnt">24건</span><span class="pn-peek">보스 13 · Chronowarper 1 · 기타 10</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">13건</span><span class="pn-peek">Ultimate Guardian (5번째 수호상) · 25·26·27번 보스방 · 28 Voltrion — 방 · 28 Voltrion — 추적(선물) 쫄 외 7</span></summary>
@@ -334,8 +334,25 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">8건</span><span class="pn-peek">저장 NPC · 전직 NPC 외 상점 버튼 · 잊혀진 마을 물약상인 · 잊혀진 마을 · Health Potion: Forgotten 외 4</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">10건</span><span class="pn-peek">잊혀진 마을 · 현상금(Bounty) · 저장 NPC · 전직 NPC 외 상점 버튼 · 잊혀진 마을 물약상인 외 5</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">잊혀진 마을</span>
+            <span class="pn-fn">ZzFvInit · patch_fv_area2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">입장 판정 영역</span><span class="pn-b">마을 동남쪽 담 밖의 별개 지역 근처에 가도 마을에 들어간 것으로 처리(조건 미달이면 다리 입구로 튕김)</span><span class="pn-ar">&rarr;</span><span class="pn-a">담 안쪽만 마을로 처리</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">현상금(Bounty)</span>
+            <span class="pn-fn">UQM · TaskPointCode · ZzBntyP · patch_bounty_cap4000.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">포인트 저장 상한</span><span class="pn-b">2000</span><span class="pn-ar">&rarr;</span><span class="pn-a">4000</span></div>
+          <p class="pn-x">이전 세이브는 그대로 불러온다.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
