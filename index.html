@@ -207,6 +207,446 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-22</span><span class="pn-cnt">38건</span><span class="pn-peek">명령어 1 · 보스 1 · Shadowblade 5 · Aeromancer 3 · Chaotic Knight 2 · Chronowarper 2 · Hydromancer 2 · Shadow Shaman 2 · Venomancer 2 · Arcanist 1 · Barbarian 1 · Cleric 1 · Druid 1 · Earthquaker 1 · Fighter 1 · Medicaster 1 · Necromancer 1 · Paladin 1 · Phantom Stalker 1 · Pyromancer 1 · Ranger 1 · Warrior 1 · 기타 5</span></summary>
+        <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">1건</span><span class="pn-peek">-sk</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">명령어</span>
+            <span class="pn-sk">-sk</span>
+            <span class="pn-fn">N0Q · patch_sk_verose.py · patch_sk_verose2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">베노맨서 Emerald Rose 분류</span><span class="pn-b">Emerald Rose 첫 타(착탄 피해)와 거기서 퍼지는 작은 로즈가 미분류로 잡힘</span><span class="pn-ar">&rarr;</span><span class="pn-a">E(Emerald Rose) 줄로 잡힘</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">1건</span><span class="pn-peek">29번 Female Death Knight · 30번 Lord Marrowgar</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Female Death Knight · 30번 Lord Marrowgar</span>
+            <span class="pn-fn">ZzAwkTmDrop · ZzAwkTmClick · patch_awktome_drop.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">드롭 추가 — 직업 전용 각성기 1단계 책</span><span class="pn-b">드롭 없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Awakening Tome I 20종(직업 전용) 중 무작위, 개수는 에픽 드롭 공식 · 장비창 가방에서 더블클릭하면 그 직업의 각성기 강화 1번째 칸 +1(최대 3 · 60레벨 · 2차 전직)</span></div>
+          <p class="pn-x">책은 저장된다. 다른 직업 책은 쓸 수 없고 상점에 팔 수 있다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Shadowblade</span><span class="pn-cnt">5건</span><span class="pn-peek">Unholy Embrace · Abyssal Touch · Tentacle Frenzy · Abyssal Touch · Abyss Falls 외 1</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadowblade</span>
+            <span class="pn-sk">Unholy Embrace</span>
+            <span class="pn-fn">ZzUtShow · patch_sb_utshow_cap.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">폭발 예정 피해 표시(보라색 숫자)</span><span class="pn-b">Tentacle Frenzy 를 찍어도 원래 상한에서 멈춤</span><span class="pn-ar">&rarr;</span><span class="pn-a">Abyss Falls 안에서는 늘어난 상한까지 표시</span></div>
+          <p class="pn-why">숫자 표시에만 강화가 빠져 있었다. 실제 피해 계산은 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadowblade</span>
+            <span class="pn-sk">Abyssal Touch · Tentacle Frenzy</span>
+            <span class="pn-fn">ZzAtBurst · patch_sb_touch_txt.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">설명</span><span class="pn-b">3초마다 터질 때의 피해 상한이 적혀 있지 않음</span><span class="pn-ar">&rarr;</span><span class="pn-a">한 번 터질 때의 상한은 원래의 40% · Tentacle Frenzy 를 찍으면 Abyss Falls 안에서 50 / 60 / 70%</span></div>
+          <p class="pn-why">실제 동작을 설명에 적었다. 수치 변경은 없다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadowblade</span>
+            <span class="pn-sk">Abyssal Touch</span>
+            <span class="pn-fn">ZzAtBurst · patch_sb_touch_heal10.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">9초마다 아군 회복량</span><span class="pn-b">최대 생명력의 50%</span><span class="pn-ar">&rarr;</span><span class="pn-a">최대 생명력의 10%</span></div>
+          <p class="pn-why">회복량이 지나치게 컸다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadowblade</span>
+            <span class="pn-sk">Abyss Falls</span>
+            <span class="pn-fn">ZzAbyTick · patch_sb_abyss_alpha.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">어둠의 타격 · 지옥의 손 이펙트</span><span class="pn-b">진하게 표시</span><span class="pn-ar">&rarr;</span><span class="pn-a">90% 투명</span></div>
+          <p class="pn-why">이펙트가 많아 화면이 어지러웠다. 피해·개수는 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadowblade</span>
+            <span class="pn-sk">Abyss Falls 각성기 강화</span>
+            <span class="pn-fn">ZzAbyTick · ZzBkTick · S8U · ZzAtBurst · patch_awkup_sb_ck.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Abyss Falls 0.2초마다 어둠의 타격·지옥의 손 +1/2/3개 · Demon Strike Abyss Falls 안에서 Black Demon 이 스친 적에게 Time Strike 피해의 10/20/30% 추가 · Greater Abyss Falls 피해 +15/30/45% · Tentacle Frenzy Abyss Falls 안에서 Unholy Embrace 피해 상한 +25/50/75%</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Aeromancer</span><span class="pn-cnt">3건</span><span class="pn-peek">Lightning Spirit · Lightning Spirit 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Lightning Spirit</span>
+            <span class="pn-fn">ZzLspSwOn · ZzLspSwOff · ZzLspMvCast · A10F · patch_ae_spirit_move.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">정령 이동</span><span class="pn-b">부른 자리에 고정</span><span class="pn-ar">&rarr;</span><span class="pn-a">정령이 있는 동안 G 가 정령을 옮기는 스킬로 바뀜(사거리 600 · 쿨 1초 · 마나 없음). 정령이 사라지면 원래 스킬로 돌아오고 남은 재사용 대기시간이 이어짐</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Lightning Spirit</span>
+            <span class="pn-fn">A10B · patch_ae_spirit60.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">재사용 대기시간</span><span class="pn-b">20초</span><span class="pn-ar">&rarr;</span><span class="pn-a">60초</span></div>
+          <p class="pn-why">지속이 15초(강화하면 최대 30초)라 거의 계속 켜 둘 수 있었다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Lightning Spirit 각성기 강화</span>
+            <span class="pn-fn">ZzLspCast · ZzLspTick · ZzLspBoom · patch_awkup_aero.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Lightning Spirit 피해 +15/30/45% · Chain Spirit 대상 3 -&gt; 4/5/6명 · Greater Lightning Spirit 지속 +5/10/15초 · Thunder Collapse 정령이 끝날 때 둘레 600 적에게 준 번개 피해 합의 10/20/30% 번개 폭발</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Chaotic Knight</span><span class="pn-cnt">2건</span><span class="pn-peek">Chaos Sovereign · Chaos Sovereign 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Chaotic Knight</span>
+            <span class="pn-sk">Chaos Sovereign</span>
+            <span class="pn-fn">ZzCkmShEnd · patch_shield_deathseq.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">보호막 이펙트</span><span class="pn-b">보호막이 다 깎이거나 끝나도 이펙트가 남음</span><span class="pn-ar">&rarr;</span><span class="pn-a">끝나면 바로 사라짐</span></div>
+          <p class="pn-why">이펙트 모델에 사라지는 동작이 없었다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Chaotic Knight</span>
+            <span class="pn-sk">Chaos Sovereign 각성기 강화</span>
+            <span class="pn-fn">ZzCkmCast · ZzCkmRDmg · ZzCkmSDmg · ZzCkmTick · patch_awkup_sb_ck.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Deeper Chaos 중첩당 피해 감소 5%→6/7/8% · Chaos Shield 3중첩 보호막 최대 체력 15%→18/21/24% · Chaos Taunt 건 적을 도발(보스·정예에게는 안 걸림), 그 적과 둘레 100/200/300 적에게 5초 동안 자신이 쌓는 어그로 +30%(보스·정예 포함) · Chaos Backlash 보호막이 흡수한 피해의 10/20/30%를 때린 적에게 주문 피해로 되돌림</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Chronowarper</span><span class="pn-cnt">2건</span><span class="pn-peek">String Theory · String Theory 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Chronowarper</span>
+            <span class="pn-sk">String Theory</span>
+            <span class="pn-fn">ZzSthCast · patch_ch_string10.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">기본 지속 · 쿨다운</span><span class="pn-b">지속 15초 · 쿨 30초</span><span class="pn-ar">&rarr;</span><span class="pn-a">지속 10초 · 쿨 60초</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Chronowarper</span>
+            <span class="pn-sk">String Theory 각성기 강화</span>
+            <span class="pn-fn">ZzSthCast · ZzSthAdd · ZzSthTick · ZzSthDDmg · patch_awkup_chro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Symmetry 지속 +3/6/9초 · Anti de Sitter Transcendimension 자동 시전 간격 4초 -&gt; 3/2/1초 · Unification 효과(피해·치유·최대 체력·최대 마나) 10% -&gt; 12.5/15/17.5% · Hologram String Theory 걸린 아군이 매초 20/40/60% 확률로 둘레 600 적 하나에게 검기(물리 50 + 1 x 크로노워퍼 AP)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Hydromancer</span><span class="pn-cnt">2건</span><span class="pn-peek">Icebone · Water Dragon 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Hydromancer</span>
+            <span class="pn-sk">Icebone</span>
+            <span class="pn-fn">ZzIbSetN · ZzIbDmg · patch_hy_icebone_buff.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">버프 표시</span><span class="pn-b">걸려 있어도 버프 창에 안 나옴</span><span class="pn-ar">&rarr;</span><span class="pn-a">버프 창에 Icebone 아이콘 · 걸려 있는 동안 몸에 얼음 이펙트(횟수를 다 쓰면 사라짐)</span></div>
+          <p class="pn-why">걸렸는지 알 수 없었다. 효과·횟수·지속은 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Hydromancer</span>
+            <span class="pn-sk">Water Dragon 각성기 강화</span>
+            <span class="pn-fn">ZzWdCast · ZzWdHit · ZzIbSetN · ZzAwkAmp · patch_awkup_hy_cl.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Dragon Source 사거리(최대 이동 거리) +333/666/1000 · 치유 +10/20/30% · Dragon Wall 지나간 아군 최대 1/2/3명에게 Icebone · Dragon Dance 피해·치유 +15/30/45% · Dragon Fury 사용 후 3초 동안 자신이 주는 피해 +8/16/24%</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Shadow Shaman</span><span class="pn-cnt">2건</span><span class="pn-peek">Shadow Avatar · Shadow Transfer · Shadow Avatar 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadow Shaman</span>
+            <span class="pn-sk">Shadow Avatar · Shadow Transfer</span>
+            <span class="pn-fn">ZzCkmShEnd · ZzShvEnd · patch_shield_deathseq.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">보호막 이펙트</span><span class="pn-b">보호막이 다 깎이거나 끝나도 이펙트가 남음</span><span class="pn-ar">&rarr;</span><span class="pn-a">끝나면 바로 사라짐</span></div>
+          <p class="pn-why">이펙트 모델에 사라지는 동작이 없었다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadow Shaman</span>
+            <span class="pn-sk">Shadow Avatar 각성기 강화</span>
+            <span class="pn-fn">ZzShvCast · ZzShvXfer · SOQ · TDQ · TLQ · patch_awkup_fg_ss.py · patch_awkup_ss_totem.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Long Shadow 지속 +1/2/3초 · Shadow Totem Shadow Avatar 중 세운 Healing Totem · Shadow Totem · Earthen Totem 의 치유·피해·보호막 +10/20/30% · Return of Darkness 재사용 대기 -5/10/15초 · Shadow Transfer 끝날 때 막은 피해의 5/10/15% 를 둘레 600 아군 영웅에게 보호막(5초)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Venomancer</span><span class="pn-cnt">2건</span><span class="pn-peek">Empowered Emerald Rose · Dream Field 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Venomancer</span>
+            <span class="pn-sk">Empowered Emerald Rose</span>
+            <span class="pn-fn">H3O · patch_ve_emprose25.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">피해 증가</span><span class="pn-b">포인트당 +10% (최대 30%)</span><span class="pn-ar">&rarr;</span><span class="pn-a">포인트당 +25% (최대 75%)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Venomancer</span>
+            <span class="pn-sk">Dream Field 각성기 강화</span>
+            <span class="pn-fn">ZzDflCast · ZzDflTick · ZzDflPsn · ZzDflSlAdd · patch_awkup_veno_pal.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Dream Field 탄 피해 +15/30/45% · Venom Dream 탄에 맞은 적이 3초 동안 탄 피해의 10/20/30% 독 피해(중첩 안 함) · Deep Sleep 결계 지속 +2/4/6초(탄 +8/16/24발) · Dream in a Dream 결계 안 적 이동속도 -10/20/30% · 공격속도 -10/15/20</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Arcanist</span><span class="pn-cnt">1건</span><span class="pn-peek">Rainbow Light 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Arcanist</span>
+            <span class="pn-sk">Rainbow Light 각성기 강화</span>
+            <span class="pn-fn">ZzRbwCast · D2O · patch_awkup_arc_pyro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Rainbow Light 피해 +15/30/45% · Prism Missiles 쓴 뒤 Arcanic Missile 1/2/3발을 0.1초 간격으로 주변 무작위 적에게(Arcanic Missile 배웠을 때, 발당 마나 20) · Prism Dread 범위 +50/100/150 · 맞은 적 3초 동안 이동속도 -5/10/15% · 공격속도 -10/20/30 · Prism Soulbind 쓴 뒤 주변 적에게 Drain Spirit 1틱 분량(피해·마나 회복)을 즉시 1/2/3회(Drain Spirit 배웠을 때) · 3점: Drain Spirit 이 같은 피해를 두 배 빠르게(지속 -50%)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Barbarian</span><span class="pn-cnt">1건</span><span class="pn-peek">Primal Roar 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Barbarian</span>
+            <span class="pn-sk">Primal Roar 각성기 강화</span>
+            <span class="pn-fn">ZzRorCast · ZzRorXHit · ZzRorSmFlush · patch_awkup_wa_ba_dr.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Primal Roar 피해 +15/30/45% · Atavism Primal Roar 후 5/10/15초 동안 평타가 20% 확률로 한 번 더 · Greater Primal Roar 재사용 대기 -3/6/9초, 기절 +0.5/1/1.5초 · Primal Champion Atavism 중 주는 피해 +5/10/15%, 3점: 평타 적중 시 10초마다 자신 둘레 300 작은 Primal Roar</span></div>
+          <p class="pn-x">작은 Primal Roar 는 바바리안만 발동한다(다른 직업에서 나가던 것 수정).</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Cleric</span><span class="pn-cnt">1건</span><span class="pn-peek">Manifold Divinity 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Cleric</span>
+            <span class="pn-sk">Manifold Divinity 각성기 강화</span>
+            <span class="pn-fn">ZzClCast · ZzClBurst · ZzAwkAmp · patch_awkup_hy_cl.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">de Broglie Oracle 전환 순간 반경 600 — 신성: 아군 치유 / 영매: 적 주문 피해 (30 + 1×SP)×1/2/3 · Hilbert Oracle 형태별 재사용 대기 60→50/40/30초 · von Neumann Oracle 전환 후 8초 동안 피해·치유 +5/10/15% · Nuremberg Oracle 전환할 때 Q~R 중 재사용 대기가 가장 긴 스킬 1/2/3개 초기화</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Druid</span><span class="pn-cnt">1건</span><span class="pn-peek">Elemental Aggregate 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Druid</span>
+            <span class="pn-sk">Elemental Aggregate 각성기 강화</span>
+            <span class="pn-fn">ZzEagTick · patch_awkup_wa_ba_dr.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Aggregate 형태별 효과(피해·공속·회복) +10/20/30% · Propagation 범위 +150/300/450 · Greater Aggregate 지속 +5/10/15초 · Druid Servant 발동 간격 1초 -&gt; 0.8/0.6/0.4초</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Earthquaker</span><span class="pn-cnt">1건</span><span class="pn-peek">Invincible Slash 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Earthquaker</span>
+            <span class="pn-sk">Invincible Slash 각성기 강화</span>
+            <span class="pn-fn">ZzWdzCast · ZzWdzTick · ZzWdzDDmg · patch_awkup_eq.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Invincible Slash 피해 +15/30/45% · Quake Slash 마지막 타격이 둘레 400 적 0.5/1/1.5초 기절 · Endless Slash 지속 +0.4/0.8/1.2초(타격 +2/4/6회, 피해 흡수도 같이) · Earthen Armor 끝난 뒤 5초 동안 받는 피해 -8/16/24%</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">1건</span><span class="pn-peek">Boundless Rebirth 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Boundless Rebirth 각성기 강화</span>
+            <span class="pn-fn">ZzFgAwCast · ZzPgDm · ZzFgAwHeal · patch_awkup_fg_ss.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Lasting Rebirth 지속 +1/2/3초 · Rebirth Combo Boundless Rebirth 중 초식 피해 +10/20/30% · Samsara 끝날 때 쓴 초식 1회마다 최대 체력 1/2/3% 회복(최대 30%) · Liberation 재사용 대기 -3/6/9초</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Medicaster</span><span class="pn-cnt">1건</span><span class="pn-peek">Rest Note 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Medicaster</span>
+            <span class="pn-sk">Rest Note 각성기 강화</span>
+            <span class="pn-fn">ZzCmCast · ZzCmMp · ZzCmCdCb · ZzCmFin · patch_awkup_medi.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Fermata 지속 +1/2/3초 · Weak Beat Rest Note 중 Q~Y 마나 소모 15/30/45% 되돌림 · Da Capo 재사용 대기 -5/10/15초 · Finale 끝날 때 Rest Note 동안 준 치유의 10/20/30% 를 둘레 900 아군 영웅에게 나눠 회복</span></div>
+          <p class="pn-x">각성기 강화 첫 구현.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">1건</span><span class="pn-peek">Death Aura 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Death Aura 각성기 강화</span>
+            <span class="pn-fn">ZzNaCast · ZzNaNear · ZzNaDie · patch_awkup_necro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Death Aura 폭발 피해 +15/30/45% · Widening Ring 오라 효과 10% -&gt; 12/14/16% · Call of the Dead 폭발에 맞은 적이 6초 안에 죽으면 해골 1기(10초, 사용 1회당 최대 1/2/3기) · Underworld Harvest 맞힌 적 1명마다(최대 10) 소환수 공격력 +1/2/3%(10초) · 자신 마나 1/2/3% 회복</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Paladin</span><span class="pn-cnt">1건</span><span class="pn-peek">War Hammer 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Paladin</span>
+            <span class="pn-sk">War Hammer 각성기 강화</span>
+            <span class="pn-fn">ZzWhCast · ZzWhAdd · HGO · patch_awkup_veno_pal.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered War Hammer 치유 반경 +50/100/150 · 치유량 +10/20/30% · Hammer of Judgment Mark of Replenishment 피해 +20/40/60%(3점: War Hammer 가 그 쿨 초기화) · Greater War Hammer 피해 +15/30/45% · Hammer of Wrath Divine Wrath 피해 +15/30/45%(3점: War Hammer 가 그 쿨 초기화)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Phantom Stalker</span><span class="pn-cnt">1건</span><span class="pn-peek">Origin Assassination 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Phantom Stalker</span>
+            <span class="pn-sk">Origin Assassination 각성기 강화</span>
+            <span class="pn-fn">ZzRsaGo · ZzPsdKey · ZzPsdTick · patch_awkup_ra_ps.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Heavenly Spirit D키로 마우스 쪽으로 빠르게 돌격 - 거리 200/350/500(마나 10/20/30 · 쿨 3초, 쿨 중 D 를 누르면 남은 초 표시) · Empowered Assassination 피해 +20/40/60% · Shadowless Blade 돌격이 지나간 적에게 물리 50 + 2/3/4×AP · Greater Assassination 재사용 대기 -5/10/15초</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Pyromancer</span><span class="pn-cnt">1건</span><span class="pn-peek">Phoenix Possession 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Pyromancer</span>
+            <span class="pn-sk">Phoenix Possession 각성기 강화</span>
+            <span class="pn-fn">ZzPsnCast · ZzPsnTick · PHU · patch_awkup_arc_pyro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Undying Flame Phoenix Possession 이 올려 주는 어택파워·스펠파워 25%→30/35/40% · Wildfire Phoenix Possession 중 Phoenix Form 의 주변 화염 피해 +15/30/45% · 반경 +100/200/300(Phoenix Form 을 켜 둬야 함) · Lasting Nirvana 지속 +2/4/6초 · Auto Meteor Phoenix Possession 중 7/5/3초마다 작은 Meteor 가 대상 근처 적에게 떨어짐(Meteor 배웠을 때, 마나 15)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Ranger</span><span class="pn-cnt">1건</span><span class="pn-peek">Star Shooting 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Ranger</span>
+            <span class="pn-sk">Star Shooting 각성기 강화</span>
+            <span class="pn-fn">ZzSshCast · ZzSshTick · patch_awkup_ra_ps.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Focused Mind 피해 +15/30/45% · Lingering Mind 맞은 적에게 3초 동안 피해의 5/10/15% 지속 피해 · Galaxy 사용 후 10초 동안 자신이 주는 피해 +8/16/24% · Star Rebirth 피해 +8/16/24% · 폭 +50/100/150 · 3점: 2회 쓴 뒤 재사용 대기</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Warrior</span><span class="pn-cnt">1건</span><span class="pn-peek">Blade Split 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Warrior</span>
+            <span class="pn-sk">Blade Split 각성기 강화</span>
+            <span class="pn-fn">ZzBspFlush · ZzBspAfter · patch_awkup_wa_ba_dr.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Blade Split 검광 피해 +15/30/45% · Deep Fracture Blade Split 의 파격이 걸린 적이 주는 피해 중첩당 -1/2/3% · Greater Blade Split 검광이 3초 동안 검광 피해의 10/20/30% 출혈(물리) · Blade of Sol 검광 명중 시 5/10/15% 확률로 반경 250 적에게 검광 피해 x2</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">5건</span><span class="pn-peek">업적 등급 · 교환석 · 잊혀진 마을 사냥터 · 저주받은 땅</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">업적 등급</span>
+            <span class="pn-fn">Z2M · MBN · patch_apt_tiers.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">13등급 텔레포트 무료</span><span class="pn-b">9000점</span><span class="pn-ar">&rarr;</span><span class="pn-a">7000점</span></div>
+          <p class="pn-x">Epic 드롭 +5% · Relic 드롭 +10% 는 9000점(15등급) 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">업적 등급</span>
+            <span class="pn-fn">ZzAptXp · patch_apt_tiers.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 14등급 — 8000점</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">54레벨 이하 영웅이 얻는 경험치 5배(처치·퀘스트·이벤트)</span></div>
+          <p class="pn-why">부캐릭터를 키우기 쉽게</p>
+          <p class="pn-x">늘어난 경험치는 55레벨이 되는 데까지만 더해진다. Pioneer 모드 제외.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">교환석</span>
+            <span class="pn-fn">ZzAwkVxBuy · patch_awktome_drop.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 재화</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">직업 전용 각성기 1단계 책을 상점에 팔면 1개(이미 1단계를 3/3 배웠으면 대신 Star Glass 10개) · 잊혀진 마을 장비 상인의 Awakening Tome I~IV(직업 공용, 사면 바로 배움)를 각 10개로 구매 · 최대 100개까지 캐릭터에 저장</span></div>
+          <p class="pn-x">보유 수는 잊혀진 마을 장비 상인을 선택하거나 -shards 로 확인.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">ZzCbarBreak · patch_ck_taunt2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">노란 게이지 끊기 (Burning Archer · Imp · Satyr Shadowdancer)</span><span class="pn-b">기절·침묵 같은 CC 로만 끊김</span><span class="pn-ar">&rarr;</span><span class="pn-a">도발로도 끊김</span></div>
+          <p class="pn-x">빨간 게이지(Hellcaller)는 그대로 못 끊는다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">저주받은 땅</span>
+            <span class="pn-fn">ZzFvInit · MNO · ZzFvCsdEnter · patch_fv_cursed.py · patch_fv_cursed_msg.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">지역 범위 · 치유 치명타</span><span class="pn-b">잊혀진 마을 위쪽 일부만 저주받은 땅으로 인식 · 치유 치명타 정상</span><span class="pn-ar">&rarr;</span><span class="pn-a">위·왼쪽 절벽까지 분지 전체가 저주받은 땅 · 그 안에서는 치유에 치명타가 터지지 않음(적에게 주는 피해 치명타는 그대로) · 들어갈 때 지역 이름 아래 안내</span></div>
+        </div>
+          </div>
+        </details>
+        </div>
+      </details>
+      <details class="pn-day">
         <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-21</span><span class="pn-cnt">24건</span><span class="pn-peek">보스 13 · Chronowarper 1 · 기타 10</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
@@ -393,7 +833,7 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">ZzAwkBkDo · A6U · T8O · patch_awkup_tt.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">새 탤런트 칸</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">20직업 탤런트 창(-tt) **맨 오른쪽 열 4칸** — 직업별 각성기 강화 4종 · 각 최대 3점 · **탤런트 포인트로는 못 찍고 Awakening Tome(강화서) 1~4단계를 사면 그 칸 +1** · 세이브에 기록 · 리스펙해도 유지 (효과는 준비 중)</span></div>
-          <p class="pn-x">2차 전직 + 60레벨 필요. 못 찍는 경우(3/3 등) 산 골드를 돌려준다.</p>
+          <p class="pn-x">2차 전직 + 60레벨 필요. 못 찍는 경우(3/3 등)에는 교환석을 쓰지 않는다.</p>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
@@ -401,7 +841,7 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-sk">Awakening Tome I~IV</span>
             <span class="pn-fn">CJN · n1QC · patch_fv_awkbook.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">새 판매</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">잊혀진 마을 장비 상인 **상점창(Wares: Weapons) 안**에서 판매(기존 무기 진열은 빠지고 강화서만) — 각성기 강화 **1~4단계** 서적, 사면 바로 그 칸 +1 (가격 임시 100만·200만·300만·400만 골드, `-skill eng` 영어 설명)</span></div>
+          <div class="pn-row"><span class="pn-f">새 판매</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">잊혀진 마을 장비 상인 **상점창(Wares: Weapons) 안**에서 판매(기존 무기 진열은 빠지고 강화서만) — 각성기 강화 **1~4단계** 서적, 사면 바로 그 칸 +1 (가격 각 교환석 10개, `-skill eng` 영어 설명)</span></div>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
