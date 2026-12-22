@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-22</span><span class="pn-cnt">39건</span><span class="pn-peek">명령어 2 · 보스 1 · Shadowblade 5 · Aeromancer 3 · Chaotic Knight 2 · Chronowarper 2 · Hydromancer 2 · Shadow Shaman 2 · Venomancer 2 · Arcanist 1 · Barbarian 1 · Cleric 1 · Druid 1 · Earthquaker 1 · Fighter 1 · Medicaster 1 · Necromancer 1 · Paladin 1 · Phantom Stalker 1 · Pyromancer 1 · Ranger 1 · Warrior 1 · 기타 5</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-22</span><span class="pn-cnt">41건</span><span class="pn-peek">명령어 2 · 보스 2 · Shadowblade 5 · Aeromancer 3 · Chaotic Knight 2 · Chronowarper 2 · Hydromancer 2 · Shadow Shaman 2 · Venomancer 2 · Arcanist 1 · Barbarian 1 · Cleric 1 · Druid 1 · Earthquaker 1 · Fighter 1 · Medicaster 1 · Necromancer 1 · Paladin 1 · Phantom Stalker 1 · Pyromancer 1 · Ranger 1 · Warrior 1 · 기타 6</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">2건</span><span class="pn-peek">-preset — 프리셋 · -sk</span></summary>
@@ -232,8 +232,17 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">1건</span><span class="pn-peek">29번 Female Death Knight · 30번 Lord Marrowgar</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">2건</span><span class="pn-peek">28번 Voltrion · 29번 Female Death Knight · 30번 Lord Marrowgar</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion</span>
+            <span class="pn-fn">ZzVkMark · patch_volt_kill.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">처치 시 진행도 (-st)</span><span class="pn-b">오르지 않음</span><span class="pn-ar">&rarr;</span><span class="pn-a">22 → 23</span></div>
+          <p class="pn-x">하드코어 VX 로 이미 잡은 캐릭터는 불러올 때 23 이 된다.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
@@ -604,8 +613,17 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">5건</span><span class="pn-peek">업적 등급 · 교환석 · 잊혀진 마을 사냥터 · 저주받은 땅</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">6건</span><span class="pn-peek">2차 전직 · 업적 등급 · 볼트리온 처치 보너스 · 교환석 외 2</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">2차 전직</span>
+            <span class="pn-fn">ZzJob2HpV · patch_job2_hp_tank.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">최대 체력 보상</span><span class="pn-b">+500 (워리어·카오틱 나이트·어스퀘이커 +1000)</span><span class="pn-ar">&rarr;</span><span class="pn-a">워리어·카오틱 나이트·어스퀘이커만 +1000, 나머지 직업은 없음</span></div>
+          <p class="pn-x">이미 2차 전직한 캐릭터에도 적용된다.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
@@ -618,12 +636,12 @@ a.tab{text-decoration:none;display:inline-block}
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
-            <span class="pn-sk">업적 등급</span>
-            <span class="pn-fn">ZzAptXp · patch_apt_tiers.py</span>
+            <span class="pn-sk">볼트리온 처치 보너스</span>
+            <span class="pn-fn">ZzAptXp · ZzVkMark · patch_volt_kill.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">새 14등급 — 8000점</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">54레벨 이하 영웅이 얻는 경험치 5배(처치·퀘스트·이벤트)</span></div>
+          <div class="pn-row"><span class="pn-f">54레벨 이하 영웅 경험치 5배</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">계정에 볼트리온 처치 기록이 있으면 54레벨 이하 영웅이 얻는 경험치 5배(처치·퀘스트·이벤트)</span></div>
           <p class="pn-why">부캐릭터를 키우기 쉽게</p>
-          <p class="pn-x">늘어난 경험치는 55레벨이 되는 데까지만 더해진다. Pioneer 모드 제외.</p>
+          <p class="pn-x">기록은 계정 코드에 저장된다. 늘어난 경험치는 55레벨이 되는 데까지만 더해진다. Pioneer 모드 제외.</p>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
