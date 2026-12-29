@@ -207,6 +207,122 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-29</span><span class="pn-cnt">10건</span><span class="pn-peek">Necromancer 4 · Fighter 3 · Venomancer 2 · 기타 1</span></summary>
+        <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">4건</span><span class="pn-peek">Obsession · Sandy Basher · Netherworld Summon · Netherworld Summon (5포인트)</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Obsession</span>
+            <span class="pn-fn">ZzNcOb · ZzNcDA · patch_obsession_necro3.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수효과 (Necromancer)</span><span class="pn-b">Necrosummon 을 쓸 때마다 상급 사령이 1기 이상 반드시 나온다 (2026-12-22 추가)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Death Attack 이 대상 주위 550 안의 다른 적 1명에게도 똑같이 피해를 준다</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Sandy Basher</span>
+            <span class="pn-fn">ZzNcUfHeal · patch_basher_necro10.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Undead Fly 가 준 피해의 10% 만큼 체력을 회복한다</span></div>
+          <p class="pn-x">2026-12-22 에 5% 로 추가한 뒤 10% 로 상향.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Netherworld Summon</span>
+            <span class="pn-fn">ZzNsHitDmg · patch_necro_nethercrit2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">사령 평타 치명타 피해</span><span class="pn-b">네크로맨서 주문 치명타 위력의 30% 반영</span><span class="pn-ar">&rarr;</span><span class="pn-a">포인트마다 35/40/45/50/60% 반영</span></div>
+          <p class="pn-x">5포인트, 주문 치명타 위력 400% 기준 치명타 배율 2.2배 → 3.4배.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Netherworld Summon (5포인트)</span>
+            <span class="pn-fn">ZzNcNS · patch_necro_top1.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">최상급 사령</span><span class="pn-b">소환마다 15% 확률 (한 번에 0~4기)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Necrosummon 을 쓸 때마다 반드시 1기</span></div>
+          <p class="pn-why">안 나오거나 여러 기가 나오는 편차를 없앤다</p>
+          <p class="pn-x">평균 0.6기 → 1기. 나머지 소환수의 상급 확률은 그대로.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">3건</span><span class="pn-peek">Empowered Fighting Will · 풍차참 (R→W→Q) · Improved Fighting Will</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Empowered Fighting Will</span>
+            <span class="pn-fn">ZzPgDm · T8O · patch_fighter_empwill2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">최대 포인트 · 초식 피해</span><span class="pn-b">최대 3점 · 초식 피해 +10 / 20 / 30%</span><span class="pn-ar">&rarr;</span><span class="pn-a">최대 2점 · 초식 피해 +15 / 30%</span></div>
+          <p class="pn-x">예전에 3점을 찍은 세이브는 불러오면 1점이 되돌아온다. Warpath Burst 조건도 2점이 된다. 마나 소모는 포인트당 초당 0.5 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">풍차참 (R→W→Q)</span>
+            <span class="pn-fn">ZzPgFire · patch_fighter_empwill2.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">피해 (칼날 1발)</span><span class="pn-b">(85 + 어택파워 × 0.05) × Improved Fighting Will 포인트 × 0.9 — 이 탤런트가 없으면 피해 0</span><span class="pn-ar">&rarr;</span><span class="pn-a">Hook 피해의 40%</span></div>
+          <p class="pn-why">Improved Fighting Will 을 안 찍으면 피해가 없었고 Hook 강화도 적용되지 않았다</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Improved Fighting Will</span>
+            <span class="pn-fn">ZzPgNum · ZzPgTick · T8O · patch_fighter_will1pt.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">최대 포인트 · 어택파워 · 늘어나는 마나 소모</span><span class="pn-b">최대 3점 · 어택파워 +5 / 10 / 15% · 마나 소모 포인트당 초당 +1 (3점 +3)</span><span class="pn-ar">&rarr;</span><span class="pn-a">최대 1점 · 1점에 어택파워 +15% · 마나 소모 초당 +1</span></div>
+          <p class="pn-x">예전에 3점을 찍은 세이브는 불러오면 2점이 되돌아온다. Empowered Fighting Will 조건도 1점이 된다. 마나 소모는 2026-12-22 에 포인트당 0.5(3점 +1.5)로 내린 뒤 다시 조정.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Venomancer</span><span class="pn-cnt">2건</span><span class="pn-peek">Catalyst Flame (Y)</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Venomancer</span>
+            <span class="pn-sk">Catalyst Flame (Y)</span>
+            <span class="pn-fn">ZzVnYDa · patch_veno_ydmg.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">자신의 스킬 피해</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">지속 중 +15%</span></div>
+          <p class="pn-x">독 피해도 포함. 평타의 물리 피해는 제외.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Venomancer</span>
+            <span class="pn-sk">Catalyst Flame (Y)</span>
+            <span class="pn-fn">ZzVnLinger · patch_veno_linger.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">독 디버프·중첩 지속시간</span><span class="pn-b">피해 틱이 빨라진 만큼 디버프와 Toxic Nail 중첩도 일찍 사라짐 (60레벨 Toxic Nail 9.2초 → 4.6초)</span><span class="pn-ar">&rarr;</span><span class="pn-a">피해 틱만 빨라지고 디버프와 중첩은 원래 시간만큼 유지</span></div>
+          <p class="pn-why">Y 를 켜면 Putrefaction 의 디버프가 오히려 짧아졌다</p>
+          <p class="pn-x">틱당 피해와 총 틱 수는 그대로. Rainbow Pansy 는 전과 같다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">Ommog Tower · Eastern Road 일반 몹</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">Ommog Tower · Eastern Road 일반 몹</span>
+            <span class="pn-fn">LDO · LPO · patch_ommog_stun.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">스턴 저항</span><span class="pn-b">35% 확률로 스턴이 바로 풀림 · 스턴·침묵·속박 등 지속시간 35% 감소</span><span class="pn-ar">&rarr;</span><span class="pn-a">저항 없음 — 다른 지역 몹과 똑같이 걸린다</span></div>
+          <p class="pn-x">원래 면역인 몹(Magical Brown Bear · 중간 보스 · 보스)은 그대로.</p>
+        </div>
+          </div>
+        </details>
+        </div>
+      </details>
+      <details class="pn-day">
         <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-23</span><span class="pn-cnt">1건</span><span class="pn-peek">보스 Crueltis</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
@@ -226,7 +342,7 @@ a.tab{text-decoration:none;display:inline-block}
         </div>
       </details>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-22</span><span class="pn-cnt">80건</span><span class="pn-peek">명령어 2 · 보스 29 · Necromancer 5 · Shadowblade 5 · Fighter 4 · Aeromancer 3 · Chaotic Knight 3 · Chronowarper 2 · Druid 2 · Hydromancer 2 · Shadow Shaman 2 · Venomancer 2 · Arcanist 1 · Barbarian 1 · Cleric 1 · Earthquaker 1 · Medicaster 1 · Paladin 1 · Phantom Stalker 1 · Pyromancer 1 · Ranger 1 · Warrior 1 · 기타 9</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-22</span><span class="pn-cnt">78건</span><span class="pn-peek">명령어 2 · 보스 29 · Shadowblade 5 · Fighter 4 · Aeromancer 3 · Chaotic Knight 3 · Necromancer 3 · Chronowarper 2 · Druid 2 · Hydromancer 2 · Shadow Shaman 2 · Venomancer 2 · Arcanist 1 · Barbarian 1 · Cleric 1 · Earthquaker 1 · Medicaster 1 · Paladin 1 · Phantom Stalker 1 · Pyromancer 1 · Ranger 1 · Warrior 1 · 기타 9</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">2건</span><span class="pn-peek">-preset — 프리셋 · -sk</span></summary>
@@ -502,53 +618,6 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">5건</span><span class="pn-peek">Last Light · Sandy Basher · Obsession · Robe of Death 외 1</span></summary>
-          <div class="pn-gbody">
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Last Light</span>
-            <span class="pn-fn">ZzNcMm · ZzNcNum · patch_lastlight_necro.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Necro Mastery 와 Phantom Mastery 를 둘 다 찍을 수 있다</span></div>
-          <p class="pn-x">둘 다 찍은 뒤 Last Light 를 빼면 포인트는 남고 Phantom Mastery 의 효과만 멈춘다. 다시 장착하면 돌아온다.</p>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Sandy Basher</span>
-            <span class="pn-fn">ZzNcUfHeal · patch_basher_necro.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Undead Fly 가 준 피해의 5% 만큼 체력을 회복한다</span></div>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Obsession</span>
-            <span class="pn-fn">ZzNcOb · ZzNcNS · patch_obsession_necro2.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Necrosummon 을 쓸 때마다 상급 사령이 1기 이상 반드시 나온다</span></div>
-          <p class="pn-x">Empowered Necrosummon 을 찍지 않아도 된다.</p>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Robe of Death</span>
-            <span class="pn-fn">ZzNcKA · patch_robe_necro.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Karma 를 사용할 때 모이는 영혼 +5</span></div>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Death Aura 각성기 강화</span>
-            <span class="pn-fn">ZzNaCast · ZzNaNear · ZzNaDie · patch_awkup_necro.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Death Aura 폭발 피해 +15/30/45% · Widening Ring 오라 효과 10% -&gt; 12/14/16% · Call of the Dead 폭발에 맞은 적이 6초 안에 죽으면 해골 1기(10초, 사용 1회당 최대 1/2/3기) · Underworld Harvest 맞힌 적 1명마다(최대 10) 소환수 공격력 +1/2/3%(10초) · 자신 마나 1/2/3% 회복</span></div>
-        </div>
-          </div>
-        </details>
-        <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Shadowblade</span><span class="pn-cnt">5건</span><span class="pn-peek">Unholy Embrace · Abyssal Touch · Tentacle Frenzy · Abyssal Touch · Abyss Falls 외 1</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
@@ -598,12 +667,12 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">4건</span><span class="pn-peek">Improved Fighting Will · Empowered Fighting Will · Faceless Mask · Lucky Star · Boundless Rebirth 각성기 강화</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">4건</span><span class="pn-peek">Empowered Fighting Will · Faceless Mask · Lucky Star · Boundless Rebirth 각성기 강화</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">Fighter</span>
-            <span class="pn-sk">Improved Fighting Will · Empowered Fighting Will</span>
+            <span class="pn-sk">Empowered Fighting Will</span>
             <span class="pn-fn">ZzPgTick · patch_fighter_willdrain05.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">늘어나는 마나 소모 (포인트당 · 초당)</span><span class="pn-b">1</span><span class="pn-ar">&rarr;</span><span class="pn-a">0.5</span></div>
@@ -691,6 +760,36 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">ZzCkmCast · ZzCkmRDmg · ZzCkmSDmg · ZzCkmTick · patch_awkup_sb_ck.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Deeper Chaos 중첩당 피해 감소 5%→6/7/8% · Chaos Shield 3중첩 보호막 최대 체력 15%→18/21/24% · Chaos Taunt 건 적을 도발(보스·정예에게는 안 걸림), 그 적과 둘레 100/200/300 적에게 5초 동안 자신이 쌓는 어그로 +30%(보스·정예 포함) · Chaos Backlash 보호막이 흡수한 피해의 10/20/30%를 때린 적에게 주문 피해로 되돌림</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">3건</span><span class="pn-peek">Last Light · Robe of Death · Death Aura 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Last Light</span>
+            <span class="pn-fn">ZzNcMm · ZzNcNum · patch_lastlight_necro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Necro Mastery 와 Phantom Mastery 를 둘 다 찍을 수 있다</span></div>
+          <p class="pn-x">둘 다 찍은 뒤 Last Light 를 빼면 포인트는 남고 Phantom Mastery 의 효과만 멈춘다. 다시 장착하면 돌아온다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Robe of Death</span>
+            <span class="pn-fn">ZzNcKA · patch_robe_necro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Karma 를 사용할 때 모이는 영혼 +5</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Death Aura 각성기 강화</span>
+            <span class="pn-fn">ZzNaCast · ZzNaNear · ZzNaDie · patch_awkup_necro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Death Aura 폭발 피해 +15/30/45% · Widening Ring 오라 효과 10% -&gt; 12/14/16% · Call of the Dead 폭발에 맞은 적이 6초 안에 죽으면 해골 1기(10초, 사용 1회당 최대 1/2/3기) · Underworld Harvest 맞힌 적 1명마다(최대 10) 소환수 공격력 +1/2/3%(10초) · 자신 마나 1/2/3% 회복</span></div>
         </div>
           </div>
         </details>
