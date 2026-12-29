@@ -207,11 +207,61 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-29</span><span class="pn-cnt">10건</span><span class="pn-peek">Necromancer 4 · Fighter 3 · Venomancer 2 · 기타 1</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-30</span><span class="pn-cnt">3건</span><span class="pn-peek">Fighter Empowered Shuffle · Necromancer Death Unleashed · Necromancer Undead Harvest (5포인트)</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">4건</span><span class="pn-peek">Obsession · Sandy Basher · Netherworld Summon · Netherworld Summon (5포인트)</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">2건</span><span class="pn-peek">Death Unleashed · Undead Harvest (5포인트)</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Death Unleashed</span>
+            <span class="pn-fn">ZzNcNum (XAF0) · patch_necro_unleashed10.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Death Attack 피해</span><span class="pn-b">없음 (Fear Mark 강화와 5포인트 3배 피해만)</span><span class="pn-ar">&rarr;</span><span class="pn-a">포인트당 +10% (5포인트 +50%)</span></div>
+          <p class="pn-x">Empowered Death Attack 과 곱해진다. Fear Mark 강화와 5포인트 30% 확률 3배는 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Undead Harvest (5포인트)</span>
+            <span class="pn-fn">ZzUfAim · ZzNcUFTick · ZzNcUF · patch_necro_uf_homing.py · patch_necro_uf_homing85.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Undead Fly 파리 움직임 · 피해</span><span class="pn-b">시전자 주위를 무작위로 배회 — 본체가 멀면 거의 안 맞음</span><span class="pn-ar">&rarr;</span><span class="pn-a">시전자 주위 800 안의 적을 쫓아가 공격한다 · 파리 피해 ×0.85</span></div>
+          <p class="pn-x">타격 주기(파리마다 1초에 한 번)와 추가 Death Attack 의 피해는 그대로. 5포인트 미만이면 전과 같다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">1건</span><span class="pn-peek">Empowered Shuffle</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Empowered Shuffle</span>
+            <span class="pn-fn">ZzPgHit · patch_fighter_empshuffle_mana.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">마나 회복 추가</span><span class="pn-b">없음 (Shuffle 지속 시간 증가만)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Shuffle 위력 증가 중 초식을 쓸 때마다 마나 20 회복</span></div>
+          <p class="pn-x">1포인트부터 적용되고 포인트로 늘지 않는다. 확률로 함께 나가는 짝 초식은 회복하지 않는다.</p>
+        </div>
+          </div>
+        </details>
+        </div>
+      </details>
+      <details class="pn-day">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-29</span><span class="pn-cnt">13건</span><span class="pn-peek">Necromancer 5 · Fighter 3 · Venomancer 2 · 기타 3</span></summary>
+        <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">5건</span><span class="pn-peek">Netherworld Summon (데스나이트 · 리치 · 드레드로드) · Obsession · Sandy Basher · Netherworld Summon 외 1</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Netherworld Summon (데스나이트 · 리치 · 드레드로드)</span>
+            <span class="pn-fn">war3map.w3a A0PF~A0PM · patch_necro_t3_zxcv.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">소환수 스킬 단축키</span><span class="pn-b">Q / W / E / R (2026-12-20 변경)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Z / X / C / V</span></div>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">Necromancer</span>
@@ -307,8 +357,25 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">Ommog Tower · Eastern Road 일반 몹</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">3건</span><span class="pn-peek">잊혀진 마을 사냥터 · Cauldron of Visions · Ommog Tower · Eastern Road 일반 몹</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">UnitBalance · patch_fv_hunthp2x.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">일반 몹 체력 (노멀 1인)</span><span class="pn-b">Burning Archer 36만 · Trickster 40만 · Shadowdancer 48만 · Imp 55만 · Satyr 60만 · Hellcaller 90만</span><span class="pn-ar">&rarr;</span><span class="pn-a">2배 — Burning Archer 72만 · Trickster 80만 · Shadowdancer 96만 · Imp 110만 · Satyr 120만 · Hellcaller 180만</span></div>
+          <p class="pn-x">난이도 · 인원 배율은 그대로 곱해진다. 보스는 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">Cauldron of Visions</span>
+            <span class="pn-fn">ZzVisEsc · FDR · patch_vision_esc.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">카메라 연출 건너뛰기</span><span class="pn-b">약 10초 동안 끝까지 기다려야 함</span><span class="pn-ar">&rarr;</span><span class="pn-a">연출 중 ESC 를 누르면 바로 끝난다 (누른 사람만)</span></div>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">몬스터</span>
@@ -1338,7 +1405,7 @@ a.tab{text-decoration:none;display:inline-block}
         </div>
       </details>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-20</span><span class="pn-cnt">12건</span><span class="pn-peek">명령어 1 · 보스 1 · Fighter 4 · Necromancer 4 · 기타 2</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-20</span><span class="pn-cnt">11건</span><span class="pn-peek">명령어 1 · 보스 1 · Fighter 4 · Necromancer 3 · 기타 2</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">1건</span><span class="pn-peek">-sk — 스킬별 미터기</span></summary>
@@ -1408,7 +1475,7 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">4건</span><span class="pn-peek">Necrosummon (소환수) · Netherworld Summon (데스나이트 · 리치 · 드레드로드)</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">3건</span><span class="pn-peek">Necrosummon (소환수) · Netherworld Summon (데스나이트 · 리치 · 드레드로드)</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
           <div class="pn-hd">
@@ -1425,14 +1492,6 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">UnitData.slk prio · patch_necro_t3_prio.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">선택 우선순위</span><span class="pn-b">다른 소환수와 같음 (Tab 순서 불규칙)</span><span class="pn-ar">&rarr;</span><span class="pn-a">네크로맨서와 같이 선택했을 때 Tab 한 번에 최상급 소환수가 먼저 선택됨</span></div>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Netherworld Summon (데스나이트 · 리치 · 드레드로드)</span>
-            <span class="pn-fn">war3map.w3a A0PF~A0PM · patch_necro_t3_qwer.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">소환수 스킬 단축키</span><span class="pn-b">Z / X / C / V</span><span class="pn-ar">&rarr;</span><span class="pn-a">Q / W / E / R</span></div>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
