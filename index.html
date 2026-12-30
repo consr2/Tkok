@@ -207,11 +207,135 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-30</span><span class="pn-cnt">18건</span><span class="pn-peek">보스 9 · Necromancer 6 · Fighter 2 · 기타 1</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-30</span><span class="pn-cnt">33건</span><span class="pn-peek">보스 24 · Necromancer 6 · Fighter 2 · 기타 1</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">9건</span><span class="pn-peek">28번 Voltrion 방어막 발전소 · 28번 Voltrion 디펜스 · 28번 Voltrion 추적</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">24건</span><span class="pn-peek">29번 Death Knight 소환 의식 · 29번 Death Knight 드롭 · 29번 Death Knight 역류의 저주 · 29번 Death Knight 초록 메테오 외 8</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 소환 의식</span>
+            <span class="pn-fn">ZzRitStart · ZzRitTick · patch_dk_ritual.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 기믹</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">보스 체력 25% 에 텐트 사이에 영혼이 모여 제단이 나타남 (체력 200만 · 30초). 30초가 다 차면 10초마다 사냥터 몹을 보스 자리로 부른다</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 소환 의식</span>
+            <span class="pn-fn">ZzRitStart · ZzRitTick · patch_dk_ritual.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">VX 조건</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">소환 의식을 부수지 않고 보스를 잡으면 VX 성공 · 부수면 실패</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 드롭</span>
+            <span class="pn-fn">ZzFvDkTick · patch_dk_ritual25.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">직업 전용 각성서</span><span class="pn-b">처치하면 항상</span><span class="pn-ar">&rarr;</span><span class="pn-a">VX 성공 때만</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 역류의 저주</span>
+            <span class="pn-fn">ZzCbarStart · patch_dk_cursebar.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">시전</span><span class="pn-b">예고 없이 바로 발사</span><span class="pn-ar">&rarr;</span><span class="pn-a">보라 바 2초 뒤 발사 (끊을 수 없음)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 역류의 저주</span>
+            <span class="pn-fn">ZzFvDkCurse · patch_dk_cursebar.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">투사체 속도</span><span class="pn-b">초속 400</span><span class="pn-ar">&rarr;</span><span class="pn-a">초속 200</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 초록 메테오</span>
+            <span class="pn-fn">ZzFvDkMeteor · patch_dk_cursebar.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">피해 범위</span><span class="pn-b">지름 600</span><span class="pn-ar">&rarr;</span><span class="pn-a">지름 400</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 검은 영혼</span>
+            <span class="pn-fn">ZzChaseTick · patch_dk_soulburn.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">초록 불판과 닿을 때</span><span class="pn-b">효과 없음 (12초 동안 계속 추적)</span><span class="pn-ar">&rarr;</span><span class="pn-a">0.8초 뒤 사라짐</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 영혼 고리</span>
+            <span class="pn-fn">ZzFvDkSpTick · patch_dk_ringspeed.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">모이는 속도</span><span class="pn-b">바깥에서 초속 약 1,270 → 안쪽에서 200 (5초)</span><span class="pn-ar">&rarr;</span><span class="pn-a">초속 200 으로 일정 (8초) — 퍼질 때와 같은 속도</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">잊혀진 마을 Burning Archer 불화살</span>
+            <span class="pn-fn">ZzFvArFire · patch_fv_diam.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">피해 범위</span><span class="pn-b">지름 800</span><span class="pn-ar">&rarr;</span><span class="pn-a">지름 300 (폭발 그림도 맞춤)</span></div>
+          <p class="pn-why">보이는 폭발(지름 약 400)보다 피해 범위가 훨씬 넓었다</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">잊혀진 마을 원거리 몹</span>
+            <span class="pn-fn">HumanUnitFunc.txt Missileart · patch_fv_mobmissile.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">기본공격 투사체 모양</span><span class="pn-b">셋 다 위습과 같은 파란 투사체</span><span class="pn-ar">&rarr;</span><span class="pn-a">Burning Archer 화살 · Satyr Trickster 보라 투사체 · Satyr Shadowdancer 초록 투사체</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">잊혀진 마을 Imp 독병</span>
+            <span class="pn-fn">ZzGooTick · patch_fv_impgoo250.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">독장판 범위 · 모양</span><span class="pn-b">지름 600 · 초록 거품 (경계가 잘 안 보임)</span><span class="pn-ar">&rarr;</span><span class="pn-a">지름 350 · 보라색 테두리 바닥 (테두리까지가 판정 범위)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">잊혀진 마을 Imp 독병</span>
+            <span class="pn-fn">ZzGooTick · patch_fv_impgoo250.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">이동속도 감소 버그</span><span class="pn-b">-300 이 적용되지 않는 경우가 있음</span><span class="pn-ar">&rarr;</span><span class="pn-a">-300 정상 적용 (최소 100)</span></div>
+          <p class="pn-x">장비·버프로 이동속도가 다시 계산되면 감소가 풀렸다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 초록 메테오</span>
+            <span class="pn-fn">ZzFelAdd · ZzFelTick · patch_dk_felfloor.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">착지 자리 불판</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">초록 불판 30초 — 지름 400 안에 있으면 0.25초마다 1,000 마법 피해</span></div>
+          <p class="pn-x">불판이 겹친 자리도 피해는 한 번만.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 영혼 고리</span>
+            <span class="pn-fn">ZzFvDkRing · patch_dk_felfloor.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">영혼 개수</span><span class="pn-b">항상 6개</span><span class="pn-ar">&rarr;</span><span class="pn-a">보스 체력 50% 이상 4개 · 50% 미만 6개</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">29번 Death Knight 초록 메테오</span>
+            <span class="pn-fn">ZzFvDkMeteor · ZzFvDkMeteorFall · patch_dk_meteor3s.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">낙하 시간</span><span class="pn-b">2초 (운석은 1.1초 뒤에야 보임)</span><span class="pn-ar">&rarr;</span><span class="pn-a">3초 (빨간 바가 끝나는 순간부터 운석이 떨어지는 게 보임)</span></div>
+          <p class="pn-x">떨어지는 자리는 바가 끝난 순간의 영웅 위치.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
