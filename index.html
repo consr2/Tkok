@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-31</span><span class="pn-cnt">2건</span><span class="pn-peek">보스 Crueltis · 보스 Crueltis</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-31</span><span class="pn-cnt">6건</span><span class="pn-peek">보스 2 · 기타 4</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">2건</span><span class="pn-peek">Crueltis</span></summary>
@@ -228,6 +228,44 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">MBN · patch_cruel_chief.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">텔레포트</span><span class="pn-b">전투 중에도 사용 가능</span><span class="pn-ar">&rarr;</span><span class="pn-a">전투 중에는 사용 불가</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">4건</span><span class="pn-peek">잊혀진 마을 사냥터 · 훈련소 Healing Dummy</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">ZzFvHcFire · patch_fv_hcmagic.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Hellcaller 바람 검기 피해 종류</span><span class="pn-b">방어력 · 마법 저항 모두 적용 안 됨</span><span class="pn-ar">&rarr;</span><span class="pn-a">마법 저항으로 줄어듦</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">ZzFvArFire · ZzGooTick · ZzFvHcFire · patch_fv_skill20.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">몹 스킬 피해</span><span class="pn-b">Burning Archer 불화살 5,000 · Imp 독장판 초당 1,000 · Hellcaller 바람 검기 10,000</span><span class="pn-ar">&rarr;</span><span class="pn-a">20% 감소 — 불화살 4,000 · 독장판 초당 800 · 바람 검기 8,000</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">잊혀진 마을 사냥터</span>
+            <span class="pn-fn">UnitWeapons · patch_fv_rangedhalf.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">원거리 몹 평타 (노멀)</span><span class="pn-b">Satyr Trickster · Satyr Shadowdancer 약 35,000 · Burning Archer 약 40,000</span><span class="pn-ar">&rarr;</span><span class="pn-a">절반 — Satyr Trickster · Satyr Shadowdancer 약 17,500 · Burning Archer 약 20,000</span></div>
+          <p class="pn-x">다른 난이도도 같은 비율로 준다. 근접 몹의 평타는 그대로다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">훈련소 Healing Dummy</span>
+            <span class="pn-fn">E1N · ZzHdTg · patch_healdummy.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">적용되는 회복 스킬</span><span class="pn-b">단일 회복 주문만 (Medicaster 는 Tender Cure 만)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Medicaster 의 Ancient Shield · Natural Prey · Last Chance 와 모든 직업의 광역 회복도 적용</span></div>
         </div>
           </div>
         </details>
