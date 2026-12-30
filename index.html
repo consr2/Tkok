@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-30</span><span class="pn-cnt">33건</span><span class="pn-peek">보스 24 · Necromancer 6 · Fighter 2 · 기타 1</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-30</span><span class="pn-cnt">39건</span><span class="pn-peek">보스 24 · Necromancer 8 · Fighter 6 · 기타 1</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">24건</span><span class="pn-peek">29번 Death Knight 소환 의식 · 29번 Death Knight 드롭 · 29번 Death Knight 역류의 저주 · 29번 Death Knight 초록 메테오 외 8</span></summary>
@@ -417,8 +417,25 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">6건</span><span class="pn-peek">Undead Harvest · Undead Harvest (5포인트) · Karma · Soul Attunement (5포인트) 외 1</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">8건</span><span class="pn-peek">Obsession · Last Light · Undead Harvest · Undead Harvest (5포인트) 외 3</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Obsession</span>
+            <span class="pn-fn">ZzNcMm · ZzNcNum · patch_necro_ringswap.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수효과 (Necromancer)</span><span class="pn-b">Necrosummon 을 쓸 때마다 상급 사령이 1기 이상 반드시 나온다 (2026-12-22 추가)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Necro Mastery 와 Phantom Mastery 를 둘 다 찍을 수 있다</span></div>
+          <p class="pn-x">둘 다 찍은 뒤 Obsession 을 빼면 포인트는 남고 Phantom Mastery 의 효과만 멈춘다. 다시 장착하면 돌아온다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Last Light</span>
+            <span class="pn-fn">ZzNcOb · ZzNcDA · patch_necro_ringswap.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Death Attack 이 대상 주위 550 안의 다른 적 1명에게도 똑같이 피해를 준다</span></div>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">Necromancer</span>
@@ -478,8 +495,41 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">2건</span><span class="pn-peek">Fighting Will · Empowered Shuffle</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">6건</span><span class="pn-peek">Boundless Rebirth · 천상십자 (QRE) · 저장 · Fighting Will 외 1</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Boundless Rebirth</span>
+            <span class="pn-fn">ZzFgAwRng · patch_fighter_rebirth_range.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">효과</span><span class="pn-b">6초 동안 초식 재사용 대기시간 없음 · 켤 때 남은 초식 쿨 초기화</span><span class="pn-ar">&rarr;</span><span class="pn-a">6초 동안 Q · W · E · R 시전 사거리 +1000 (받는 피해 70% 감소는 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">천상십자 (QRE)</span>
+            <span class="pn-fn">ZzPgFire · ZzPgJTick · patch_fighter_qre.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">중심</span><span class="pn-b">자신을 따라다니는 십자</span><span class="pn-ar">&rarr;</span><span class="pn-a">맞은 적에게 십자가 생겨 그 둘레를 친다 (피해 · 지름 700 은 그대로)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">천상십자 (QRE)</span>
+            <span class="pn-fn">ZzPgJAdd · patch_fighter_qre.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">십자 연출</span><span class="pn-b">크기 100% · 불투명</span><span class="pn-ar">&rarr;</span><span class="pn-a">크기 50% · 투명도 80%</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">저장</span>
+            <span class="pn-fn">SXO · patch_fighter_savestat.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">버그 수정</span><span class="pn-b">1차 전직 뒤 저장할 때마다 최대 체력과 스탯이 늘어남</span><span class="pn-ar">&rarr;</span><span class="pn-a">저장해도 그대로</span></div>
+          <p class="pn-why">저장할 때 전직 보너스를 빼지 않고 다시 더하고 있었음</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">Fighter</span>
@@ -518,10 +568,10 @@ a.tab{text-decoration:none;display:inline-block}
         </div>
       </details>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-29</span><span class="pn-cnt">13건</span><span class="pn-peek">Necromancer 5 · Fighter 3 · Venomancer 2 · 기타 3</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-29</span><span class="pn-cnt">12건</span><span class="pn-peek">Necromancer 4 · Fighter 3 · Venomancer 2 · 기타 3</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">5건</span><span class="pn-peek">Netherworld Summon (데스나이트 · 리치 · 드레드로드) · Obsession · Sandy Basher · Netherworld Summon 외 1</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">4건</span><span class="pn-peek">Netherworld Summon (데스나이트 · 리치 · 드레드로드) · Sandy Basher · Netherworld Summon · Netherworld Summon (5포인트)</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
           <div class="pn-hd">
@@ -530,14 +580,6 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">war3map.w3a A0PF~A0PM · patch_necro_t3_zxcv.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">소환수 스킬 단축키</span><span class="pn-b">Q / W / E / R (2026-12-20 변경)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Z / X / C / V</span></div>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Obsession</span>
-            <span class="pn-fn">ZzNcOb · ZzNcDA · patch_obsession_necro3.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">특수효과 (Necromancer)</span><span class="pn-b">Necrosummon 을 쓸 때마다 상급 사령이 1기 이상 반드시 나온다 (2026-12-22 추가)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Death Attack 이 대상 주위 550 안의 다른 적 1명에게도 똑같이 피해를 준다</span></div>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
@@ -678,7 +720,7 @@ a.tab{text-decoration:none;display:inline-block}
         </div>
       </details>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-22</span><span class="pn-cnt">78건</span><span class="pn-peek">명령어 2 · 보스 29 · Shadowblade 5 · Fighter 4 · Aeromancer 3 · Chaotic Knight 3 · Necromancer 3 · Chronowarper 2 · Druid 2 · Hydromancer 2 · Shadow Shaman 2 · Venomancer 2 · Arcanist 1 · Barbarian 1 · Cleric 1 · Earthquaker 1 · Medicaster 1 · Paladin 1 · Phantom Stalker 1 · Pyromancer 1 · Ranger 1 · Warrior 1 · 기타 9</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-22</span><span class="pn-cnt">77건</span><span class="pn-peek">명령어 2 · 보스 29 · Shadowblade 5 · Fighter 4 · Aeromancer 3 · Chaotic Knight 3 · Chronowarper 2 · Druid 2 · Hydromancer 2 · Necromancer 2 · Shadow Shaman 2 · Venomancer 2 · Arcanist 1 · Barbarian 1 · Cleric 1 · Earthquaker 1 · Medicaster 1 · Paladin 1 · Phantom Stalker 1 · Pyromancer 1 · Ranger 1 · Warrior 1 · 기타 9</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">2건</span><span class="pn-peek">-preset — 프리셋 · -sk</span></summary>
@@ -1100,36 +1142,6 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">3건</span><span class="pn-peek">Last Light · Robe of Death · Death Aura 각성기 강화</span></summary>
-          <div class="pn-gbody">
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Last Light</span>
-            <span class="pn-fn">ZzNcMm · ZzNcNum · patch_lastlight_necro.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Necro Mastery 와 Phantom Mastery 를 둘 다 찍을 수 있다</span></div>
-          <p class="pn-x">둘 다 찍은 뒤 Last Light 를 빼면 포인트는 남고 Phantom Mastery 의 효과만 멈춘다. 다시 장착하면 돌아온다.</p>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Robe of Death</span>
-            <span class="pn-fn">ZzNcKA · patch_robe_necro.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Karma 를 사용할 때 모이는 영혼 +5</span></div>
-        </div>
-        <div class="pn-item">
-          <div class="pn-hd">
-            <span class="pn-cls">Necromancer</span>
-            <span class="pn-sk">Death Aura 각성기 강화</span>
-            <span class="pn-fn">ZzNaCast · ZzNaNear · ZzNaDie · patch_awkup_necro.py</span>
-          </div>
-          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Death Aura 폭발 피해 +15/30/45% · Widening Ring 오라 효과 10% -&gt; 12/14/16% · Call of the Dead 폭발에 맞은 적이 6초 안에 죽으면 해골 1기(10초, 사용 1회당 최대 1/2/3기) · Underworld Harvest 맞힌 적 1명마다(최대 10) 소환수 공격력 +1/2/3%(10초) · 자신 마나 1/2/3% 회복</span></div>
-        </div>
-          </div>
-        </details>
-        <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Chronowarper</span><span class="pn-cnt">2건</span><span class="pn-peek">String Theory · String Theory 각성기 강화</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
@@ -1190,6 +1202,27 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">ZzWdCast · ZzWdHit · ZzIbSetN · ZzAwkAmp · patch_awkup_hy_cl.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Dragon Source 사거리(최대 이동 거리) +333/666/1000 · 치유 +10/20/30% · Dragon Wall 지나간 아군 최대 1/2/3명에게 Icebone · Dragon Dance 피해·치유 +15/30/45% · Dragon Fury 사용 후 3초 동안 자신이 주는 피해 +8/16/24%</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">2건</span><span class="pn-peek">Robe of Death · Death Aura 각성기 강화</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Robe of Death</span>
+            <span class="pn-fn">ZzNcKA · patch_robe_necro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수효과 추가 (Necromancer)</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Karma 를 사용할 때 모이는 영혼 +5</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Death Aura 각성기 강화</span>
+            <span class="pn-fn">ZzNaCast · ZzNaNear · ZzNaDie · patch_awkup_necro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">강화 4종 효과</span><span class="pn-b">강화서로 찍어도 효과 없음(준비 중)</span><span class="pn-ar">&rarr;</span><span class="pn-a">Empowered Death Aura 폭발 피해 +15/30/45% · Widening Ring 오라 효과 10% -&gt; 12/14/16% · Call of the Dead 폭발에 맞은 적이 6초 안에 죽으면 해골 1기(10초, 사용 1회당 최대 1/2/3기) · Underworld Harvest 맞힌 적 1명마다(최대 10) 소환수 공격력 +1/2/3%(10초) · 자신 마나 1/2/3% 회복</span></div>
         </div>
           </div>
         </details>
