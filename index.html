@@ -207,8 +207,91 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-30</span><span class="pn-cnt">9건</span><span class="pn-peek">Necromancer 6 · Fighter 2 · 기타 1</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-30</span><span class="pn-cnt">18건</span><span class="pn-peek">보스 9 · Necromancer 6 · Fighter 2 · 기타 1</span></summary>
         <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">9건</span><span class="pn-peek">28번 Voltrion 방어막 발전소 · 28번 Voltrion 디펜스 · 28번 Voltrion 추적</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 방어막 발전소</span>
+            <span class="pn-fn">ZzD28ShieldMake · patch_d28_gen_open.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">무적</span><span class="pn-b">기본 무적 — 다른 색 랜덤전기가 닿으면 10초만 공격 가능</span><span class="pn-ar">&rarr;</span><span class="pn-a">무적 없음 — 언제든 공격 가능</span></div>
+          <p class="pn-x">보스는 발전소가 남아 있는 동안 여전히 무적이다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 방어막 발전소</span>
+            <span class="pn-fn">ZzD28MobHurt · patch_d28_gen_open.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">플레이어 부호별 피해</span><span class="pn-b">부호와 관계없이 100%</span><span class="pn-ar">&rarr;</span><span class="pn-a">다른 부호 100% · 같은 부호 1% (−99%)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 방어막 발전소</span>
+            <span class="pn-fn">ZzD28ShieldMake · patch_d28_gen_open.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">체력</span><span class="pn-b">1,000,000 고정</span><span class="pn-ar">&rarr;</span><span class="pn-a">인원 비례 — 1명 300,000 · 2명 576,471 · 3명 705,882 · 4명 958,824 · 5명 1,243,137 · 6명 1,431,373 · 7명 1,678,431</span></div>
+          <p class="pn-x">난이도에 따라서는 바뀌지 않는다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 방어막 발전소</span>
+            <span class="pn-fn">ZzD28RoamTick · patch_d28_gen_open.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">다른 색 랜덤전기에 닿을 때</span><span class="pn-b">무적 10초 해제</span><span class="pn-ar">&rarr;</span><span class="pn-a">발전소 최대 체력의 80% 피해</span></div>
+          <p class="pn-x">한 번 지나갈 때 한 번.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 디펜스</span>
+            <span class="pn-fn">ZzD28DefNode · patch_d28_deffar.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">쫄이 나오는 자리</span><span class="pn-b">외곽 길 아무 곳 (보스 바로 옆일 수도 있음)</span><span class="pn-ar">&rarr;</span><span class="pn-a">보스에게서 길로 15칸 이상 떨어진 외곽 길</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 추적</span>
+            <span class="pn-fn">ZzD28ChaseStart · patch_d28_chaseportal.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">쫄이 나오는 포탈 모양</span><span class="pn-b">전기 구체</span><span class="pn-ar">&rarr;</span><span class="pn-a">보라색 포탈</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 디펜스</span>
+            <span class="pn-fn">ZzD28Spawn · patch_d28_def95.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">쫄 체력</span><span class="pn-b">130,000 고정</span><span class="pn-ar">&rarr;</span><span class="pn-a">인원 비례 — 1명 130,000 · 2명 249,804 · 3명 305,882 · 4명 415,490 · 5명 538,693 · 6명 620,261 · 7명 727,320</span></div>
+          <p class="pn-x">난이도에 따라서는 바뀌지 않는다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 디펜스</span>
+            <span class="pn-fn">ZzD28MobHurt · patch_d28_def95.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">반대 부호로 공격할 때 피해</span><span class="pn-b">100%</span><span class="pn-ar">&rarr;</span><span class="pn-a">150%</span></div>
+          <p class="pn-x">같은 부호는 그대로 75% 감소.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">28번 Voltrion 디펜스</span>
+            <span class="pn-fn">ZzD28AutoTick · patch_d28_def95.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">나오는 시점</span><span class="pn-b">보스 체력 70% 이하</span><span class="pn-ar">&rarr;</span><span class="pn-a">보스 체력 95% 이하</span></div>
+          <p class="pn-x">95%부터 다른 기믹과 함께 무작위로 나온다.</p>
+        </div>
+          </div>
+        </details>
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">6건</span><span class="pn-peek">Undead Harvest · Undead Harvest (5포인트) · Karma · Soul Attunement (5포인트) 외 1</span></summary>
           <div class="pn-gbody">
