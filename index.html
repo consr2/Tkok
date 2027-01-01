@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-01</span><span class="pn-cnt">13건</span><span class="pn-peek">명령어 1 · 보스 4 · Aeromancer 3 · Cleric 1 · Druid 1 · Shadowblade 1 · Warrior 1 · 기타 1</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-01</span><span class="pn-cnt">16건</span><span class="pn-peek">명령어 1 · 보스 4 · Aeromancer 5 · Chronowarper 1 · Cleric 1 · Druid 1 · Shadowblade 1 · Warrior 1 · 기타 1</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">1건</span><span class="pn-peek">-tele (연습 모드)</span></summary>
@@ -265,8 +265,26 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Aeromancer</span><span class="pn-cnt">3건</span><span class="pn-peek">Current Surge · Empowered Blitz · Bolting</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Aeromancer</span><span class="pn-cnt">5건</span><span class="pn-peek">Improved Current Surge · Electromagnetic Field · Current Surge · Empowered Blitz 외 1</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Improved Current Surge</span>
+            <span class="pn-fn">P6Q · ZzAeCdFire · patch_ae_core_cd.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Nucleus 충전 방출 쿨다운</span><span class="pn-b">적힌 시간보다 최대 1초 길고, 가득 찬 코어도 쿨다운이 끝난 뒤 충전을 한 번 더 받아야 방출</span><span class="pn-ar">&rarr;</span><span class="pn-a">적힌 시간대로 · 가득 찬 코어는 쿨다운이 끝나면 바로 방출 (코어 200 거리 안에 적이 있을 때)</span></div>
+          <p class="pn-x">Empowered Current Surge 로 줄어든 쿨다운에도 똑같이 적용된다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Electromagnetic Field</span>
+            <span class="pn-fn">PZQ · PWQ · patch_ae_emf_text.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">설명</span><span class="pn-b">Nucleus 코어 4개를 특정 배치로 놓으면 생성 · 근처 적에게 피해</span><span class="pn-ar">&rarr;</span><span class="pn-a">코어 4개를 서로 600 거리 이내로 설치하면 생성 · 코어 4개 모두에서 600 거리 이내에 있는 적에게 피해</span></div>
+          <p class="pn-x">실제 동작과 피해는 그대로.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">Aeromancer</span>
@@ -292,6 +310,20 @@ a.tab{text-decoration:none;display:inline-block}
             <span class="pn-fn">QKQ · QLQ · patch_ae_bolting_stun.py</span>
           </div>
           <div class="pn-row"><span class="pn-f">기절·마비</span><span class="pn-b">Improved Bolting 을 안 찍어도 기절 2초와 마비가 걸림</span><span class="pn-ar">&rarr;</span><span class="pn-a">Improved Bolting 을 찍어야 걸림 (1/2/3포인트 기절 2.5/3/3.5초 그대로)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Chronowarper</span><span class="pn-cnt">1건</span><span class="pn-peek">Phase Block</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Chronowarper</span>
+            <span class="pn-sk">Phase Block</span>
+            <span class="pn-fn">FWO · patch_cw_phaseblock_dmg.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">둔화가 안 걸리는 적에게 주는 Dimension Slash 추가 피해</span><span class="pn-b">25/50/75% (설명은 15/30/45%)</span><span class="pn-ar">&rarr;</span><span class="pn-a">15/30/45%</span></div>
+          <p class="pn-why">실제 피해가 설명과 달랐음</p>
         </div>
           </div>
         </details>
