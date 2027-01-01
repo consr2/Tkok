@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-01</span><span class="pn-cnt">17건</span><span class="pn-peek">명령어 1 · 보스 4 · Aeromancer 5 · Chronowarper 1 · Cleric 1 · Druid 1 · Shadowblade 1 · Warrior 1 · 기타 2</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-01</span><span class="pn-cnt">21건</span><span class="pn-peek">명령어 1 · 보스 5 · Aeromancer 5 · Chronowarper 1 · Cleric 1 · Druid 1 · Shadowblade 1 · Warrior 1 · 기타 5</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">1건</span><span class="pn-peek">-tele (연습 모드)</span></summary>
@@ -224,8 +224,17 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">4건</span><span class="pn-peek">Ghoul (VX) · Vjaier 물 정령 · Karnos 앞 서리 퍼즐 · The Twins</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">5건</span><span class="pn-peek">Ghoul (VX) · Vjaier 물 정령 · Karnos 앞 서리 퍼즐 · The Twins</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">Ghoul (VX)</span>
+            <span class="pn-fn">DDT · patch_gh_vx_party.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">처치 가능해지는 먹이 수</span><span class="pn-b">5인 4명 · 6인 4명 · 7인 5명</span><span class="pn-ar">&rarr;</span><span class="pn-a">5인 3명 · 6인 3명 · 7인 4명</span></div>
+          <p class="pn-x">4인 이하는 그대로 — 한 명만 남아야 한다.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">보스</span>
@@ -234,7 +243,7 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
           <div class="pn-row"><span class="pn-f">VX 진행 중 죽음 방지</span><span class="pn-b">체력이 낮을 때 평타를 맞으면 죽어 VX 가 실패함</span><span class="pn-ar">&rarr;</span><span class="pn-a">평타에도 죽지 않고 체력 10,000 으로 돌아감</span></div>
           <p class="pn-why">평타 피해를 처리하는 동안의 체력을 잘못 읽었다</p>
-          <p class="pn-x">한 명만 남기고 먹이가 되면(6인 이상은 두 명까지) 죽음 방지가 풀린다.</p>
+          <p class="pn-x">먹이가 된 인원이 조건을 채우면 죽음 방지가 풀린다.</p>
         </div>
         <div class="pn-item">
           <div class="pn-hd">
@@ -383,8 +392,34 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">2건</span><span class="pn-peek">Cauldron of Visions · Inner Temple — Quest: Meat Wagon</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">5건</span><span class="pn-peek">Ancient Orc Tomb · Ancient Orc Tomb 불 · 얼음 길 · Cauldron of Visions · Inner Temple — Quest: Meat Wagon</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">Ancient Orc Tomb</span>
+            <span class="pn-fn">XFP · patch_aot_respawn.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">부활 위치</span><span class="pn-b">마지막으로 들른 마을</span><span class="pn-ar">&rarr;</span><span class="pn-a">전초기지에 들어가면 부활 위치가 전초기지로 바뀜</span></div>
+          <p class="pn-x">Champion 모드는 제외.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">Ancient Orc Tomb 불 · 얼음 길</span>
+            <span class="pn-fn">YIQ · YJQ · patch_aot_short.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">길이</span><span class="pn-b">보스 쪽 포탈까지 몹 무리 불 길 17곳 · 얼음 길 18곳</span><span class="pn-ar">&rarr;</span><span class="pn-a">불 길 9곳 · 얼음 길 9곳 — 마지막 문과 포탈을 앞으로 옮기고 그 뒤 길은 막음</span></div>
+          <p class="pn-x">길 안의 Ancient Tablet 은 갈 수 있는 곳으로 옮기고 웨이포인트 2개는 없앴다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">몬스터</span>
+            <span class="pn-sk">Ancient Orc Tomb 불 · 얼음 길</span>
+            <span class="pn-fn">YEQ · patch_aot_short.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">몹 무리 경험치 · 골드</span><span class="pn-b">1배</span><span class="pn-ar">&rarr;</span><span class="pn-a">1.7배</span></div>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
