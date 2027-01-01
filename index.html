@@ -207,7 +207,7 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-01</span><span class="pn-cnt">22건</span><span class="pn-peek">명령어 1 · 보스 5 · Aeromancer 5 · Chronowarper 1 · Cleric 1 · Druid 1 · Shadowblade 1 · Warrior 1 · 기타 6</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-01</span><span class="pn-cnt">27건</span><span class="pn-peek">명령어 1 · 보스 5 · Aeromancer 5 · Chronowarper 1 · Cleric 1 · Druid 1 · Shadowblade 1 · Venomancer 1 · Warrior 1 · 기타 10</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">명령어</span><span class="pn-cnt">1건</span><span class="pn-peek">-tele (연습 모드)</span></summary>
@@ -378,22 +378,70 @@ a.tab{text-decoration:none;display:inline-block}
           </div>
         </details>
         <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Venomancer</span><span class="pn-cnt">1건</span><span class="pn-peek">Mandala (R)</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Venomancer</span>
+            <span class="pn-sk">Mandala (R)</span>
+            <span class="pn-fn">N2Q · patch_mandala_range.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">아군 버프 범위 (지름)</span><span class="pn-b">900</span><span class="pn-ar">&rarr;</span><span class="pn-a">1,100</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
           <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Warrior</span><span class="pn-cnt">1건</span><span class="pn-peek">Aggressive Stance</span></summary>
           <div class="pn-gbody">
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">Warrior</span>
             <span class="pn-sk">Aggressive Stance</span>
-            <span class="pn-fn">H9O · patch_wr_aggro_hpdesc.py</span>
+            <span class="pn-fn">H9O · patch_wr_aggro_nohp.py</span>
           </div>
-          <div class="pn-row"><span class="pn-f">탤런트 설명</span><span class="pn-b">최대 체력 감소가 안 적혀 있음</span><span class="pn-ar">&rarr;</span><span class="pn-a">「최대 체력이 영웅 레벨 × 3 만큼 줄어든다 (30레벨부터 × 6, 40레벨부터 × 9)」 추가</span></div>
-          <p class="pn-x">효과는 그대로다.</p>
+          <div class="pn-row"><span class="pn-f">최대 체력 감소</span><span class="pn-b">영웅 레벨 × 3 (30레벨부터 × 6, 40레벨부터 × 9)</span><span class="pn-ar">&rarr;</span><span class="pn-a">없음</span></div>
+          <p class="pn-x">60레벨 기준 최대 체력 540 회복.</p>
         </div>
           </div>
         </details>
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">6건</span><span class="pn-peek">Task VX (World Level) · Ancient Orc Tomb · Ancient Orc Tomb 불 · 얼음 길 · Cauldron of Visions 외 1</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">10건</span><span class="pn-peek">상점 레어 23종 (30레벨 무기·목걸이 · 31레벨 보조 장비) · 레어(노랑) 장비 · 30레벨 상점 무기 12종 · Capability Necklace · Strong Deflector · Scroll of Sadmi 외 5</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">상점 레어 23종 (30레벨 무기·목걸이 · 31레벨 보조 장비)</span>
+            <span class="pn-fn">VTO · patch_shop_sellcap.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">판매가 상한</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">골드 획득 보너스를 받아도 구매가(30,000골드)까지만</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">레어(노랑) 장비</span>
+            <span class="pn-fn">BGU · patch_rare_sell30.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">판매가 (요구 레벨 20 이상)</span><span class="pn-b">118~413골드</span><span class="pn-ar">&rarr;</span><span class="pn-a">30배 (3,540~12,390골드)</span></div>
+          <p class="pn-x">요구 레벨 30 이상은 골드 획득 보너스가 더 붙는다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">30레벨 상점 무기 12종 · Capability Necklace · Strong Deflector</span>
+            <span class="pn-fn">ZLO · patch_rare_sell30.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">구매가</span><span class="pn-b">25,000골드</span><span class="pn-ar">&rarr;</span><span class="pn-a">30,000골드</span></div>
+          <p class="pn-x">강화 비용은 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">Scroll of Sadmi</span>
+            <span class="pn-fn">h04L Sellitems · patch_no_sadmi.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">판매</span><span class="pn-b">Gold Tree 에서 5회분 2,000골드</span><span class="pn-ar">&rarr;</span><span class="pn-a">삭제 (더 이상 살 수 없음)</span></div>
+          <p class="pn-x">Gold Tree 의 골드 투자는 그대로.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
