@@ -207,6 +207,145 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-01</span><span class="pn-cnt">11건</span><span class="pn-peek">보스 3 · Aeromancer 3 · Cleric 1 · Druid 1 · Shadowblade 1 · Warrior 1 · 기타 1</span></summary>
+        <div class="pn-body">
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">3건</span><span class="pn-peek">Vjaier 물 정령 · Karnos 앞 서리 퍼즐 · The Twins</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">Vjaier 물 정령</span>
+            <span class="pn-fn">ZJU · patch_vj_water_aggro.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">분열 뒤 합쳐질 때 어그로</span><span class="pn-b">합쳐진 직후 잠시 어그로 1위가 아닌 영웅을 공격함</span><span class="pn-ar">&rarr;</span><span class="pn-a">합쳐지면 바로 어그로 1위를 공격</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">Karnos 앞 서리 퍼즐</span>
+            <span class="pn-fn">Y5Q · Y3Q · ZBQ · patch_frost_puzzle_stop.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">이름 부르기</span><span class="pn-b">네 모서리를 다 밟아도 몹을 모두 잡을 때까지 계속 부름</span><span class="pn-ar">&rarr;</span><span class="pn-a">네 모서리를 다 밟으면 멈추고, 남은 서리 디버프도 풀림</span></div>
+          <p class="pn-x">퍼즐을 끝내려면 나온 몹 4마리를 모두 잡아야 하는 것은 그대로다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">The Twins</span>
+            <span class="pn-fn">TYP · patch_twins_xpall.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">처치 경험치 · 골드를 받는 범위</span><span class="pn-b">나중에 죽은 쪽에서 2,000 안 — 방 안에 있어도 멀면 못 받음</span><span class="pn-ar">&rarr;</span><span class="pn-a">맵에 살아 있는 영웅 모두</span></div>
+          <p class="pn-x">Grak 과 Krit 중 누구를 먼저 잡아도 같다. 영웅 레벨이 높으면 경험치가 줄거나 0 이 되는 규칙은 그대로다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Aeromancer</span><span class="pn-cnt">3건</span><span class="pn-peek">Current Surge · Empowered Blitz · Bolting</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Current Surge</span>
+            <span class="pn-fn">WIU · WJU · patch_ae_surge_ms.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">이동속도 증가</span><span class="pn-b">내 Nucleus 반경 600 안에서만 적용</span><span class="pn-ar">&rarr;</span><span class="pn-a">버프 60초 동안 항상 적용 (기본 +52)</span></div>
+          <p class="pn-x">버프를 받는 범위와 Nucleus 충전 조건은 그대로다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Empowered Blitz</span>
+            <span class="pn-fn">O0O · patch_ae_empblitz15.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Blitz 피해 증가</span><span class="pn-b">실제 12/24/36% (설명은 15/30/45%)</span><span class="pn-ar">&rarr;</span><span class="pn-a">설명대로 15/30/45%</span></div>
+          <p class="pn-x">피해 감소 12/24/36% 는 그대로다.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Aeromancer</span>
+            <span class="pn-sk">Bolting</span>
+            <span class="pn-fn">QKQ · QLQ · patch_ae_bolting_stun.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">기절·마비</span><span class="pn-b">Improved Bolting 을 안 찍어도 기절 2초와 마비가 걸림</span><span class="pn-ar">&rarr;</span><span class="pn-a">Improved Bolting 을 찍어야 걸림 (1/2/3포인트 기절 2.5/3/3.5초 그대로)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Cleric</span><span class="pn-cnt">1건</span><span class="pn-peek">Improved Inner Power</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Cleric</span>
+            <span class="pn-sk">Improved Inner Power</span>
+            <span class="pn-fn">PRU · patch_cl_innerpower_lv.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">받는 회복량 증가</span><span class="pn-b">5% 고정 (설명의 레벨당 0.07% 가 적용되지 않음)</span><span class="pn-ar">&rarr;</span><span class="pn-a">5% + 클레릭 레벨당 0.07% (60레벨 9.2%)</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Druid</span><span class="pn-cnt">1건</span><span class="pn-peek">Enrage (Bear)</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Druid</span>
+            <span class="pn-sk">Enrage (Bear)</span>
+            <span class="pn-fn">L3Q · T5U · T7U · patch_dr_enrage_channel.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">꺼지는 조건</span><span class="pn-b">침묵에 걸리거나 적이 버프를 해제하면 꺼짐</span><span class="pn-ar">&rarr;</span><span class="pn-a">침묵·버프 해제로 꺼지지 않음 — E 를 다시 누르거나 변신이 풀리거나 죽으면 꺼짐</span></div>
+          <p class="pn-x">켜져 있으면 버튼이 켜진 아이콘으로 바뀐다. Hibernate 중에도 유지된다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Shadowblade</span><span class="pn-cnt">1건</span><span class="pn-peek">Improved Dark Blast</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Shadowblade</span>
+            <span class="pn-sk">Improved Dark Blast</span>
+            <span class="pn-fn">IMQ · FDO · patch_sb_darkblast_noself.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">디버프 연장 대상</span><span class="pn-b">적이 스스로 건 디버프도 늘어남 — Ghoul 이 점프해 사라져도 분신 3마리가 더 남음</span><span class="pn-ar">&rarr;</span><span class="pn-a">적이 스스로 건 디버프는 늘어나지 않음</span></div>
+          <p class="pn-x">플레이어가 건 디버프의 연장은 그대로다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Warrior</span><span class="pn-cnt">1건</span><span class="pn-peek">Aggressive Stance</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Warrior</span>
+            <span class="pn-sk">Aggressive Stance</span>
+            <span class="pn-fn">H9O · patch_wr_aggro_hpdesc.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">탤런트 설명</span><span class="pn-b">최대 체력 감소가 안 적혀 있음</span><span class="pn-ar">&rarr;</span><span class="pn-a">「최대 체력이 영웅 레벨 × 3 만큼 줄어든다 (30레벨부터 × 6, 40레벨부터 × 9)」 추가</span></div>
+          <p class="pn-x">효과는 그대로다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">Inner Temple — Quest: Meat Wagon</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">시스템</span>
+            <span class="pn-sk">Inner Temple — Quest: Meat Wagon</span>
+            <span class="pn-fn">AVV · DIO · ZzWgTick · patch_it_wagon_check.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">처치 집계</span><span class="pn-b">와곤이 죽을 때마다 1씩 더함 — 한 번이라도 누락되면 4/4 가 되지 않음</span><span class="pn-ar">&rarr;</span><span class="pn-a">실제로 부서진 와곤 수를 세고, 퀘스트를 받은 뒤 완료될 때까지 10초마다 다시 확인</span></div>
+          <p class="pn-x">4대가 모두 부서졌으면 늦어도 10초 안에 완료되고 문이 열린다.</p>
+        </div>
+          </div>
+        </details>
+        </div>
+      </details>
+      <details class="pn-month" data-month="2026-12">
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026년 12월</span><span class="pn-cnt">295건</span><span class="pn-peek">22일의 업데이트</span></summary>
+        <div class="pn-mbody">
+      <details class="pn-day">
         <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2026-12-31</span><span class="pn-cnt">7건</span><span class="pn-peek">보스 2 · Chaotic Knight 1 · 기타 4</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
@@ -3176,6 +3315,8 @@ a.tab{text-decoration:none;display:inline-block}
         </div>
           </div>
         </details>
+        </div>
+      </details>
         </div>
       </details>
       <details class="pn-month" data-month="2026-11">
