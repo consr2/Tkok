@@ -207,11 +207,128 @@ a.tab{text-decoration:none;display:inline-block}
     <div class="tabp" id="tabp-upd">
       <p class="seccap">날짜 &rarr; 직업 순으로 눌러 펼친다 · 최신이 위</p>
       <details class="pn-day">
-        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-02</span><span class="pn-cnt">1건</span><span class="pn-peek">시스템 로비 맵 설명</span></summary>
+        <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-d">2027-01-02</span><span class="pn-cnt">12건</span><span class="pn-peek">보스 1 · Fighter 3 · Necromancer 3 · Druid 2 · 기타 3</span></summary>
         <div class="pn-body">
         <details class="pn-grp">
-          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">1건</span><span class="pn-peek">로비 맵 설명</span></summary>
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">보스</span><span class="pn-cnt">1건</span><span class="pn-peek">26 Frostmaw</span></summary>
           <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">보스</span>
+            <span class="pn-sk">26 Frostmaw</span>
+            <span class="pn-fn">ZzFzTick · patch_s2fire_kill.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">체력 30% 불꽃 유도탄 즉사</span><span class="pn-b">Last Chance 로 막힘</span><span class="pn-ar">&rarr;</span><span class="pn-a">Last Chance 로 막을 수 없음</span></div>
+          <p class="pn-x">얼어붙은 사람을 녹이는 효과는 그대로.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Fighter</span><span class="pn-cnt">3건</span><span class="pn-peek">Enforced Combination 초식 8개 · Falling Sky Strike (WQR) · Nine Swift Strikes (QER)</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Enforced Combination 초식 8개</span>
+            <span class="pn-fn">ZzPgFire · patch_pg_tier2_120.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">피해 계수 (한 대상 합계)</span><span class="pn-b">QER 16 · QRE 8 · WRQ 10 · WQR 15 · EQW 7.5 · EWQ 6 · RWE 16 · REW 8</span><span class="pn-ar">&rarr;</span><span class="pn-a">QER 19.2 · QRE 9.6 · WRQ 12 · WQR 18 · EQW 9 · EWQ 7.2 · RWE 19.2 · REW 9.6 (모두 +20%)</span></div>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Falling Sky Strike (WQR)</span>
+            <span class="pn-fn">ZzPgJTick · patch_pg_tier2_120.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">도약</span><span class="pn-b">본체가 대상 앞으로 뛰어올라 내리찍음</span><span class="pn-ar">&rarr;</span><span class="pn-a">잔상이 뛰어올라 내리찍고 본체는 제자리</span></div>
+          <p class="pn-x">착지 위치 · 범위는 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Fighter</span>
+            <span class="pn-sk">Nine Swift Strikes (QER)</span>
+            <span class="pn-fn">ZzPgB9Add · patch_pg_shred30.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">대상 방어력 감소</span><span class="pn-b">(방어력의 20% + 20) × (1 + 레벨 × 1%) — 60레벨 32% + 32</span><span class="pn-ar">&rarr;</span><span class="pn-a">30 고정</span></div>
+          <p class="pn-x">지속시간은 그대로(5 + 레벨 × 0.1초).</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Necromancer</span><span class="pn-cnt">3건</span><span class="pn-peek">Karma · Death Unleashed · Necro Mastery · Phantom Mastery</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Karma</span>
+            <span class="pn-fn">ZzNcKA · patch_necro_karma1200.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">폭발 범위 (지름)</span><span class="pn-b">800</span><span class="pn-ar">&rarr;</span><span class="pn-a">1,200</span></div>
+          <p class="pn-x">터질 때 이펙트 고리도 같은 비율로 커짐.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Death Unleashed</span>
+            <span class="pn-fn">ZzNcNum · patch_necro_mark5pt.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">Fear Mark 피해 증가 강화</span><span class="pn-b">포인트당 +3% (5포인트 합계 25%)</span><span class="pn-ar">&rarr;</span><span class="pn-a">5포인트에서 한 번에 +5% (합계 15%), 1~4포인트는 없음</span></div>
+          <p class="pn-x">기본 10% 포함. 지속시간과 Death Attack 피해 증가는 그대로.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Necromancer</span>
+            <span class="pn-sk">Necro Mastery · Phantom Mastery</span>
+            <span class="pn-fn">ZzNcMm · patch_necro_both50.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">둘 다 찍는 조건</span><span class="pn-b">Obsession 장착</span><span class="pn-ar">&rarr;</span><span class="pn-a">영웅 레벨 50 이상</span></div>
+          <p class="pn-x">50 미만에서는 하나만. 잠금 설명에도 조건을 적었다.</p>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">Druid</span><span class="pn-cnt">2건</span><span class="pn-peek">Frenzy (Bear) · Nature Incarnate</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Druid</span>
+            <span class="pn-sk">Frenzy (Bear)</span>
+            <span class="pn-fn">UEU · patch_bear_frenzy.py · patch_bear_frenzy_self.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">3포인트 오라 효과</span><span class="pn-b">아군 체력 재생 증가</span><span class="pn-ar">&rarr;</span><span class="pn-a">곰 자신과 아군이 받는 피해 7% 감소</span></div>
+          <p class="pn-x">Aura Radiance 5포인트면 10.5%. 체력 60% 이하인 동안 오라가 아군에게 나가지 않던 버그도 고침.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">Druid</span>
+            <span class="pn-sk">Nature Incarnate</span>
+            <span class="pn-fn">L9Q · patch_bear_frenzy.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">5포인트 Bear 의 Frenzy 발동 조건</span><span class="pn-b">체력 60% 이하</span><span class="pn-ar">&rarr;</span><span class="pn-a">체력과 상관없이 항상</span></div>
+        </div>
+          </div>
+        </details>
+        <details class="pn-grp">
+          <summary><svg class="pn-tri" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2.5 L8.5 6 L4 9.5 Z" fill="currentColor"/></svg><span class="pn-gc">기타</span><span class="pn-cnt">3건</span><span class="pn-peek">Ice Idol (26 Frostmaw 드롭) · Obsession (Necromancer 효과) · 로비 맵 설명</span></summary>
+          <div class="pn-gbody">
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">Ice Idol (26 Frostmaw 드롭)</span>
+            <span class="pn-fn">ZzDropId · patch_iceidol.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">새 아이템</span><span class="pn-b">없음</span><span class="pn-ar">&rarr;</span><span class="pn-a">레벨 53 보조 Idol: 힘 50 · 방어력 90 · 체력 400 · 체력 재생 6.7 · 어택 파워 100 · 회피 6% · 블럭 11.25% · 마법 저항 6%</span></div>
+          <p class="pn-x">Druid · Earthquaker · Medicaster · Shadow Shaman 착용.</p>
+        </div>
+        <div class="pn-item">
+          <div class="pn-hd">
+            <span class="pn-cls">아이템</span>
+            <span class="pn-sk">Obsession (Necromancer 효과)</span>
+            <span class="pn-fn">ZzNcPhys · patch_necro_both50.py</span>
+          </div>
+          <div class="pn-row"><span class="pn-f">특수 효과</span><span class="pn-b">Necro Mastery 와 Phantom Mastery 를 둘 다 찍을 수 있음</span><span class="pn-ar">&rarr;</span><span class="pn-a">Death Attack 의 Fear Mark 가 붙은 적은 받는 물리 피해도 늘어남</span></div>
+          <p class="pn-x">주문 피해 증가와 같은 비율. 아군의 평타와 물리 스킬에도 적용.</p>
+        </div>
         <div class="pn-item">
           <div class="pn-hd">
             <span class="pn-cls">시스템</span>
